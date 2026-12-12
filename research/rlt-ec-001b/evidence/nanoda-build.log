@@ -1,0 +1,43 @@
+HEAD is now at 7aa17cf Merge pull request #98 from ammkrn/nested_shadow
+=== NANODA SOURCE IDENTITY ===
+origin	https://github.com/ammkrn/nanoda_lib.git (fetch)
+origin	https://github.com/ammkrn/nanoda_lib.git (push)
+7aa17cf6d5aca6a298db935f5a317076db2d1e25
+7aa17cf Mon Nov 30 02:45:53 2026 -0800 Merge pull request #98 from ammkrn/nested_shadow
+=== RUST TOOLCHAIN ===
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+=== NANODA BUILD ===
+   Compiling proc-macro2 v1.0.103
+   Compiling unicode-ident v1.0.12
+   Compiling serde_core v1.0.228
+   Compiling autocfg v1.1.0
+   Compiling serde v1.0.228
+   Compiling num-traits v0.2.19
+   Compiling serde_json v1.0.145
+   Compiling ryu v1.0.20
+   Compiling equivalent v1.0.1
+   Compiling hashbrown v0.16.1
+   Compiling quote v1.0.35
+   Compiling num-integer v0.1.47
+   Compiling syn v2.0.111
+   Compiling memchr v2.7.6
+   Compiling itoa v1.0.15
+   Compiling indexmap v2.13.0
+   Compiling semver v1.0.27
+   Compiling rustc-hash v1.1.0
+   Compiling serde_derive v1.0.228
+   Compiling num-bigint v0.5.1
+   Compiling nanoda_lib v0.4.33 (/home/dan/rlt-ec-001b-tools/nanoda_lib)
+    Finished `release` profile [optimized] target(s) in 22.31s
+
+real	0m22.334s
+user	0m31.637s
+sys	0m4.507s
+NANODA BUILD: PASS
+=== NANODA BINARY DIGEST ===
+4135acb12be0f7948d754eb95d0a84c670d37e08c2e8558faf3b92d2307dc2cc  target/release/nanoda_bin
+=== AVAILABLE STORAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  166G   28G  86% /
+=== NANODA PREPARATION COMPLETE ===

@@ -1,0 +1,105 @@
+=== SELECTED BUILD ARTIFACTS ===
+4.9M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/LeanSearchClient/.lake/build
+21M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/Qq/.lake/build
+134M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/aesop/.lake/build
+371M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/batteries/.lake/build
+229M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/importGraph/.lake/build
+6.4G	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/mathlib/.lake/build
+13M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/plausible/.lake/build
+36M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/proofwidgets/.lake/build
+32M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/build
+4.9M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/LeanSearchClient/.lake/build
+21M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/Qq/.lake/build
+132M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/aesop/.lake/build
+371M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/batteries/.lake/build
+5.5M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/importGraph/.lake/build
+6.4G	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/mathlib/.lake/build
+13M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/plausible/.lake/build
+20M	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/proofwidgets/.lake/build
+1.5M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/build
+3.6M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/LeanSearchClient/.lake/build
+14M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/Qq/.lake/build
+97M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/aesop/.lake/build
+81M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/batteries/.lake/build
+2.0M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/importGraph/.lake/build
+4.8G	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/mathlib/.lake/build
+5.4M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/plausible/.lake/build
+19M	/home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/proofwidgets/.lake/build
+1.5M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/build
+3.6M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/LeanSearchClient/.lake/build
+14M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/Qq/.lake/build
+97M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/aesop/.lake/build
+81M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/batteries/.lake/build
+2.0M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/importGraph/.lake/build
+4.8G	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/mathlib/.lake/build
+5.4M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/plausible/.lake/build
+19M	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/proofwidgets/.lake/build
+1.5M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/build
+3.6M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/LeanSearchClient/.lake/build
+14M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/Qq/.lake/build
+97M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/aesop/.lake/build
+81M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/batteries/.lake/build
+2.0M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/importGraph/.lake/build
+4.8G	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/mathlib/.lake/build
+5.4M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/plausible/.lake/build
+19M	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/proofwidgets/.lake/build
+=== BEFORE CLEANUP ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  181G   14G  94% /
+
+OpenAI Math 378: EXCLUDED
+FloatSpec: EXCLUDED
+FloatLib: EXCLUDED
+Lean toolchains: EXCLUDED
+Dependency source repositories: RETAINED
+
+Remove listed build artifacts? Type YES: REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/LeanSearchClient/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/Qq/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/aesop/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/batteries/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/importGraph/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/mathlib/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/plausible/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake/packages/proofwidgets/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/LeanSearchClient/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/Qq/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/aesop/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/batteries/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/importGraph/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/mathlib/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/plausible/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake/packages/proofwidgets/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/LeanSearchClient/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/Qq/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/aesop/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/batteries/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/importGraph/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/mathlib/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/plausible/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms003e-replay-001/project/.lake/packages/proofwidgets/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/LeanSearchClient/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/Qq/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/aesop/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/batteries/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/importGraph/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/mathlib/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/plausible/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake/packages/proofwidgets/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/LeanSearchClient/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/Qq/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/aesop/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/batteries/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/importGraph/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/mathlib/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/plausible/.lake/build
+REMOVING BUILD ARTIFACTS: /home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake/packages/proofwidgets/.lake/build
+=== AFTER CLEANUP ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  152G   42G  79% /
+=== EC FRESH CHECKOUT ===
+FRESH CHECKOUT: PASS
+=== CLEANUP COMPLETE ===

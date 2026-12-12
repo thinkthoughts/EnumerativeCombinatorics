@@ -1,0 +1,37 @@
+=== NANODA PIN ===
+7aa17cf6d5aca6a298db935f5a317076db2d1e25
+7aa17cf Mon Nov 30 02:45:53 2026 -0800 Merge pull request #98 from ammkrn/nested_shadow
+=== BUILD TARGETS ===
+3:name = "nanoda_lib"
+4:version = "0.4.33"
+5:edition = "2021"
+22:num-bigint = { version = "0.5.1", features = ["rand_0_10", "serde"] }
+27:num-bigint = { version = "0.5.1", features = ["serde"] }
+32:serde = { version = "1.0.228", features = ["derive"] }
+35:name = "nanoda_bin"
+=== COMPARATOR INTERFACE ===
+Main.lean:21:  enableNanoda : Bool
+Main.lean:24:  whichNanoda : String
+Main.lean:62:def getNanodaEnabled : M Bool := do return (← read).enableNanoda
+Main.lean:153:def runNanoda (solutionExport : String) : M (Option String) := do
+Main.lean:154:  IO.println "Running nanoda kernel on solution"
+Main.lean:167:      cmd := (← read).whichNanoda
+Main.lean:185:      let (nanodaStdin, proc) ← proc.takeStdin
+Main.lean:186:      nanodaStdin.putStr solutionExport
+Main.lean:187:      nanodaStdin.flush
+Main.lean:190:        IO.println "Nanoda kernel rejected the solution"
+Main.lean:193:        IO.println "Nanoda kernel accepts the solution"
+Main.lean:196:      IO.println "Error while interacting with nanoda"
+Main.lean:197:      return some s!"Error while interacting with nanoda: {e.toString}"
+Main.lean:242:  if ← getNanodaEnabled then
+Main.lean:243:    -- TODO: fix when nanoda fixes its string handling
+Main.lean:267:  if ← getNanodaEnabled then
+Main.lean:268:    result := result <|> (← runNanoda solutionExport)
+Main.lean:295:  enable_nanoda : Bool
+Main.lean:304:  let whichNanoda := (← IO.getEnv "COMPARATOR_NANODA").getD "nanoda_bin"
+Main.lean:314:    enableNanoda := cfg.enable_nanoda,
+Main.lean:317:    whichNanoda
+=== FIRST KERNEL ACCEPTANCE ===
+Lean default kernel accepts the solution
+Your solution is okay!
+=== COMPARATOR EXIT: PASS ===

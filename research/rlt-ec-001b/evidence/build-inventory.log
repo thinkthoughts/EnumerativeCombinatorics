@@ -1,0 +1,100 @@
+=== BUILD ARTIFACT INVENTORY ===
+
+=== rlt-lanyon-vps-replay ===
+520486aa8ecf4ea9f4b6e94bbbfff19483b787c7
+--- Git status ---
+--- Storage ---
+1.6M	/home/dan/rlt-lanyon-vps-replay/.git
+--- Tracked .lake files ---
+0
+
+=== rlt-lanyon-001-replay ===
+7fbadde1d45b3fb4f739bddba1146a70bf4ae021
+--- Git status ---
+--- Storage ---
+536K	/home/dan/rlt-lanyon-001-replay/.git
+--- Tracked .lake files ---
+0
+
+=== FloatSpec ===
+3efa1e2fa2e233ddbd11d7e8da65feccf0940b5c
+--- Git status ---
+--- Storage ---
+8.6G	/home/dan/FloatSpec/.lake
+431M	/home/dan/FloatSpec/.lake/build
+8.1G	/home/dan/FloatSpec/.lake/packages
+72M	/home/dan/FloatSpec/.git
+--- Tracked .lake files ---
+0
+
+=== rlt-pde-floatlib-001 ===
+cae852a3ad458573386ec4574c0a46960fb5ac30
+--- Git status ---
+--- Storage ---
+7.7G	/home/dan/rlt-pde-floatlib-001/.lake
+325M	/home/dan/rlt-pde-floatlib-001/.lake/build
+7.3G	/home/dan/rlt-pde-floatlib-001/.lake/packages
+93M	/home/dan/rlt-pde-floatlib-001/.git
+--- Tracked .lake files ---
+0
+
+=== IntelligenceRegulation ===
+51480d81d8ac99f1152b3544af18f7283c6bf8ab
+--- Git status ---
+ D evidence/PINS.md
+ D evidence/README.md
+ D evidence/RESPONSE-GUIDE.md
+ D evidence/SUMMARY-FOR-VICTOR.md
+ D evidence/reports/RPI-RLT-VR-003.md
+ D evidence/reports/RPI-RLT-VR-004.md
+ D evidence/reports/RPI-RLT-VR-005.md
+ D evidence/reports/RPI-RLT-VR-006.md
+ D evidence/reports/RPI-RLT-VR-007.md
+ D evidence/results/R1-lean-vps/02-lake-build.log
+ D evidence/results/R1-lean-vps/03-axioms-premises.log
+ D evidence/results/R1-lean-vps/04-leanchecker.log
+ D evidence/results/R1-lean-vps/05-run-level-checker.log
+ D evidence/results/R1-lean-vps/README.md
+ D evidence/results/R1-lean-vps/SHA256SUMS
+ D evidence/results/R1-lean-vps/environment-summary.txt
+ D evidence/results/R1-lean-vps/environment.txt
+ D evidence/results/R1-lean/01-cache-get.log
+ D evidence/results/R1-lean/02-lake-build-pass1.log
+ D evidence/results/R1-lean/02-lake-build-pass2.log
+ D evidence/results/R1-lean/02b-lake-build-retry-single.log
+ D evidence/results/R1-lean/03-axioms-available.log
+ D evidence/results/R1-lean/03-axioms-premises-full-not-run.log
+ D evidence/results/R1-lean/04-leanchecker-built-modules.log
+ D evidence/results/R1-lean/05-top-theorem-statement-static.txt
+ D evidence/results/R1-lean/environment.txt
+ D evidence/results/R1-lean/modules-built.txt
+ D evidence/results/R1-lean/modules-not-built.txt
+ D evidence/results/R2-rust/environment.txt
+ D evidence/results/R2-rust/f12-control-archived-receipts.log
+--- Storage ---
+565M	/home/dan/IntelligenceRegulation/.git
+--- Tracked .lake files ---
+0
+
+=== openai-math-378 ===
+55fdced456704ec97ec6315ef3dc922b86124a80
+--- Git status ---
+?? lean/rpi-378.3a-build.log
+?? lean/rpi-378.3b-build.log
+?? lean/rpi-378.3c-build.log
+?? lean/rpi-378.3d-build.log
+?? lean/rpi-378.3d-comparator.log
+--- Storage ---
+957M	/home/dan/openai-math-378/.git
+--- Tracked .lake files ---
+0
+
+=== rlt-marqov-001a-replay ===
+--- Git status ---
+--- Storage ---
+--- Tracked .lake files ---
+0
+
+=== DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  181G   14G  94% /

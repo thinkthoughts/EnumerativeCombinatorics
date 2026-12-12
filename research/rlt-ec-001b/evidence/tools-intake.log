@@ -1,0 +1,31 @@
+Cloning into 'comparator'...
+HEAD is now at c0c5a52 Merge pull request #70 from leanprover/hbv/fix67
+COMPARATOR SOURCE IDENTITY: PASS
+leanprover/lean4:v4.33.0
+Cloning into 'landrun'...
+HEAD is now at 573aa72 docs: note that setuid binaries cannot gain privileges inside landrun
+LANDRUN SOURCE IDENTITY: PASS
+=== GO REQUIREMENTS ===
+module github.com/zouuup/landrun
+
+go 1.26.0
+
+require (
+	github.com/landlock-lsm/go-landlock v0.11.2
+	github.com/urfave/cli/v3 v3.14.0
+)
+
+require (
+	golang.org/x/sys v0.49.0 // indirect
+	kernel.org/pub/linux/libs/security/libcap/psx v1.2.78 // indirect
+)
+go version go1.18.1 linux/amd64
+=== RUST ===
+rustc 1.100.0 (0ef1bc386 2026-11-09)
+cargo 1.100.0 (3acc79c0c 2026-11-05)
+=== EXISTING LEAN 4.33 ===
+=== AVAILABLE STORAGE ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  181G   14G  94% /
+=== FRESH SOLUTION CHECKOUT ===
+FRESH CHECKOUT: PASS

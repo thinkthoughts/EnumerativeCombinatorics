@@ -1,0 +1,995 @@
+
+=== rlt-lanyon-vps-replay/rlt-lanyon/.lake ===
+8.1G	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake
+--- Tracked files ---
+--- Dependency repository status ---
+PACKAGE: Cli
+88679d088c9720c27ebdf2ba4dafe17341747f94
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+Commits not in local remote refs:
+PACKAGE: Qq
+38d591e778f100aec9762bb582f9c7f55f50e9dc
+Commits not in local remote refs:
+PACKAGE: aesop
+a7dbf0c63b694e47f425f3dcddbc0e178bb432d3
+Commits not in local remote refs:
+PACKAGE: batteries
+023ce7d62a0531e22a5331e20b587817a80d49ff
+Commits not in local remote refs:
+PACKAGE: importGraph
+7e9612bf0b9ee66db3cb5b9988a35afc706f5a12
+Commits not in local remote refs:
+PACKAGE: mathlib
+81a5d257c8e410db227a6665ed08f64fea08e997
+Commits not in local remote refs:
+PACKAGE: plausible
+e12c1910fe855cbfc38803cd4e55543906d5fa62
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+6e311e2a844da9b2cc3971187df2fe0066947b93
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== rlt-lanyon-001-replay/rlt-lanyon/.lake ===
+7.8G	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake
+--- Tracked files ---
+--- Dependency repository status ---
+PACKAGE: Cli
+88679d088c9720c27ebdf2ba4dafe17341747f94
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+Commits not in local remote refs:
+PACKAGE: Qq
+38d591e778f100aec9762bb582f9c7f55f50e9dc
+Commits not in local remote refs:
+PACKAGE: aesop
+a7dbf0c63b694e47f425f3dcddbc0e178bb432d3
+Commits not in local remote refs:
+PACKAGE: batteries
+023ce7d62a0531e22a5331e20b587817a80d49ff
+Commits not in local remote refs:
+PACKAGE: importGraph
+7e9612bf0b9ee66db3cb5b9988a35afc706f5a12
+Commits not in local remote refs:
+PACKAGE: mathlib
+81a5d257c8e410db227a6665ed08f64fea08e997
+Commits not in local remote refs:
+PACKAGE: plausible
+e12c1910fe855cbfc38803cd4e55543906d5fa62
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+6e311e2a844da9b2cc3971187df2fe0066947b93
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== openai-math-378/lean/.lake ===
+8.4G	/home/dan/openai-math-378/lean/.lake
+--- Tracked files ---
+--- Dependency repository status ---
+PACKAGE: AINTLIB
+160e446617a2168c34c95bbe7a76c4105b392434
+ M lakefile.toml
+ M lean-toolchain
+ M projects/Chebotarev/CebotarevDensity/Abelian.lean
+ M projects/Chebotarev/CebotarevDensity/Cyclotomic.lean
+ M projects/Chebotarev/CebotarevDensity/CyclotomicNormResidue.lean
+ M projects/Chebotarev/CebotarevDensity/FixedFieldDensity.lean
+ M projects/Chebotarev/CebotarevDensity/ForMathlib/CharacterOrthogonality.lean
+ M projects/Chebotarev/CebotarevDensity/ForMathlib/IdealCongruenceCount.lean
+ M projects/Chebotarev/CebotarevDensity/ForMathlib/LatticePointCount.lean
+ M projects/Chebotarev/CebotarevDensity/ForMathlib/NormLeOneLipschitz.lean
+ M projects/Chebotarev/CebotarevDensity/Frobenius.lean
+ M projects/Chebotarev/CebotarevDensity/Main.lean
+ M projects/Chebotarev/CebotarevDensity/NumberFieldEulerProduct.lean
+ M projects/Chebotarev/CebotarevDensity/ZetaProduct.lean
+ M projects/DedekindResidue/DedekindResidue/AuxiliaryFunction.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/AnalyticControl.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/Existence.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/FunctionalEquation.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/HeckeTheta.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/MellinAgreement.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/PoissonLattice.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/PoissonSummation.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/ThetaEstimates.lean
+ M projects/DedekindResidue/DedekindResidue/CompletedZeta/ThetaLattice.lean
+ M projects/DedekindResidue/DedekindResidue/ExplicitFormula/FourierJordan.lean
+ M projects/DedekindResidue/DedekindResidue/ExplicitFormula/GammaSide.lean
+ M projects/DedekindResidue/DedekindResidue/ExplicitFormula/PrimeSide.lean
+ M projects/DedekindResidue/DedekindResidue/ExplicitFormula/ZeroCapture.lean
+ M projects/DedekindResidue/DedekindResidue/Lemma2.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/BernoulliGeneralized.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/Characters.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/GaussSum/Basic.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/GaussSum/SignInvariant/BlockDeterminant.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/GaussSum/SignInvariant/BranchChoice.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/GaussSum/SignInvariant/Operator.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/GaussSum/SignInvariant/Trace.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/LValueAtOne/Defs.lean
+ M projects/FltRegularBernoulli/BernoulliRegular/LValueAtOne/Even.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/CharP.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/Differential.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/EvalGroup.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/FormalGroup.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/FormalGroupAssoc.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/FormalGroupCorrespondence.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/FormalGroupLawSpec.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/InvariantDiff.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/Inverse.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/Logarithm.lean
+ M projects/HasseWeil/HasseWeil/FormalGroup/PDeriv.lean
+ M projects/HasseWeil/HasseWeil/Foundation/AdditionPullback.lean
+ M projects/HasseWeil/HasseWeil/Foundation/AdditionPullback/Differential.lean
+ M projects/HasseWeil/HasseWeil/Foundation/AdditionPullback/SilvermanIV14.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Auxiliary/DiffQuotientRule.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Auxiliary/EllipticDivisibilitySequence.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Basic.lean
+ M projects/HasseWeil/HasseWeil/Foundation/BridgeFrobenius.lean
+ M projects/HasseWeil/HasseWeil/Foundation/ChordExpansion.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Differentials.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/Divisors.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/EffectiveSumReduce.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/Miller.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/MillerAllChar.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/PicZero.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/PicZeroPushforward.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/ProjectiveDivisor.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Divisor/PushforwardDivisor.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Fiber/AFConditional.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Fiber/GenericFiber.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Frobenius/FrobeniusFixedPoint.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/IntegralClosure.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Map/CoordHomFinite.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Map/CurveMap.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Map/CurveMapBaseChange.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Ramification/InseparableDegree.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Ramification/PoleOrderParity.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Ramification/RamificationAtInfinity.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Transcendence.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/AlgebraicNonNegOrd.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/Infinity.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/NoFinitePolesBridge.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/NormValuation.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/RankOneDomination.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/SmoothPointTranslate.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Curves/Valuation/Valuation.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/AffinePointMap.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/DifferentialOrd.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/GenericPoint.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/GenericPointZsmul.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/MulByIntSamePlace.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/MulByIntUnramified.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/SeparableKernelTorsor.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/TranslateOrdInfty.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/TranslateValuation.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/Translation.lean
+ M projects/HasseWeil/HasseWeil/Foundation/EC/TranslationOrd.lean
+ M projects/HasseWeil/HasseWeil/Foundation/LocalExpansion.lean
+ M projects/HasseWeil/HasseWeil/Foundation/MulByIntPullback.lean
+ M projects/HasseWeil/HasseWeil/Foundation/OmegaCoeffMulByIntFiniteField.lean
+ M projects/HasseWeil/HasseWeil/Foundation/OmegaPullbackCoeff.lean
+ M projects/HasseWeil/HasseWeil/Foundation/OrdAtInftyBridge.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Ramification.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Valuation.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Verschiebung/Genuine.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Verschiebung/PurelyInsep.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Verschiebung/QthRoots.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Verschiebung/Route2Universal.lean
+ M projects/HasseWeil/HasseWeil/Foundation/Verschiebung/UniversalQthRootWitness.lean
+ M projects/HasseWeil/HasseWeil/Foundation/WallA/VSideDual.lean
+ M projects/HasseWeil/HasseWeil/Foundation/WronskianAux.lean
+ M projects/HasseWeil/HasseWeil/Foundation/WronskianAux/CNorm.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/Infrastructure.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/PointCount.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/PoleDivisorFallback.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/PoleDivisorTwoTorsion.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/Primitives.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/SepDegreeEqPointCount.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/SepDegreeWitnesses.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/Separability.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Constancy.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/DivisorPullback.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/DivisorTranslate.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Fiber.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/FrobMatrixData.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/FrobeniusDivisorGalois.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/FrobeniusGenericCovariance.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/HfactLemma.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/OneSubDualDivisor.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/OneSubFrobeniusBaseChangeWitnesses.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/PairingNondeg.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/PairingProps.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/PencilDualDivisor.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Pullback.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Scaling/FrobeniusGalois.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Scaling/OneSub.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/Scaling/Separable.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/SigmaBridge.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/TorsionKernelRational.lean
+ M projects/HasseWeil/HasseWeil/HasseBound/WeilPairing/TorsionModule.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/BaseChange/Basic.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/BaseChange/Concrete.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/Basic.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/ClassGroup.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/FormalSeries.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/Frobenius/FunctionField.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/Frobenius/OrdAtInfty.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/FunctionField.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/GroupHom/PicZero.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/Kernel.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/OmegaCoeffViaFormalGroup.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/OrdTransport.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/SeparableWitnessReductions.lean
+ M projects/HasseWeil/HasseWeil/Isogeny/VerschiebungFactorization.lean
+ M projects/HasseWeil/HasseWeil/Pic0/ClassGroupNorm.lean
+ M projects/HasseWeil/HasseWeil/Pic0/PicDual.lean
+ M projects/HasseWeil/HasseWeil/Pic0/ToClassSurjective.lean
+?? projects/Chebotarev/CebotarevDensity/AbsoluteDegreeOneDensity.lean
+?? projects/Chebotarev/CebotarevDensity/ForMathlib/TsumFiberBound.lean
+?? projects/HasseWeil/HasseWeil/Foundation/WronskianAux/Prefix.lean
+Commits not in local remote refs:
+PACKAGE: AbsorptionCutoff
+41c45c6d72e979419e46224bb7b4be5cee31f2b5
+ M AbsorptionCutoff/Supercritical/Renewal.lean
+ M AbsorptionCutoff/Supercritical/RenewalApprox.lean
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: BibtexQuery
+4d8616fd4870d0a3453d845770833eac7951fe1c
+Commits not in local remote refs:
+PACKAGE: ClassFieldTheory
+2eb22d6485af45f29c5219de6c49f196a61c4f49
+ M Lean4/ClassFieldTheory/AbstractClassFieldTheory/Reciprocity/Construction/MainTransferFrobeniusGeometry.lean
+ M Lean4/ClassFieldTheory/AlgebraicNumberTheory/AdeleBaseChange.lean
+ M Lean4/ClassFieldTheory/AlgebraicNumberTheory/Idele/NormTopology/ExtensionBehavior.lean
+ M Lean4/ClassFieldTheory/AlgebraicNumberTheory/RayClass/Ideal.lean
+ M Lean4/ClassFieldTheory/Definitions/ConductorsAndRayClassFields/RayClassIdealModulusProjection.lean
+ M Lean4/ClassFieldTheory/Definitions/ConductorsAndRayClassFields/RayClassOfFinitePrime.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/ArithmeticRayClassFieldReciprocity.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/HilbertClassFieldReciprocity/BigActual.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/RationalFiniteNormTransfer/Representatives.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertPrincipalization.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertTowerRealization.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/AbstractFixedFieldGlobalNormResidue.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtin.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/FiniteGaloisRealizationCore.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalHilbertSymbol/FinitePlaceFiniteSupport.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturality.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/IdeleClassDirectLimitAbstractFixedField.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/IdeleClassDirectLimitCore.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryField.lean
+ M Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtin.lean
+ M Lean4/ClassFieldTheory/LocalClassFieldTheory/Finite/LocalReciprocity/FiniteResidueFinrankTransfer.lean
+ M Lean4/ClassFieldTheory/LocalClassFieldTheory/Finite/LocalReciprocity/FixedFieldNormResidueNaturality.lean
+ M Lean4/ClassFieldTheory/LocalClassFieldTheory/Finite/LocalReciprocity/LocalResidueDatum.lean
+ M Lean4/ClassFieldTheory/LubinTate/Padic/CompletedChangedUniformizerFixedField.lean
+ M Lean4/GaloisCohomology/Cyclic/Herbrand/HerbrandLowDegree/Basic.lean
+ M Lean4/ValuedFieldTheory/LocalField/Padic/UnitDecomposition.lean
+ M lakefile.toml
+ M lean-toolchain
+?? Lean4/ClassFieldTheory/AbstractClassFieldTheory/Reciprocity/Construction/MainTransferFrobeniusRestriction.lean
+?? Lean4/ClassFieldTheory/AbstractClassFieldTheory/Reciprocity/Construction/MainTransferFrobeniusSubgroup.lean
+?? Lean4/ClassFieldTheory/AbstractClassFieldTheory/Reciprocity/Construction/MainTransferNormOrbitEquiv.lean
+?? Lean4/ClassFieldTheory/AbstractClassFieldTheory/Reciprocity/Construction/MainTransferNormOrbitMk.lean
+?? Lean4/ClassFieldTheory/AlgebraicNumberTheory/RayClass/IdealApproximation.lean
+?? Lean4/ClassFieldTheory/AlgebraicNumberTheory/RayClass/IdealGroups.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/ArithmeticRayClassFieldReciprocityBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/ArithmeticRayClassFieldReciprocityEvaluation.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/ArithmeticRayClassFieldReciprocityNormResidue.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/HilbertClassFieldReciprocity/BigActualData.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/GlobalClassFields/HilbertClassFieldReciprocity/BigActualEquiv.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertPrincipalizationBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertPrincipalizationClassGroup.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertPrincipalizationIdele.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertTowerRealizationBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertTowerRealizationEmbedding.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertTowerRealizationNorm.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/IdealClassFieldTheory/SmallHilbertTowerRealizationSecond.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/AbstractFixedFieldGlobalNormResidueEmbeddedReciprocity.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/AbstractFixedFieldGlobalNormResidueEmbeddings.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/AbstractFixedFieldGlobalNormResidueFixedFields.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/AbstractFixedFieldGlobalNormResidueNormClasses.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinComparison.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinCompositum.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinCoordinates.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinFiniteLayer.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/CyclotomicAbstractFixedFieldArtinFiniteRestriction.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityAbelianValues.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityEmbeddedValues.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityExtensionValues.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityFixedBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityFixedComparison.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityTowerBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityTowerNorm.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityTowerRestriction.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/GlobalNormResidueNaturalityTransports.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryFieldAutomorphisms.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryFieldBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryFieldExistence.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryFieldFixedFields.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/LocalGlobalArtinCompatibility/FinitePadicAuxiliaryFieldNormRestriction.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/PowerResidueReciprocityBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/PowerResidueReciprocityCorrection.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/PowerResidueReciprocityGlobal.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/PowerResidueReciprocityLocalSymbols.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinAction.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinBase.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinPadic.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinPrincipal.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinTower.lean
+?? Lean4/ClassFieldTheory/GlobalClassFieldTheory/Reciprocity/RationalCyclotomicFinitePlaceArtinTransport.lean
+Commits not in local remote refs:
+PACKAGE: Cli
+e92c9f15fdfacc8536f31cfb3b7ad26c3c8cd204
+Commits not in local remote refs:
+PACKAGE: LeanArchitect
+468e8f58fb4ad6e6ad672a08da6d0d0531e95a97
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+ddf04cf3949fa556442341e87d47f9f6e6074707
+Commits not in local remote refs:
+PACKAGE: MD4Lean
+31907cc18f48a95384f99cee5582c00fb39e0f67
+Commits not in local remote refs:
+PACKAGE: PrimeCert
+0803c2f6bd289c09704c7d352bb8fcf770cbb9b2
+Commits not in local remote refs:
+PACKAGE: PrimeNumberTheoremAnd
+c39a751132c88b6e8080b74c74023fd95b3d8be0
+ M PrimeNumberTheoremAnd/Fourier.lean
+ M PrimeNumberTheoremAnd/IEANTN/Mertens.lean
+ M PrimeNumberTheoremAnd/PerronFormula.lean
+ M PrimeNumberTheoremAnd/SmoothExistence.lean
+ M PrimeNumberTheoremAnd/Sobolev.lean
+ M PrimeNumberTheoremAnd/Wiener.lean
+ M lakefile.toml
+ M lean-toolchain
+?? PrimeNumberTheoremAnd/Catalan.lean
+?? PrimeNumberTheoremAnd/Catalan/
+?? PrimeNumberTheoremAnd/Erdos970.lean
+?? PrimeNumberTheoremAnd/Erdos970/
+?? PrimeNumberTheoremAnd/SiegelZeros/
+?? PrimeNumberTheoremAnd/ZetaFive.lean
+?? PrimeNumberTheoremAnd/ZetaFive/
+Commits not in local remote refs:
+PACKAGE: Qq
+6a489d9af5d0c47e5b259e2e8bcdfc1811b5a259
+Commits not in local remote refs:
+PACKAGE: SphereEversion
+9c53f91e2a281199163ecea04dc4976cb79e2076
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: StrongPNT
+2f5835c322314f55f1026ec2f139d704b7c45c69
+ M lakefile.toml
+ M lean-toolchain
+?? StrongPNT/Erdos970.lean
+?? StrongPNT/Erdos970/
+Commits not in local remote refs:
+PACKAGE: TauCeti
+3bed7e37f3c504a99e8c07e9f309540812a7aa90
+Commits not in local remote refs:
+PACKAGE: UnicodeBasic
+0e569d08b6443ce0908d356884c765397253e2f0
+Commits not in local remote refs:
+PACKAGE: Zeta3Irrational
+e8785315a01c8fbcddaa0fc03b3c8b29a61bc1f1
+ M Zeta3Irrational.lean
+ M Zeta3Irrational/Basic.lean
+ M Zeta3Irrational/Bound.lean
+ M Zeta3Irrational/Equality.lean
+ M Zeta3Irrational/Integral.lean
+ M Zeta3Irrational/LegendrePoly.lean
+ M Zeta3Irrational/LinearForm.lean
+ M Zeta3Irrational/d.lean
+ M lakefile.lean
+ M lean-toolchain
+?? Zeta3Irrational/PrimeCounting.lean
+Commits not in local remote refs:
+PACKAGE: aesop
+355695d523e41d0554926416cba2a2b3544fbbc9
+Commits not in local remote refs:
+PACKAGE: batteries
+f2effa3d803fda822b1f97b806c47cf2adfbcbc2
+Commits not in local remote refs:
+PACKAGE: belyi
+9ce4d3f793d3bc831f2fc7214b7dbad90ea012d8
+ M Belyi/Converse/ConstantFamily.lean
+ M Belyi/Converse/HomDescent.lean
+ M Belyi/Converse/IsoDescent.lean
+ M Belyi/Converse/Points.lean
+ M Belyi/Converse/Spread.lean
+ M Belyi/Curve/Descent.lean
+ M Belyi/CurveField/KummerStep.lean
+ M Belyi/CurveField/Point.lean
+ M Belyi/P1/BaseChange.lean
+ M Belyi/P1/BaseChangeIso.lean
+ M Belyi/P1/PointsBaseChange.lean
+ M Belyi/P1/PolynomialMap.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: carleson
+306ae5b29300771aece1aa39f0a939183cc59486
+ M Carleson/Calculations.lean
+ M Carleson/Defs.lean
+ M Carleson/DoublingMeasure.lean
+ M Carleson/LipschitzNorm.lean
+ M Carleson/ProofData.lean
+ M Carleson/ToMathlib/Annulus.lean
+ M Carleson/ToMathlib/BoundedFiniteSupport.lean
+ M Carleson/ToMathlib/CoveredByBalls.lean
+ M Carleson/ToMathlib/Data/ENNReal.lean
+ M Carleson/ToMathlib/ENorm.lean
+ M Carleson/ToMathlib/HardyLittlewood.lean
+ M Carleson/ToMathlib/Interval.lean
+ M Carleson/ToMathlib/MeasureTheory/Integral/Average.lean
+ M Carleson/ToMathlib/MeasureTheory/Integral/IntegrableOn.lean
+ M Carleson/ToMathlib/MeasureTheory/Integral/Lebesgue.lean
+ M Carleson/ToMathlib/MeasureTheory/Measure/IsDoubling.lean
+ M Carleson/ToMathlib/MeasureTheory/Measure/NNReal.lean
+ M Carleson/ToMathlib/Misc.lean
+ M Carleson/ToMathlib/Order/ConditionallyCompleteLattice/Basic.lean
+ M Carleson/ToMathlib/Order/ConditionallyCompleteLattice/Indexed.lean
+ M Carleson/ToMathlib/RealInterpolation/InterpolatedExponents.lean
+ M Carleson/ToMathlib/RealInterpolation/Main.lean
+ M Carleson/ToMathlib/RealInterpolation/Minkowski.lean
+ M Carleson/ToMathlib/RealInterpolation/Misc.lean
+ M Carleson/ToMathlib/WeakType.lean
+ M Carleson/TwoSidedCarleson/Basic.lean
+ M Carleson/TwoSidedCarleson/WeakCalderonZygmund.lean
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: checkdecls
+3d425859e73fcfbef85b9638c2a91708ef4a22d4
+Commits not in local remote refs:
+PACKAGE: doc-gen4
+953c8992d174b4e56955e01e101d46668c68f2bb
+Commits not in local remote refs:
+953c899 chore: bump toolchain to v4.34.1
+PACKAGE: elliptic-curves
+bebec3fc9f2602e81c83e5236789572a541c85fb
+ M EllipticCurves/FormalGroup/DividedDiffDiagonal.lean
+ M EllipticCurves/FormalGroup/InvariantDifferentialInvariance.lean
+ M EllipticCurves/FormalGroup/LogAdditivity.lean
+ M EllipticCurves/FormalGroup/Logarithm.lean
+ M EllipticCurves/FormalGroup/MvPowerSeriesCurry.lean
+ M EllipticCurves/FormalGroup/MvPowerSeriesPderiv.lean
+ M EllipticCurves/FormalGroup/VietaDifferential.lean
+ M EllipticCurves/FunctionField/CoordinateRingBaseChange.lean
+ M EllipticCurves/FunctionField/CoordinateRingNormalAlgClosed.lean
+ M EllipticCurves/FunctionField/FunctionFieldGaloisDescent.lean
+ M EllipticCurves/FunctionField/LocalRingNormal.lean
+ M EllipticCurves/FunctionField/PlaceDegreeComparison.lean
+ M EllipticCurves/FunctionField/PlaceOrder.lean
+ M EllipticCurves/FunctionField/ProjectiveDivisor.lean
+ M EllipticCurves/Reduction/FormalGroupTangent.lean
+ M EllipticCurves/TateModule/Continuity.lean
+ M EllipticCurves/Torsion/NormEDSHomogeneous.lean
+ M EllipticCurves/Torsion/TwoTorsionSplittingField.lean
+ M EllipticCurves/Torsion/WardR1.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: fixed-point-theorems
+770940ddf9878cf61952ed53d910b92bca841838
+ M FixedPointTheorems/apply_cubical_sperner.lean
+ M FixedPointTheorems/brouwer.lean
+ M FixedPointTheorems/convex_homeos.lean
+ M FixedPointTheorems/cubical_sperner.lean
+ M FixedPointTheorems/cubical_sperner_prep.lean
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: formal-schemes
+51aa935079537bf4dc580751a6e70727fb23ca93
+ M FormalSchemes/AdicCompletionLimit.lean
+ M FormalSchemes/FormalSpectrum.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: genl
+ea2846c877d1e16d8f0b911a5fed07f5ee69eaaf
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: gromov
+8db79f13cf211b570e3116301d91379fbc01cf3e
+ M Gromov/BoundedDoubling.lean
+ M Gromov/Complexification.lean
+ M Gromov/Convolution.lean
+ M Gromov/CutoffInequality.lean
+ M Gromov/Defs.lean
+ M Gromov/Defs/Convolution.lean
+ M Gromov/Defs/LipschitzH.lean
+ M Gromov/Defs/Measure.lean
+ M Gromov/Defs/WordMetric.lean
+ M Gromov/FormalConjecturesCheck.lean
+ M Gromov/Gromov.lean
+ M Gromov/GrowthZero.lean
+ M Gromov/Harmonic.lean
+ M Gromov/Harmonic/CaseOne.lean
+ M Gromov/Harmonic/Convolution.lean
+ M Gromov/Harmonic/LaplaceLinear.lean
+ M Gromov/Harmonic/MuConv.lean
+ M Gromov/Harmonic/Proposition318.lean
+ M Gromov/Harmonic/SelfAdjoint.lean
+ M Gromov/HarmonicR2.lean
+ M Gromov/Laplace.lean
+ M Gromov/Lemma326.lean
+ M Gromov/LipschitzNorm.lean
+ M Gromov/MatrixSubsum.lean
+ M Gromov/MatrixSubsum/Subsums.lean
+ M Gromov/NilpotentFinite.lean
+ M Gromov/Packing.lean
+ M Gromov/Poincare.lean
+ M Gromov/QuadraticForm.lean
+ M Gromov/Representation.lean
+ M Gromov/RhoAbelian.lean
+ M Gromov/Theorem31Input.lean
+ M Gromov/Theorem323.lean
+ M Gromov/Theorem38.lean
+ M Gromov/ThreeTwoGenerates.lean
+ M Gromov/ThreeTwoGrowth.lean
+ M Gromov/ToMathlib/Analysis/Matrix/StarNormalEigen.lean
+ M Gromov/ToMathlib/Analysis/Matrix/Unitary.lean
+ M Gromov/ToMathlib/Data/List/Infix.lean
+ M Gromov/ToMathlib/GroupTheory/Closure.lean
+ M Gromov/ToMathlib/LinearAlgebra/Matrix/Det.lean
+ M Gromov/ToMathlib/LinearAlgebra/Matrix/PosDef.lean
+ M Gromov/Unipotent/Commutator.lean
+ M Gromov/Unipotent/FG.lean
+ M Gromov/Unipotent/GammaN.lean
+ M Gromov/UnipotentGromov.lean
+ M Gromov/Unitary/Basic.lean
+ M Gromov/Unitary/CentralTrivial.lean
+ M Gromov/Unitary/HnEps.lean
+ M Gromov/Unitary/HnLowerBound.lean
+ M Gromov/Unitary/Packing.lean
+ M Gromov/Unitary/WeylTrick.lean
+ M Gromov/Unitary/Words.lean
+ M Gromov/UnitaryGromov.lean
+ M Gromov/VWrapper.lean
+ M Gromov/Vendor/Carleson/ToMathlib/Analysis/Convolution.lean
+ M Gromov/Vendor/Carleson/ToMathlib/MeasureTheory/Function/LpSeminorm/Basic.lean
+ M Gromov/Vendor/Carleson/ToMathlib/MeasureTheory/Integral/MeanInequalities.lean
+ M Gromov/Vendor/Carleson/ToMathlib/MeasureTheory/Measure/Haar/Unique.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+?? Gromov/PolynomialGrowth.lean
+Commits not in local remote refs:
+PACKAGE: heights
+721496ca4c158e511d25d8ccf6bfe8503eda73c1
+ M Heights/Absolute/Extension.lean
+ M Heights/Curve/Integrality.lean
+ M Heights/Different/NumberField.lean
+ M Heights/Different/SerreBound.lean
+ M Heights/Different/SerreCore.lean
+ M Heights/IdealFactorization.lean
+ M Heights/LatticePointMapTopology.lean
+ M Heights/ModularJ.lean
+ M Heights/PeriodPairScaling.lean
+ M Heights/VariableChangeAnalytic.lean
+ M Heights/WeierstrassFiniteAnalytic.lean
+ M Heights/WeierstrassInfinityAnalytic.lean
+ M Heights/WeierstrassPrincipalPart.lean
+ M Heights/WeierstrassSurjectivity.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: importGraph
+e928b72544873815af278d38681b31c0293588e3
+Commits not in local remote refs:
+PACKAGE: iut
+d9465c111ec4073709f67e9fccec7e3eb374a816
+ M Iut/Anabelian/Genuine/Homs.lean
+ M Iut/Anabelian/Genuine/Punctured.lean
+ M Iut/Anabelian/Model.lean
+ M Iut/Anabelian/Torsion.lean
+ M Iut/Concrete/LocalConstruct/ArchLogShell.lean
+ M Iut/Concrete/LocalConstruct/Haar.lean
+ M Iut/Concrete/LocalConstruct/Integral.lean
+ M Iut/Concrete/LocalConstruct/LogShell.lean
+ M Iut/Concrete/ModEllRepConstruct.lean
+ M Iut/Concrete/ModEllRepGalois.lean
+ M Iut/Concrete/SL2Image.lean
+ M Iut/Cor312/ThetaData/PlacesOver.lean
+ M Iut/Cor312/ThetaData/TateStructureTransport.lean
+ M Iut/Torsion/EDS.lean
+ M Iut/Tower/SerreBound.lean
+ M Iut/Tower/SerreCore.lean
+ M Iut/Tripod/Basic.lean
+ M Iut/Tripod/CyclicIsogeny.lean
+ M Iut/Tripod/CyclicLocal.lean
+ M Iut/Tripod/CyclicTate.lean
+ M Iut/Tripod/CyclicTorsion.lean
+ M Iut/Tripod/TorsionDegree.lean
+ M Iut/Tripod/TorsionNewton.lean
+ M Iut/Tripod/TpdGalois.lean
+ M Iut/Tripod/TpdInertia.lean
+ M Iut/Tripod/TpdTorsionRep.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: leancert
+7f91b6eb3567437f6cfac03ed279706603ee22f4
+Commits not in local remote refs:
+PACKAGE: leansqlite
+f9cdb9eacb5c8b8ecc02ee9fd9e568d7d28c1416
+Commits not in local remote refs:
+PACKAGE: mathlib
+d13f23b723b8a846827a245b89c10fc7d3f11612
+Commits not in local remote refs:
+d13f23b723 chore: bump toolchain to v4.34.1
+PACKAGE: oka
+75dcdc3faadd10b986afb9283e89902bcdddecd4
+ M Oka/Algebra/Category/ModuleCat/Presheaf/PullbackStalk.lean
+ M Oka/Algebra/Category/ModuleCat/Presheaf/Submodule.lean
+ M Oka/Algebra/Category/ModuleCat/Sheaf/Annihilator.lean
+ M Oka/Algebra/Category/ModuleCat/Sheaf/Coherent/Equivalence.lean
+ M Oka/Algebra/Category/ModuleCat/Sheaf/Coherent/Presentation.lean
+ M Oka/Algebra/Category/ModuleCat/Sheaf/PushforwardContinuous.lean
+ M Oka/Algebra/Category/ModuleCat/Sheaf/Submodule.lean
+ M Oka/Algebra/Category/ModuleCat/Stalk.lean
+ M Oka/Algebra/Homology/DerivedCategory/Ext/MapNatTrans.lean
+ M Oka/Algebra/MvPolynomial/PDeriv.lean
+ M Oka/AlgebraicGeometry/AlgClosed/Basic.lean
+ M Oka/AlgebraicGeometry/GraphClosure.lean
+ M Oka/AlgebraicGeometry/Modules/CocycleTwist.lean
+ M Oka/AlgebraicGeometry/Modules/Coherent.lean
+ M Oka/AlgebraicGeometry/ProjectiveSpace/BaseChange.lean
+ M Oka/AlgebraicGeometry/Spec.lean
+ M Oka/Analysis/Calculus/Implicit.lean
+ M Oka/Analytic/DifferentiableTsum.lean
+ M Oka/Analytic/HartogsRegular.lean
+ M Oka/Analytic/Laurent/Several.lean
+ M Oka/Analytic/Puiseux.lean
+ M Oka/AnalyticSpace/Continuity.lean
+ M Oka/AnalyticSpace/EmptyBase.lean
+ M Oka/AnalyticSpace/FundamentalGroup.lean
+ M Oka/AnalyticSpace/GaloisCategory.lean
+ M Oka/AnalyticSpace/HartogsExtension.lean
+ M Oka/AnalyticSpace/MonicSplitting.lean
+ M Oka/AnalyticSpace/MonoDirectSummand.lean
+ M Oka/AnalyticSpace/PushforwardStalkCoherent.lean
+ M Oka/AnalyticSpace/SeparatedFiniteEtale.lean
+ M Oka/AnalyticSpace/SeparatedFiniteEtaleLimits.lean
+ M Oka/Analytification/GAGA/CartanApprox.lean
+ M Oka/Analytification/GAGA/CechProjectiveAn.lean
+ M Oka/Analytification/GAGA/MittagLeffler.lean
+ M Oka/Analytification/GAGA/Proper/CechProjectiveBox.lean
+ M Oka/Analytification/GAGA/Proper/GAGA3.lean
+ M Oka/Analytification/GAGA/Proper/RelativeBaseChangeTwist.lean
+ M Oka/Analytification/RET/ES/BoundedSections.lean
+ M Oka/Analytification/RET/ES/BoundedSectionsHartogs.lean
+ M Oka/Analytification/RET/ES/CapExtension/ChartReverse.lean
+ M Oka/Analytification/RET/ES/Codim2/BPointConfig.lean
+ M Oka/Analytification/RET/ES/Codim2/NormalCrossingsBasis.lean
+ M Oka/Analytification/RET/ES/Codim2/PuiseuxCoord.lean
+ M Oka/Analytification/RET/ES/CurveEtale.lean
+ M Oka/Analytification/RET/ES/CurveSections.lean
+ M Oka/Analytification/RET/ES/CurveSetup.lean
+ M Oka/Analytification/RET/ES/FiniteCoherent.lean
+ M Oka/Analytification/RET/ES/NormalToSmooth.lean
+ M Oka/Analytification/RET/ES/Normalization.lean
+ M Oka/Analytification/RET/ES/ReflexiveHull.lean
+ M Oka/Analytification/RET/ES/SmoothLocus.lean
+ M Oka/Analytification/RET/ES/SmoothSections.lean
+ M Oka/Analytification/RET/ES/SmoothSetup.lean
+ M Oka/CategoryTheory/GlueData.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace/CoherentModuleOpenEmbedding.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace/CoherentModuleSections.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace/CoherentPushforwardClosedEmbedding.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace/HomSheafCoherent.lean
+ M Oka/Geometry/RingedSpace/LocallyRingedSpace/Modules.lean
+ M Oka/Geometry/RingedSpace/ZeroLocus.lean
+ M Oka/LocalOkaRing.lean
+ M Oka/Nullstellensatz/Germ.lean
+ M Oka/OkaLemma.lean
+ M Oka/RingTheory/IntegralClosureEtale.lean
+ M Oka/RingTheory/MilnorPatching.lean
+ M Oka/RingTheory/MvPolynomial/LaurentAway.lean
+ M Oka/RingTheory/MvPolynomial/Localization.lean
+ M Oka/RingTheory/SmoothCodimOne.lean
+ M Oka/Topology/Sheaves/Cohomology/ClosedEmbedding.lean
+ M Oka/Topology/Sheaves/Cohomology/MayerVietoris.lean
+ M Oka/Topology/Sheaves/Cohomology/MayerVietorisNatural.lean
+ M Oka/Topology/Sheaves/Cohomology/PushforwardAcyclic.lean
+ M Oka/Topology/Sheaves/QuotientPresheaf.lean
+ M Oka/Topology/Sheaves/Stalks.lean
+ M Oka/Uniformization/CoveringLift.lean
+ M Oka/Uniformization/Depth.lean
+ M Oka/Uniformization/FEtTransitive.lean
+ M Oka/Uniformization/Integrality.lean
+ M Oka/Uniformization/PmDeck.lean
+ M Oka/Uniformization/R3.lean
+ M Oka/Uniformization/SL2Facts.lean
+ M Oka/Uniformization/Uniqueness.lean
+ M Oka/Weierstrass.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: orbicurve-cores
+61616dcd77fbe45c083a8ebfa7cc80728f86e841
+ M OrbicurveCores/ArithTraces.lean
+ M OrbicurveCores/Core.lean
+ M OrbicurveCores/ForMathlib/ComplexEmbedding.lean
+ M OrbicurveCores/Fuchsian/Commensurator.lean
+ M OrbicurveCores/Fuchsian/DenseSubgroup.lean
+ M OrbicurveCores/M2/BoundaryMeasure.lean
+ M OrbicurveCores/M2/Final.lean
+ M OrbicurveCores/M2/Furstenberg.lean
+ M OrbicurveCores/M2/FurstenbergLimit.lean
+ M OrbicurveCores/M2/HopfCoords.lean
+ M OrbicurveCores/M2/Superrigid.lean
+ M OrbicurveCores/M2/TraceField.lean
+ M OrbicurveCores/S1/OrbLift.lean
+ M OrbicurveCores/S1/Rigidity/Lift.lean
+ M OrbicurveCores/Sharpness.lean
+ M OrbicurveCores/Takeuchi.lean
+ M OrbicurveCores/U2/Assembly.lean
+ M OrbicurveCores/U2/CoreMap.lean
+ M OrbicurveCores/U2/GaloisClosure.lean
+ M OrbicurveCores/U2/Noether.lean
+ M OrbicurveCores/U2/R3.lean
+ M OrbicurveCores/U2/Realize.lean
+ M OrbicurveCores/U2/TheoremG.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: pi1
+ca7def953193f861a462aa0831eec8f0a31ff69f
+ M Pi1/FundamentalGroup/Galois.lean
+ M Pi1/Mathlib/RingTheory/Geometric.lean
+ M Pi1/Mathlib/RingTheory/TensorProduct/Basic.lean
+ M Pi1/Orbicurve/BaseChange.lean
+ M Pi1/Orbicurve/CoreCriterion.lean
+ M Pi1/Orbicurve/Descent.lean
+ M Pi1/Orbicurve/EllipticSubfield.lean
+ M Pi1/Orbicurve/Embed.lean
+ M Pi1/Orbicurve/HemiTY.lean
+ M Pi1/Orbicurve/Lefschetz.lean
+ M Pi1/Orbicurve/Morphisms.lean
+ M Pi1/Orbicurve/Pullback.lean
+ M Pi1/Orbicurve/SubfieldGalois.lean
+ M Pi1/Orbicurve/ValuationInertia.lean
+ M Pi1/RingTheory/FiniteEtale/Basic.lean
+ M Pi1/RingTheory/UnramifiedValuation.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: plausible
+118aa17ee84656b8bd727fef7c458ee8c833385c
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+106ff4fafc74ef4ac99d81dbf3ab399118f497a5
+Commits not in local remote refs:
+PACKAGE: rellich-kondrachov
+70f85d4c1bf99c6e7d61e8be4daa6f3664d08d23
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/H1.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Approximation.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/ArzelaAscoli.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Compactness.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/FrechetKolmogorov.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Kernels.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Smoothing.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/Transfer.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/L2Compactness/TranslationIntegral.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/Rellich.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/Translation.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/TranslationEstimate.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/TranslationEstimateH1.lean
+ M RellichKondrachov/Analysis/FunctionalSpaces/Sobolev/Euclidean/TranslationEstimateL2.lean
+ M RellichKondrachov/MeasureTheory/Function/LpSpace/Restrict.lean
+Commits not in local remote refs:
+PACKAGE: schoenflies-lean
+05a43d29cde026618777db3d4e4316204ccca237
+ M Schoenflies/Accessible.lean
+ M Schoenflies/ArcCollars.lean
+ M Schoenflies/ArcComplement.lean
+ M Schoenflies/ArcComplementPrep.lean
+ M Schoenflies/ArcMonotone.lean
+ M Schoenflies/BoundaryAnchors.lean
+ M Schoenflies/BoundaryContinuity2.lean
+ M Schoenflies/BoundaryCycles.lean
+ M Schoenflies/Bounded.lean
+ M Schoenflies/CommonSubdivision.lean
+ M Schoenflies/Concatenate.lean
+ M Schoenflies/Direction.lean
+ M Schoenflies/Endgame.lean
+ M Schoenflies/FaceCyclesProof.lean
+ M Schoenflies/FiniteTransfer.lean
+ M Schoenflies/FiniteTransferTarget.lean
+ M Schoenflies/FiniteTransferTargetMesh.lean
+ M Schoenflies/FreshDenseSelection.lean
+ M Schoenflies/GeneratedStructure.lean
+ M Schoenflies/Graph/Cycle.lean
+ M Schoenflies/Graph/Degree.lean
+ M Schoenflies/Graph/K33Land.lean
+ M Schoenflies/Graph/OuterFace.lean
+ M Schoenflies/Graph/PathGraph.lean
+ M Schoenflies/Graph/Tree.lean
+ M Schoenflies/GridAttach.lean
+ M Schoenflies/InitialPair.lean
+ M Schoenflies/InitialPairFixed.lean
+ M Schoenflies/Inversion.lean
+ M Schoenflies/Jordan.lean
+ M Schoenflies/LimitMap.lean
+ M Schoenflies/LocallyPolygonal.lean
+ M Schoenflies/MatchedSplit.lean
+ M Schoenflies/ModelCurve.lean
+ M Schoenflies/OuterChain.lean
+ M Schoenflies/OverlayExtension.lean
+ M Schoenflies/OverlayGraph.lean
+ M Schoenflies/Parity.lean
+ M Schoenflies/ParitySplitting.lean
+ M Schoenflies/PolyArcRealize.lean
+ M Schoenflies/PolyLocal.lean
+ M Schoenflies/PrePolygonArc.lean
+ M Schoenflies/QuantitativeForwardStages.lean
+ M Schoenflies/QuantitativeRecursion.lean
+ M Schoenflies/Realization.lean
+ M Schoenflies/RealizeSplit.lean
+ M Schoenflies/RealizeSubdiv.lean
+ M Schoenflies/RefinementStars.lean
+ M Schoenflies/SimpleArc.lean
+ M Schoenflies/SkeletonAccess.lean
+ M Schoenflies/SkeletonLocal.lean
+ M Schoenflies/SkeletonSectors.lean
+ M Schoenflies/SourceAttachment.lean
+ M Schoenflies/SourceJoining.lean
+ M Schoenflies/SourceOverlay.lean
+ M Schoenflies/Square.lean
+ M Schoenflies/SquareCycle.lean
+ M Schoenflies/SquareMesh.lean
+ M Schoenflies/SquareMeshClosed.lean
+ M Schoenflies/SquareMeshConnected.lean
+ M Schoenflies/SquareMeshFixed.lean
+ M Schoenflies/SquareMover.lean
+ M Schoenflies/Strip.lean
+ M Schoenflies/StripLocal.lean
+ M Schoenflies/Subarc.lean
+ M Schoenflies/TargetOverlay.lean
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: tate-curves-theta
+ca6c2279d3cea0690cdb01328e727118d5485d68
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+PACKAGE: tempered-fundamental-groups
+2006651f52b70ea2fe3388238c7d9db14d21748f
+ M TemperedFundamentalGroups/Models/Projective.lean
+ M TemperedFundamentalGroups/Models/Specialization.lean
+ M TemperedFundamentalGroups/SemistableReduction/NodeNormal.lean
+ M lake-manifest.json
+ M lakefile.toml
+ M lean-toolchain
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== rlt-research/roms003e-replay-001/project/.lake ===
+5.6G	/home/dan/rlt-research/roms003e-replay-001/project/.lake
+--- Tracked files ---
+fatal: not a git repository (or any of the parent directories): .git
+NO PARENT GIT REPOSITORY
+--- Dependency repository status ---
+PACKAGE: Cli
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+Commits not in local remote refs:
+PACKAGE: Qq
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+Commits not in local remote refs:
+PACKAGE: aesop
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Commits not in local remote refs:
+PACKAGE: batteries
+f5d04a9c4973d401c8c92500711518f7c656f034
+Commits not in local remote refs:
+PACKAGE: importGraph
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+Commits not in local remote refs:
+PACKAGE: mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+Commits not in local remote refs:
+PACKAGE: plausible
+77e08eddc486491d7b9e470926b3dbe50319451a
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+c4919189477c3221e6a204008998b0d724f49904
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== rlt-research/roms004h2-audit-001/fresh-lean/project/.lake ===
+5.6G	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake
+--- Tracked files ---
+fatal: not a git repository (or any of the parent directories): .git
+NO PARENT GIT REPOSITORY
+--- Dependency repository status ---
+PACKAGE: Cli
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+Commits not in local remote refs:
+PACKAGE: Qq
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+Commits not in local remote refs:
+PACKAGE: aesop
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Commits not in local remote refs:
+PACKAGE: batteries
+f5d04a9c4973d401c8c92500711518f7c656f034
+Commits not in local remote refs:
+PACKAGE: importGraph
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+Commits not in local remote refs:
+PACKAGE: mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+Commits not in local remote refs:
+PACKAGE: plausible
+77e08eddc486491d7b9e470926b3dbe50319451a
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+c4919189477c3221e6a204008998b0d724f49904
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== rlt-research/roms004h2-audit-002/fresh-lean/project/.lake ===
+5.6G	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake
+--- Tracked files ---
+fatal: not a git repository (or any of the parent directories): .git
+NO PARENT GIT REPOSITORY
+--- Dependency repository status ---
+PACKAGE: Cli
+02dbd02bc00ec4916e99b04b2245b30200e200d0
+Commits not in local remote refs:
+PACKAGE: LeanSearchClient
+25078369972d295301f5a1e53c3e5850cf6d9d4c
+Commits not in local remote refs:
+PACKAGE: Qq
+fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02
+Commits not in local remote refs:
+PACKAGE: aesop
+5d50b08dedd7d69b3d9b3176e0d58a23af228884
+Commits not in local remote refs:
+PACKAGE: batteries
+f5d04a9c4973d401c8c92500711518f7c656f034
+Commits not in local remote refs:
+PACKAGE: importGraph
+e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b
+Commits not in local remote refs:
+PACKAGE: mathlib
+c44e0c8ee63ca166450922a373c7409c5d26b00b
+Commits not in local remote refs:
+PACKAGE: plausible
+77e08eddc486491d7b9e470926b3dbe50319451a
+Commits not in local remote refs:
+PACKAGE: proofwidgets
+c4919189477c3221e6a204008998b0d724f49904
+Commits not in local remote refs:
+--- Possible evidence files ---
+
+=== SAFETY INVENTORY COMPLETE ===

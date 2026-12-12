@@ -1,0 +1,90 @@
+=== HOME DIRECTORY STORAGE ===
+677M	/home/dan/sensors-becker
+704M	/home/dan/rlt-ti
+744M	/home/dan/retired-research
+837M	/home/dan/openwave-readingpoint
+872M	/home/dan/lean-bgp212
+1.1G	/home/dan/.local
+1.1G	/home/dan/gap-lean4-port-gdt
+1.1G	/home/dan/lg-007f-replay-001
+1.3G	/home/dan/rlt-ext-001-baseline
+1.4G	/home/dan/rlt-ext-001-replay
+1.5G	/home/dan/ElementalTask-RML
+1.8G	/home/dan/rlt-ext-001d-replay
+1.8G	/home/dan/rlt-ext-001f-replay
+1.8G	/home/dan/rt4r-vps-run
+2.3G	/home/dan/rt-6-evidence
+2.4G	/home/dan/.julia
+3.0G	/home/dan/.rustup
+4.0G	/home/dan/rlt-marqov-001a-replay
+4.5G	/home/dan/DeepSeek-Prover-V2
+5.4G	/home/dan/micromamba
+5.5G	/home/dan/.cache
+5.8G	/home/dan/IntelligenceRegulation
+7.8G	/home/dan/rlt-lanyon-001-replay
+7.8G	/home/dan/rlt-pde-floatlib-001
+8.7G	/home/dan/FloatSpec
+9.0G	/home/dan/rlt-lanyon-vps-replay
+12G	/home/dan/openai-math-378
+18G	/home/dan/rlt-research
+27G	/home/dan/.elan
+145G	/home/dan
+=== LEAN TOOLCHAINS ===
+leanprover/lean4:v4.15.0
+leanprover/lean4:v4.19.0
+leanprover/lean4:v4.25.0
+leanprover/lean4:v4.29.0-rc8
+leanprover/lean4:v4.32.0
+leanprover/lean4:v4.34.0-rc2
+leanprover/lean4:v4.34.1
+leanprover/lean4:v4.35.0
+leanprover/lean4:v4.35.0-rc2
+leanprover/lean4:v4.36.0
+leanprover/lean4:v4.9.0-rc1
+1.3G	/home/dan/.elan/toolchains/leanprover--lean4---v4.15.0
+1.6G	/home/dan/.elan/toolchains/leanprover--lean4---v4.19.0
+2.4G	/home/dan/.elan/toolchains/leanprover--lean4---v4.25.0
+2.7G	/home/dan/.elan/toolchains/leanprover--lean4---v4.29.0-rc8
+2.8G	/home/dan/.elan/toolchains/leanprover--lean4---v4.32.0
+2.9G	/home/dan/.elan/toolchains/leanprover--lean4---v4.34.0-rc2
+3.0G	/home/dan/.elan/toolchains/leanprover--lean4---v4.34.1
+3.0G	/home/dan/.elan/toolchains/leanprover--lean4---v4.35.0
+3.0G	/home/dan/.elan/toolchains/leanprover--lean4---v4.35.0-rc2
+3.1G	/home/dan/.elan/toolchains/leanprover--lean4---v4.36.0
+947M	/home/dan/.elan/toolchains/leanprover--lean4---v4.9.0-rc1
+=== MATHLIB CACHE ===
+2.7G	/home/dan/.cache/mathlib
+=== EXISTING VERIFICATION TOOLS ===
+/home/dan/.cargo/bin/cargo
+/home/dan/.cargo/bin/rustc
+/usr/bin/go
+/usr/bin/docker
+=== EXISTING VERIFICATION REPOSITORIES ===
+/home/dan/landrun-pinned/cmd/landrun
+/home/dan/awards-zmod/survey/evidence/comparator
+/home/dan/landrun-verified/cmd/landrun
+/home/dan/awards-localfactor/survey/evidence/comparator
+/home/dan/.cache/r7-nanoda/lean4export
+/home/dan/.cache/r7-nanoda/nanoda_lib
+/home/dan/awards/survey/evidence/comparator
+/home/dan/awards-twin/survey/evidence/comparator
+/home/dan/landrun
+/home/dan/landrun/cmd/landrun
+/home/dan/awards-gdt/survey/evidence/comparator
+/home/dan/comparator-19e111e/.lake/packages/lean4export
+/home/dan/comparator
+/home/dan/comparator/.lake/packages/lean4export
+=== VIRTUALIZATION ===
+kvm
+=== USER SESSION ===
+RuntimePath=/run/user/1001
+State=lingering
+Linger=yes
+drwx------ 4 dan dan 140 Oct 31 21:46 /run/user/1001
+srw-rw-rw- 1 dan dan   0 Oct 31 21:46 /run/user/1001/bus
+=== LIBRARY TREE MANIFEST ===
+7644bf0d8e7bd99136f20ee9a50462dd70205a8b00aef01423597e68887f7fe3  -
+EXPECTED:
+7644bf0d8e7bd99136f20ee9a50462dd70205a8b00aef01423597e68887f7fe3
+=== FRESH CHECKOUT ===
+FRESH CHECKOUT: PASS

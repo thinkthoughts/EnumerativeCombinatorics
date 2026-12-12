@@ -1,0 +1,16 @@
+=== USER SYSTEMD ACCESS ===
+running
+=== SANDBOX TEST ===
+Running as unit: run-u0.service
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13ms
+CPU time consumed: 6ms
+SYSTEMD WRAPPER: PASS
+=== SOCKET RESTRICTION TEST ===
+Running as unit: run-u2.service
+AF_UNIX RESTRICTION: PASS
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 35ms
+CPU time consumed: 35ms

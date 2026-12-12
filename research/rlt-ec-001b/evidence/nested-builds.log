@@ -1,0 +1,97 @@
+=== NESTED BUILD DIRECTORIES ===
+
+=== rlt-lanyon-vps-replay ===
+60K	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/scripts
+64K	/home/dan/rlt-lanyon-vps-replay/.git/hooks
+68K	/home/dan/rlt-lanyon-vps-replay/specifications
+124K	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/reports
+340K	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/degenerate
+344K	/home/dan/rlt-lanyon-vps-replay/implementations
+372K	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/hyperbolicity
+392K	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/directional
+456K	/home/dan/rlt-lanyon-vps-replay/proofs
+1.5M	/home/dan/rlt-lanyon-vps-replay/.git/objects
+1.6M	/home/dan/rlt-lanyon-vps-replay/.git
+877M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/correspondence
+8.1G	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake
+9.0G	/home/dan/rlt-lanyon-vps-replay
+9.0G	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon
+--- Nested Lake environments ---
+8.1G	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/.lake
+875M	/home/dan/rlt-lanyon-vps-replay/rlt-lanyon/correspondence/lean/.lake
+
+=== rlt-lanyon-001-replay ===
+28K	/home/dan/rlt-lanyon-001-replay/.git/refs
+28K	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/evidence
+28K	/home/dan/rlt-lanyon-001-replay/screencaps
+32K	/home/dan/rlt-lanyon-001-replay/.git/logs
+32K	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/RLTLanyon
+40K	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/reports
+64K	/home/dan/rlt-lanyon-001-replay/.git/hooks
+68K	/home/dan/rlt-lanyon-001-replay/specifications
+344K	/home/dan/rlt-lanyon-001-replay/implementations
+372K	/home/dan/rlt-lanyon-001-replay/.git/objects
+456K	/home/dan/rlt-lanyon-001-replay/proofs
+536K	/home/dan/rlt-lanyon-001-replay/.git
+7.8G	/home/dan/rlt-lanyon-001-replay
+7.8G	/home/dan/rlt-lanyon-001-replay/rlt-lanyon
+7.8G	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake
+--- Nested Lake environments ---
+7.8G	/home/dan/rlt-lanyon-001-replay/rlt-lanyon/.lake
+
+=== openai-math-378 ===
+3.1M	/home/dan/openai-math-378/preprints/Spacetime-Penrose-inequalities-enclosing-area-charge-and-rigidity-October-5-2026
+3.5M	/home/dan/openai-math-378/preprints/The-critical-dimension-for-one-phase-Bernoulli-minimizers-September-24-2026
+4.2M	/home/dan/openai-math-378/preprints/Uniform-Stability-of-the-Spherical-Laughlin-Gap-October-5-2026
+4.9M	/home/dan/openai-math-378/preprints/Cycle-clique-Ramsey-numbers-September-25-2026
+7.4M	/home/dan/openai-math-378/lean/patches
+10M	/home/dan/openai-math-378/lean/ComparatorChallenges
+21M	/home/dan/openai-math-378/preprints/Complex-Matrix-Multiplication-Below-2.258-and-Rectangular-Bounds-September-24-2026
+81M	/home/dan/openai-math-378/preprints/The-maximum-number-of-mutually-unbiased-bases-in-dimension-six-September-24-2026
+713M	/home/dan/openai-math-378/preprints
+934M	/home/dan/openai-math-378/.git/objects
+957M	/home/dan/openai-math-378/.git
+2.0G	/home/dan/openai-math-378/lean/OAI
+8.4G	/home/dan/openai-math-378/lean/.lake
+11G	/home/dan/openai-math-378/lean
+12G	/home/dan/openai-math-378
+--- Nested Lake environments ---
+8.4G	/home/dan/openai-math-378/lean/.lake
+
+=== rlt-marqov-001a-replay ===
+16K	/home/dan/rlt-marqov-001a-replay/marqov-sdk/examples
+60K	/home/dan/rlt-marqov-001a-replay/marqov-sdk/.github
+84K	/home/dan/rlt-marqov-001a-replay/marqov-sdk/tools
+272K	/home/dan/rlt-marqov-001a-replay/marqov-sdk/benchmarks
+640K	/home/dan/rlt-marqov-001a-replay/marqov-sdk/docs
+1.9M	/home/dan/rlt-marqov-001a-replay/marqov-sdk/marqov
+4.6M	/home/dan/rlt-marqov-001a-replay/marqov-sdk/.git
+5.4M	/home/dan/rlt-marqov-001a-replay/marqov-sdk/tests
+4.0G	/home/dan/rlt-marqov-001a-replay
+4.0G	/home/dan/rlt-marqov-001a-replay/marqov-sdk
+4.0G	/home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv
+--- Nested Lake environments ---
+
+=== rlt-research ===
+14M	/home/dan/rlt-research/ucla-roms-ur002/Documentation
+24M	/home/dan/rlt-research/ucla-roms-ur002/.git
+25M	/home/dan/rlt-research/roms004e-build-001
+50M	/home/dan/rlt-research/ucla-roms-ur002
+56M	/home/dan/rlt-research/roms004e-build-002/trees
+57M	/home/dan/rlt-research/roms004e-build-002
+57M	/home/dan/rlt-research/roms004h2-audit-001/fresh-make
+57M	/home/dan/rlt-research/roms004h2-audit-002/fresh-make
+5.6G	/home/dan/rlt-research/roms003e-replay-001
+5.6G	/home/dan/rlt-research/roms003e-replay-001/project
+5.6G	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean
+5.6G	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean
+5.7G	/home/dan/rlt-research/roms004h2-audit-001
+5.7G	/home/dan/rlt-research/roms004h2-audit-002
+18G	/home/dan/rlt-research
+--- Nested Lake environments ---
+5.6G	/home/dan/rlt-research/roms004h2-audit-002/fresh-lean/project/.lake
+5.6G	/home/dan/rlt-research/roms003e-replay-001/project/.lake
+5.6G	/home/dan/rlt-research/roms004h2-audit-001/fresh-lean/project/.lake
+=== DISK ===
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sda1       194G  181G   14G  94% /
