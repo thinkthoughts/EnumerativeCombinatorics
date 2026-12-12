@@ -1,0 +1,35 @@
+RLT-AXIOM-AUDIT checked=957 missing=0 nonstandard=0
+RLT-AXIOM-TALLY Quot.sound 950
+RLT-AXIOM-TALLY Classical.choice 941
+RLT-AXIOM-TALLY propext 946
+'EnumerativeCombinatorics.moebius_inversion_Iic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnumerativeCombinatorics.lagrange_inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+@EnumerativeCombinatorics.moebius_inversion_Iic_iff : ∀ {𝕜 : Type u_1} {α : Type u_2} [inst : PartialOrder α]
+  [inst_1 : LocallyFiniteOrder α] [inst_2 : DecidableEq α] [inst_3 : Ring 𝕜] [inst_4 : LocallyFiniteOrderBot α]
+  (f g : α → 𝕜), (∀ (t : α), g t = ∑ s ≤ t, f s) ↔ ∀ (t : α), f t = ∑ s ≤ t, g s * (IncidenceAlgebra.mu 𝕜) s t
+@EnumerativeCombinatorics.lagrange_inversion : ∀ {K : Type u_1} [inst : Field K] [CharZero K] {F : PowerSeries K},
+  PowerSeries.constantCoeff F = 0 →
+    ∀ (ha : (PowerSeries.coeff 1) F ≠ 0) (k n : ℤ),
+      ↑n * ((HahnSeries.ofPowerSeries ℤ K) (F.substInvOfIsUnit ⋯) ^ k).coeff n =
+          ↑k * (((HahnSeries.ofPowerSeries ℤ K) PowerSeries.X / (HahnSeries.ofPowerSeries ℤ K) F) ^ n).coeff (n - k) ∧
+        ↑k * (((HahnSeries.ofPowerSeries ℤ K) PowerSeries.X / (HahnSeries.ofPowerSeries ℤ K) F) ^ n).coeff (n - k) =
+          ↑k * ((HahnSeries.ofPowerSeries ℤ K) F ^ (-n)).coeff (-k)
+EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength : ∀ (μ : YoungDiagram),
+  ↑(EnumerativeCombinatorics.numSYT μ) =
+    ↑μ.cells.card.factorial / ∏ u ∈ μ.cells, ↑(EnumerativeCombinatorics.hookLength μ u)
+def EnumerativeCombinatorics.hookLength : YoungDiagram → ℕ × ℕ → ℕ :=
+fun μ u => μ.rowLen u.1 - u.2 + (μ.colLen u.2 - u.1) - 1
+def EnumerativeCombinatorics.numSYT : YoungDiagram → ℕ :=
+fun lam => Nat.card (EnumerativeCombinatorics.StandardYoungTableau lam)
+def IncidenceAlgebra.mu.{u_2, u_5} : (𝕜 : Type u_2) →
+  {α : Type u_5} →
+    [inst : AddCommGroup 𝕜] →
+      [One 𝕜] → [inst_2 : Preorder α] → [LocallyFiniteOrder α] → [DecidableEq α] → IncidenceAlgebra 𝕜 α :=
+fun 𝕜 {α} [AddCommGroup 𝕜] [One 𝕜] [Preorder α] [LocallyFiniteOrder α] [DecidableEq α] =>
+  { toFun := IncidenceAlgebra.muFun✝ 𝕜, eq_zero_of_not_le' := ⋯ }
+def PowerSeries.substInvOfIsUnit.{u_2} : {R : Type u_2} →
+  [inst : CommRing R] → (P : PowerSeries R) → IsUnit ((PowerSeries.coeff 1) P) → PowerSeries R :=
+fun {R} [CommRing R] P hP' => P.substInv

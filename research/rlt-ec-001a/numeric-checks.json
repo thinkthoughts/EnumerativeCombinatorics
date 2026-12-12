@@ -1,0 +1,20 @@
+{
+ "hook_length": {
+  "partitions_checked": 97,
+  "failures": 0,
+  "max_n": 9
+ },
+ "moebius_inversion": {
+  "posets": [
+   "divisors of 360",
+   "Boolean lattice B_4"
+  ],
+  "random_trials_each": 5,
+  "failures": 0
+ },
+ "lagrange_inversion": {
+  "F": "x + x^2 - 3x^3",
+  "pairs_checked": 169,
+  "failures": 0
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "library_lean_files": 472,
+ "attribute_occurrences": 2692,
+ "unique_labels": 2598,
+ "labels_with_multiple_declarations": 73,
+ "unique_labels_by_kind_prefix": {
+  "cor": 140,
+  "def": 722,
+  "ex": 25,
+  "lem": 1305,
+  "not": 1,
+  "prop": 244,
+  "thm": 161
+ },
+ "unique_labels_by_chapter": {
+  "1": 337,
+  "2": 106,
+  "3": 515,
+  "4": 292,
+  "5": 325,
+  "6": 237,
+  "7": 558,
+  "7A1": 104,
+  "7A2": 124
+ },
+ "unique_non_definition_labels": 1876,
+ "challenge_declarations_by_kind": {
+  "def": 753,
+  "instance": 58,
+  "inductive": 5,
+  "theorem": 957,
+  "abbrev": 17,
+  "structure": 17,
+  "class": 2
+ },
+ "challenge_sorry_tokens": 957,
+ "comparator_theorem_names": 957,
+ "comparator_theorem_names_unique": 957,
+ "comparator_permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "comparator_enable_nanoda": false,
+ "challenge_distinct_cited_numbers": 410
+}
