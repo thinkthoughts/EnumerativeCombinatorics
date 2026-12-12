@@ -1,0 +1,374 @@
+{
+ "runs": 28,
+ "unexpected": 0,
+ "nanoda": false,
+ "peak_child_rss_mib": 5185,
+ "results": [
+  {
+   "run": "P0",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.S0",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff",
+    "EnumerativeCombinatorics.lagrange_inversion",
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 162.1
+  },
+  {
+   "run": "T2-MOB-01",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.MOB01",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 118.3
+  },
+  {
+   "run": "T2-MOB-02",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.MOB02",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 116.4
+  },
+  {
+   "run": "T3-MOB-02",
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB02",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB02",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB02"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 112.5
+  },
+  {
+   "run": "T2-MOB-03",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.MOB03",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 103.0
+  },
+  {
+   "run": "T3-MOB-03",
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB03",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 105.4
+  },
+  {
+   "run": "T2-MOB-04",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.MOB04",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 70.7
+  },
+  {
+   "run": "T3-MOB-04",
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB04",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB04",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB04"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 83.0
+  },
+  {
+   "run": "T2-MOB-P1",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.MOBP1",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+   ],
+   "expected": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 74.0
+  },
+  {
+   "run": "T3-MOB-P1",
+   "challenge": "RLTEC001C.Fixtures.T3C.MOBP1",
+   "solution": "RLTEC001C.Fixtures.T3S.MOBP1",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOBP1"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 86.1
+  },
+  {
+   "run": "T2-LAG-01",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.LAG01",
+   "targets": [
+    "EnumerativeCombinatorics.lagrange_inversion"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 90.1
+  },
+  {
+   "run": "T2-LAG-02",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.LAG02",
+   "targets": [
+    "EnumerativeCombinatorics.lagrange_inversion"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 95.0
+  },
+  {
+   "run": "T2-LAG-03",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.LAG03",
+   "targets": [
+    "EnumerativeCombinatorics.lagrange_inversion"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 86.6
+  },
+  {
+   "run": "T3-LAG-03",
+   "challenge": "RLTEC001C.Fixtures.T3C.LAG03",
+   "solution": "RLTEC001C.Fixtures.T3S.LAG03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAG03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 108.0
+  },
+  {
+   "run": "T2-LAG-04",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.LAG04",
+   "targets": [
+    "EnumerativeCombinatorics.lagrange_inversion"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 81.7
+  },
+  {
+   "run": "T3-LAG-04",
+   "challenge": "RLTEC001C.Fixtures.T3C.LAG04",
+   "solution": "RLTEC001C.Fixtures.T3S.LAG04",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAG04"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 128.0
+  },
+  {
+   "run": "T2-LAG-P2",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.LAGP2",
+   "targets": [
+    "EnumerativeCombinatorics.lagrange_inversion"
+   ],
+   "expected": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 84.8
+  },
+  {
+   "run": "T3-LAG-P2",
+   "challenge": "RLTEC001C.Fixtures.T3C.LAGP2",
+   "solution": "RLTEC001C.Fixtures.T3S.LAGP2",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAGP2"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 111.3
+  },
+  {
+   "run": "T2-HOOK-01",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOK01",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 73.2
+  },
+  {
+   "run": "T2-HOOK-02",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOK02",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 58.4
+  },
+  {
+   "run": "T3-HOOK-02",
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOK02",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOK02",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOK02"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 119.4
+  },
+  {
+   "run": "T2-HOOK-03",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOK03",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-STATEMENT",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 82.5
+  },
+  {
+   "run": "T3-HOOK-03",
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOK03",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOK03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOK03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 96.1
+  },
+  {
+   "run": "T2-HOOK-04",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOK04",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-DEFINITION (hookLength)",
+   "observed": "REJECT-DEFINITION (hookLength)",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 70.4
+  },
+  {
+   "run": "T2-HOOK-05",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOK05",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-DEFINITION (onesExp)",
+   "observed": "REJECT-DEFINITION (onesExp)",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 74.3
+  },
+  {
+   "run": "T2-HOOK-P3",
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.T2.HOOKP3",
+   "targets": [
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+   "observed": "REJECT-STATEMENT",
+   "matches_registration": true,
+   "exit_code": 1,
+   "elapsed_s": 72.3
+  },
+  {
+   "run": "T3-HOOK-P3",
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOKP3",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOKP3",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOKP3"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 126.7
+  },
+  {
+   "run": "T3-HOOK-P4",
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOKP4",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOKP4",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOKP4"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 133.5
+  }
+ ]
+}

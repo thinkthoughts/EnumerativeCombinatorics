@@ -1,0 +1,13 @@
+{
+ "challenge_module": "RLTEC001C.Fixtures.T3C.MOB02",
+ "solution_module": "RLTEC001C.Fixtures.T3S.MOB02",
+ "theorem_names": [
+  "EnumerativeCombinatorics.RLTMut.MOB02"
+ ],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "enable_nanoda": true
+}

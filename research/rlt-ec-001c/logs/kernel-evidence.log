@@ -1,0 +1,16 @@
+KernelEvidence.lean:81:64: warning: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+RLT-EVIDENCE RLTEC001C.Evidence.refute_MOB01 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.refute_LAG02 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.refute_HOOK01 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.refute_HOOK04 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.refute_HOOK05 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.equiv_MOBP1 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.equiv_LAGP2 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.equiv_HOOKP3 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE RLTEC001C.Evidence.equiv_HOOKP4 [propext, Classical.choice, Quot.sound]
+RLT-EVIDENCE-SUMMARY checked=9 failures=0

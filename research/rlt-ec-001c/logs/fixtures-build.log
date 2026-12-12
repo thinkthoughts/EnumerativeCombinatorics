@@ -1,0 +1,154 @@
+⚠ [8709/8829] Built RLTEC001C.Fixtures.T3C.MOB04 (6.9s)
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:103:8: declaration uses `sorry`
+⚠ [8710/8829] Built RLTEC001C.Fixtures.T3C.MOBP1 (6.8s)
+warning: RLTEC001C/Fixtures/T3C/MOBP1.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOBP1.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOBP1.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOBP1.lean:103:8: declaration uses `sorry`
+⚠ [8711/8829] Built RLTEC001C.Fixtures.T3C.MOB02 (3.3s)
+warning: RLTEC001C/Fixtures/T3C/MOB02.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB02.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB02.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB02.lean:103:8: declaration uses `sorry`
+⚠ [8712/8829] Built RLTEC001C.Fixtures.T3C.MOB03 (3.4s)
+warning: RLTEC001C/Fixtures/T3C/MOB03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB03.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB03.lean:103:8: declaration uses `sorry`
+⚠ [8713/8829] Built RLTEC001C.Fixtures.T3C.LAG04 (3.4s)
+warning: RLTEC001C/Fixtures/T3C/LAG04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG04.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG04.lean:103:8: declaration uses `sorry`
+⚠ [8714/8829] Built RLTEC001C.Fixtures.T3C.LAGP2 (3.5s)
+warning: RLTEC001C/Fixtures/T3C/LAGP2.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAGP2.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAGP2.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAGP2.lean:103:8: declaration uses `sorry`
+⚠ [8715/8829] Built RLTEC001C.Fixtures.T3C.LAG03 (3.5s)
+warning: RLTEC001C/Fixtures/T3C/LAG03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG03.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/LAG03.lean:103:8: declaration uses `sorry`
+⚠ [8716/8829] Built RLTEC001C.Fixtures.T3C.HOOKP4 (3.6s)
+warning: RLTEC001C/Fixtures/T3C/HOOKP4.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP4.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP4.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP4.lean:138:8: declaration uses `sorry`
+⚠ [8717/8829] Built RLTEC001C.Fixtures.T3C.HOOKP3 (3.9s)
+warning: RLTEC001C/Fixtures/T3C/HOOKP3.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP3.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP3.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOKP3.lean:103:8: declaration uses `sorry`
+⚠ [8718/8829] Built RLTEC001C.Fixtures.T3C.HOOK03 (3.8s)
+warning: RLTEC001C/Fixtures/T3C/HOOK03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK03.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK03.lean:103:8: declaration uses `sorry`
+⚠ [8719/8829] Built RLTEC001C.Fixtures.T2.MOBP1 (3.5s)
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:86:8: declaration uses `sorry`
+⚠ [8720/8829] Built RLTEC001C.Fixtures.T3C.HOOK02 (3.8s)
+warning: RLTEC001C/Fixtures/T3C/HOOK02.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK02.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK02.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/HOOK02.lean:103:8: declaration uses `sorry`
+⚠ [8721/8829] Built RLTEC001C.Fixtures.T2.MOB04 (3.6s)
+warning: RLTEC001C/Fixtures/T2/MOB04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB04.lean:86:8: declaration uses `sorry`
+⚠ [8722/8829] Built RLTEC001C.Fixtures.T2.MOB03 (3.6s)
+warning: RLTEC001C/Fixtures/T2/MOB03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB03.lean:86:8: declaration uses `sorry`
+⚠ [8723/8829] Built RLTEC001C.Fixtures.T2.MOB01 (3.4s)
+warning: RLTEC001C/Fixtures/T2/MOB01.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB01.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB01.lean:86:8: declaration uses `sorry`
+⚠ [8724/8829] Built RLTEC001C.Fixtures.T2.MOB02 (3.9s)
+warning: RLTEC001C/Fixtures/T2/MOB02.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB02.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOB02.lean:86:8: declaration uses `sorry`
+⚠ [8725/8829] Built RLTEC001C.Fixtures.T2.LAGP2 (3.9s)
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:83:8: declaration uses `sorry`
+⚠ [8726/8829] Built RLTEC001C.Fixtures.T2.LAG04 (3.7s)
+warning: RLTEC001C/Fixtures/T2/LAG04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG04.lean:82:8: declaration uses `sorry`
+⚠ [8727/8829] Built RLTEC001C.Fixtures.T2.LAG02 (3.3s)
+warning: RLTEC001C/Fixtures/T2/LAG02.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG02.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG02.lean:86:8: declaration uses `sorry`
+⚠ [8728/8829] Built RLTEC001C.Fixtures.T2.LAG03 (4.0s)
+warning: RLTEC001C/Fixtures/T2/LAG03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG03.lean:86:8: declaration uses `sorry`
+⚠ [8729/8829] Built RLTEC001C.Fixtures.T2.LAG01 (4.1s)
+warning: RLTEC001C/Fixtures/T2/LAG01.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG01.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAG01.lean:86:8: declaration uses `sorry`
+⚠ [8730/8829] Built RLTEC001C.Fixtures.T2.HOOKP3 (3.7s)
+warning: RLTEC001C/Fixtures/T2/HOOKP3.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOKP3.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOKP3.lean:86:8: declaration uses `sorry`
+⚠ [8731/8829] Built RLTEC001C.Fixtures.T2.HOOK05 (3.4s)
+warning: RLTEC001C/Fixtures/T2/HOOK05.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK05.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK05.lean:86:8: declaration uses `sorry`
+⚠ [8732/8829] Built RLTEC001C.Fixtures.T2.HOOK04 (3.2s)
+warning: RLTEC001C/Fixtures/T2/HOOK04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK04.lean:86:8: declaration uses `sorry`
+⚠ [8733/8829] Built RLTEC001C.Fixtures.T2.HOOK02 (3.6s)
+warning: RLTEC001C/Fixtures/T2/HOOK02.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK02.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK02.lean:86:8: declaration uses `sorry`
+⚠ [8735/8829] Built RLTEC001C.Fixtures.T2.HOOK03 (3.0s)
+warning: RLTEC001C/Fixtures/T2/HOOK03.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK03.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK03.lean:86:8: declaration uses `sorry`
+⚠ [8778/8829] Built RLTEC001C.Fixtures.T2.HOOK01 (3.7s)
+warning: RLTEC001C/Fixtures/T2/HOOK01.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK01.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/HOOK01.lean:86:8: declaration uses `sorry`
+⚠ [8779/8829] Built RLTEC001C.Fixtures.C0 (3.4s)
+warning: RLTEC001C/Fixtures/C0.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:86:8: declaration uses `sorry`
+✔ [8818/8829] Built RLTEC001C.Fixtures.T3S.MOB04 (4.2s)
+✔ [8819/8829] Built RLTEC001C.Fixtures.T3S.MOBP1 (4.3s)
+✔ [8820/8829] Built RLTEC001C.Fixtures.T3S.MOB02 (4.0s)
+✔ [8821/8829] Built RLTEC001C.Fixtures.T3S.MOB03 (4.3s)
+✔ [8822/8829] Built RLTEC001C.Fixtures.T3S.LAGP2 (3.4s)
+⚠ [8823/8829] Built RLTEC001C.Fixtures.T3S.LAG04 (3.8s)
+warning: RLTEC001C/Fixtures/T3S/LAG04.lean:22:55: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: RLTEC001C/Fixtures/T3S/LAG04.lean:23:5: Variable name `ha` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _ha
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8824/8829] Built RLTEC001C.Fixtures.T3S.LAG03 (3.8s)
+warning: RLTEC001C/Fixtures/T3S/LAG03.lean:22:55: Variable name `hF` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hF
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [8825/8829] Built RLTEC001C.Fixtures.T3S.HOOKP4 (3.8s)
+✔ [8826/8829] Built RLTEC001C.Fixtures.T3S.HOOKP3 (3.9s)
+✔ [8827/8829] Built RLTEC001C.Fixtures.T3S.HOOK03 (3.7s)
+✔ [8828/8829] Built RLTEC001C.Fixtures.S0 (3.1s)
+✔ [8829/8829] Built RLTEC001C.Fixtures.T3S.HOOK02 (3.6s)
+Build completed successfully (8829 jobs).

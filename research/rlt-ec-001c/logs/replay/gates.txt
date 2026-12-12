@@ -1,0 +1,11 @@
+replay start 2026-12-12T05:29:38Z
+1 source identity                  PASS     ancestors 21382f1/8730b2c/ce51ae0; upstream files unchanged; 001A file hashes
+2 library + challenge build        PASS     Build completed successfully (9180 jobs).
+3 bridges + axiom audit            PASS     RLT-REGISTERED-SUMMARY bridge_theorems=17 auxiliary_theorems=6 definitions=6 failures=0
+4 kernel evidence                  PASS     RLT-EVIDENCE-SUMMARY checked=9 failures=0
+5 forbidden-construct screen       PASS     bridges, evidence, T3 solutions, S0
+6 fixture regeneration             PASS     byte-identical to registered fixtures
+7 comparator suite                 NOT RUN  RLT_SKIP_SUITE=1
+8 correspondence records           PASS     DEFINITION-DEPENDENCIES.tsv and data/ byte-identical
+9 SHA256SUMS (deterministic set)   PASS     checked=68 mismatched=0
+replay end 2026-12-12T05:31:32Z failed_gates=0

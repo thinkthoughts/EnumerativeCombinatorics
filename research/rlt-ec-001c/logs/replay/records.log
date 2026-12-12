@@ -1,0 +1,41 @@
+{
+ "units": {
+  "challenge_theorems (comparator theorem_names)": 957,
+  "challenge_source_declarations_by_keyword": {
+   "abbrev": 17,
+   "class": 2,
+   "def": 753,
+   "inductive": 5,
+   "instance": 58,
+   "structure": 17,
+   "theorem": 957
+  },
+  "challenge_def_keyword_declarations": 753,
+  "challenge_kernel_def_or_type_constants_with_source_ranges": 947,
+  "challenge_kernel_constants_used_by_some_theorem": 864,
+  "library_distinct_labels (001A)": 2598,
+  "library_attribute_occurrences (001A)": 2692,
+  "library_labels_on_more_than_one_declaration": 72,
+  "reported_910": "BLOCKED: counting unit undocumented; README per-chapter sum = 910",
+  "reported_2766": "BLOCKED: blueprint data unreachable and absent from the repository"
+ },
+ "theorem_label_mapping": {
+  "MISSING": 102,
+  "UNIQUE": 849,
+  "DUPLICATE": 6
+ },
+ "distinct_labels_on_challenge_theorems": 852,
+ "readme_minus_labelled_total": 58,
+ "example_closures": {
+  "MOB": [],
+  "LAG": [],
+  "HOOK": [
+   "EnumerativeCombinatorics.IsStandardTableau",
+   "EnumerativeCombinatorics.StandardYoungTableau",
+   "EnumerativeCombinatorics.hookLength",
+   "EnumerativeCombinatorics.numSYT",
+   "EnumerativeCombinatorics.onesExp",
+   "EnumerativeCombinatorics.tabContent"
+  ]
+ }
+}

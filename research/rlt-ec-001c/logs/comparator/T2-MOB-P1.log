@@ -1,0 +1,19 @@
+Building RLTEC001C.Fixtures.C0
+⚠ [8706/8706] Replayed RLTEC001C.Fixtures.C0
+warning: RLTEC001C/Fixtures/C0.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:86:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[EnumerativeCombinatorics.moebius_inversion_Iic_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.C0
+Building RLTEC001C.Fixtures.T2.MOBP1
+⚠ [8706/8706] Built RLTEC001C.Fixtures.T2.MOBP1 (5.7s)
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/MOBP1.lean:86:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[EnumerativeCombinatorics.moebius_inversion_Iic_iff, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.T2.MOBP1
+[landrun:warn] 2026/12/11 21:34:07 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:34:15 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:34:41 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:34:55 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+uncaught exception: Challenge and solution theorem statement do not match: 'EnumerativeCombinatorics.moebius_inversion_Iic_iff'

@@ -1,0 +1,14 @@
+P0           ACCEPT                           expected=ACCEPT               OK  178.2s
+T3-MOB-02    ACCEPT                           expected=ACCEPT               OK   89.8s
+T3-MOB-03    ACCEPT                           expected=ACCEPT               OK   86.8s
+T3-MOB-04    ACCEPT                           expected=ACCEPT               OK   85.3s
+T3-MOB-P1    ACCEPT                           expected=ACCEPT               OK   88.3s
+T3-LAG-03    ACCEPT                           expected=ACCEPT               OK   95.7s
+T3-LAG-04    ACCEPT                           expected=ACCEPT               OK  136.4s
+T3-LAG-P2    ACCEPT                           expected=ACCEPT               OK  112.4s
+T3-HOOK-02   ACCEPT                           expected=ACCEPT               OK  145.1s
+T3-HOOK-03   ACCEPT                           expected=ACCEPT               OK   91.1s
+T3-HOOK-P3   ACCEPT                           expected=ACCEPT               OK  144.1s
+T3-HOOK-P4   ACCEPT                           expected=ACCEPT               OK  142.1s
+RLT-SUITE runs=12 unexpected=0 peak_child_rss_mib=5043
+suite exit=0

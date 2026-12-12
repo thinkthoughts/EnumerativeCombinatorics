@@ -1,0 +1,13 @@
+{
+ "challenge_module": "RLTEC001C.Fixtures.C0",
+ "solution_module": "RLTEC001C.Fixtures.T2.MOB03",
+ "theorem_names": [
+  "EnumerativeCombinatorics.moebius_inversion_Iic_iff"
+ ],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "enable_nanoda": false
+}

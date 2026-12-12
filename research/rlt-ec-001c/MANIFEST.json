@@ -1,0 +1,81 @@
+{
+ "record": "RLT-EC-001C",
+ "title": "Mathematical statement and definition correspondence for Axiom Math's Lean formalization of Stanley, Enumerative Combinatorics",
+ "date": "2026-12-12",
+ "repository": {
+  "fork": "https://github.com/thinkthoughts/EnumerativeCombinatorics",
+  "upstream": "https://github.com/AxiomMath/EnumerativeCombinatorics",
+  "branch": "rlt-ec-001c",
+  "upstream_baseline": "21382f1a5df31de0b713e59fd2bd0f8318cd6bfa",
+  "rlt_ec_001a": "8730b2ceed0f952d9b161791bf0acf9da54bbdf3",
+  "rlt_ec_001b_parent": "ce51ae0ee5f1881fb0d071142c321ea8bf6d947d",
+  "registration_commit": "fabee616aecac3fd806b9b639bc6b8bce6397c58",
+  "upstream_files_modified": false,
+  "research_paths": [
+   "research/rlt-ec-001c/"
+  ]
+ },
+ "pinned_inputs_sha256": {
+  "Challenge/Basic.lean": "a1080c0294001f89bc5269f61c86ecae0136429eca6badd06daecfe6e62d9aa9",
+  "Comparator/comparator.json": "56fccec2c39f2a5e408d15cda3e7d9177232006c76ac4fdc9447602be8d5c173",
+  "lakefile.toml": "73c964ab3974038fd89946d90d9918234afa65308d0ca35f28ac3579251ed6d8",
+  "lake-manifest.json": "84b51767749d0fc1e6e3ce80148454e3587273ac7fe91bcc3a69752cd62cde66",
+  "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+  "README.md": "205a20762f3c73278de9462c03f56fc4ce028d1a49dda7f84ff520543754b64d",
+  "formalization.yaml": "85918c3e67056337d79168508f93c2b617ea1886e91b07e4a9c15ef259afc16d"
+ },
+ "toolchain": {
+  "lean": "leanprover/lean4:v4.33.0",
+  "mathlib": "db584cd6d46c92f209a44c0f1c829460d327499d (shared packagesDir; official cache)"
+ },
+ "tools": {
+  "comparator": "leanprover/comparator c0c5a52d2aff92b457c3e5ed4a68c1ebc5795809",
+  "lean4export": "15f6055e299ad5b89345e533cc2192f4cc00f659",
+  "landrun": "Zouuup/landrun 573aa723afb16bb1da2dbe24fc00df46cd0ad13b",
+  "nanoda": "ammkrn/nanoda_lib 7aa17cf6d5aca6a298db935f5a317076db2d1e25 (rustc 1.97.0 here; 001B rustc 1.100.0)"
+ },
+ "research_package": {
+  "lakefile": "research/rlt-ec-001c/lean/lakefile.toml",
+  "manifest": "research/rlt-ec-001c/lean/lake-manifest.json",
+  "packagesDir": "../../../.lake/packages",
+  "dependency": "EnumerativeCombinatorics (path ../../..)"
+ },
+ "host": {
+  "cpus": 2,
+  "memory_mib": 8023,
+  "swap": "none",
+  "user": "root",
+  "landlock_abi": 7,
+  "systemd_user_bus": false
+ },
+ "counts": {
+  "bridge_theorems": 17,
+  "auxiliary_theorems": 6,
+  "bridge_definitions": 6,
+  "kernel_evidence_theorems": 9,
+  "mutations": 13,
+  "positive_controls": 4,
+  "fixtures": 40,
+  "comparator_runs_lean": 28,
+  "comparator_runs_dual": 12,
+  "unexpected_outcomes": 0
+ },
+ "artifacts": {
+  "ASSESSMENT.md": "main assessment",
+  "CORRESPONDENCE.tsv": "statement correspondence, 23 rows",
+  "DEFINITION-DEPENDENCIES.tsv": "947 challenge constants ranked by dependency frequency",
+  "MUTATIONS.tsv": "registered expectations and observed outcomes",
+  "EVIDENCE.md": "evidence summary",
+  "REPLAY.md": "bounded VPS replay",
+  "SHA256SUMS": "deterministic artifacts",
+  "SHA256SUMS-LOGS": "variable logs",
+  "lean/RLTEC001C/Bridges.lean": "bridge module",
+  "lean/Audit.lean": "registered inventory + axiom audit",
+  "lean/KernelEvidence.lean": "refutations and equivalences",
+  "lean/DefDeps.lean": "definition dependencies",
+  "lean/RLTEC001C/Fixtures/": "mutation fixtures (generated)",
+  "scripts/": "fixtures.py, run_suite.py, fill_mutations.py, records.py, sha256sums.py, replay.sh",
+  "data/": "dependency and count records",
+  "logs/": "execution logs"
+ }
+}

@@ -1,0 +1,19 @@
+Building RLTEC001C.Fixtures.T3C.MOB04
+⚠ [8706/8706] Built RLTEC001C.Fixtures.T3C.MOB04 (6.5s)
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:86:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T3C/MOB04.lean:103:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[EnumerativeCombinatorics.RLTMut.MOB04, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.T3C.MOB04
+Building RLTEC001C.Fixtures.T3S.MOB04
+✔ [8790/8790] Built RLTEC001C.Fixtures.T3S.MOB04 (6.3s)
+Build completed successfully (8790 jobs).
+Exporting #[EnumerativeCombinatorics.RLTMut.MOB04, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.T3S.MOB04
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+[landrun:warn] 2026/12/11 21:32:44 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:32:58 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:33:19 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:33:34 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)

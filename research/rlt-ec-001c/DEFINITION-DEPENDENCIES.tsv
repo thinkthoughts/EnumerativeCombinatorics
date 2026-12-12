@@ -1,0 +1,948 @@
+priority_rank	constant	kernel_kind	source_keyword	challenge_line	direct_theorem_count	transitive_theorem_count	library_label	in_example_closure	audit_status
+1	EnumerativeCombinatorics.partitionPart	def	def	421	6	90	def_1_7_p65_partition		NOT RUN
+2	EnumerativeCombinatorics.tabContent	def	def	4458	3	81		HOOK	AUDITED (HOOK): type of a tableau, counts cells with entry k
+3	EnumerativeCombinatorics.partitionExp	def	def	4215	22	75			NOT RUN
+4	EnumerativeCombinatorics.hsymmFun	def	def	4269	11	61			NOT RUN
+5	EnumerativeCombinatorics.kostka	def	def	4462	9	60			NOT RUN
+6	EnumerativeCombinatorics.monomialTransition	def	def	4360	0	54			NOT RUN
+7	EnumerativeCombinatorics.schurFun	def	def	4466	37	54			NOT RUN
+8	EnumerativeCombinatorics.hsymmPartFun	def	def	4274	17	52			NOT RUN
+9	EnumerativeCombinatorics.youngDiagramOf	def	def	4222	47	52			NOT RUN
+10	EnumerativeCombinatorics.permInvariant	def	def	4158	2	50			NOT RUN
+11	EnumerativeCombinatorics.DegreeLE	def	def	4164	0	49			NOT RUN
+12	EnumerativeCombinatorics.boundedDegree	def	def	4168	0	49			NOT RUN
+13	EnumerativeCombinatorics.symmetricFunctions	def	def	4196	26	49			NOT RUN
+14	EnumerativeCombinatorics.psumFun	def	def	4278	11	47			NOT RUN
+15	EnumerativeCombinatorics.SkewSemistandardYoungTableau	inductive	structure	4471	16	46			NOT RUN
+16	EnumerativeCombinatorics.SkewSemistandardYoungTableau.entry	def	instance	4479	0	46			NOT RUN
+17	EnumerativeCombinatorics.SkewSemistandardYoungTableau.instFunLike	def	instance	4488	3	46			NOT RUN
+18	EnumerativeCombinatorics.descentSet	def	def	60	8	45	def_1_4_p38_descent_set		NOT RUN
+19	EnumerativeCombinatorics.SkewSemistandardYoungTableau.content	def	def	4495	1	41			NOT RUN
+20	EnumerativeCombinatorics.IsGradedOfRank	def	def	876	19	40	def_3_1_p281_graded		NOT RUN
+21	EnumerativeCombinatorics.posetLength	def	def	888	8	40	def_3_1_p281_length		NOT RUN
+22	EnumerativeCombinatorics.psumPartFun	def	def	4284	19	40			NOT RUN
+23	EnumerativeCombinatorics.rowBumpBy	def	def	4724	0	40			NOT RUN
+24	EnumerativeCombinatorics.rowInsertBy	def	def	4733	0	39			NOT RUN
+25	EnumerativeCombinatorics.rskLt	def	def	4718	0	38			NOT RUN
+26	EnumerativeCombinatorics.insertionPathBy	def	def	4751	0	36			NOT RUN
+27	EnumerativeCombinatorics.insertionPathFromBy	def	def	4741	0	36			NOT RUN
+28	EnumerativeCombinatorics.onesExp	def	def	4232	1	36		HOOK	AUDITED (HOOK): type 1^n vector; bridge C5 uses it via onesExp_apply
+29	EnumerativeCombinatorics.NCPowerSeries	def	def	3438	32	35	def_6_5_1		NOT RUN
+30	EnumerativeCombinatorics.twoLineArray	def	def	4789	3	35			NOT RUN
+31	EnumerativeCombinatorics.esymmFun	def	def	4260	10	34			NOT RUN
+32	EnumerativeCombinatorics.newCellBy	def	def	4755	0	34			NOT RUN
+33	EnumerativeCombinatorics.appendAtRow	def	def	4759	0	33			NOT RUN
+34	EnumerativeCombinatorics.rskListBy	def	def	4770	0	33			NOT RUN
+35	EnumerativeCombinatorics.rskStepBy	def	def	4765	0	33			NOT RUN
+36	EnumerativeCombinatorics.NCPowerSeries.splitAt	def	def	3448	1	32			NOT RUN
+37	EnumerativeCombinatorics.intervalLength	def	def	892	13	32	def_3_1_p281_interval_length		NOT RUN
+38	EnumerativeCombinatorics.NCPowerSeries.splits	def	def	3456	3	31			NOT RUN
+39	EnumerativeCombinatorics.rskList	def	def	4783	2	31			NOT RUN
+40	EnumerativeCombinatorics.NCPowerSeries.instMul	def	instance	3491	10	29			NOT RUN
+41	EnumerativeCombinatorics.SkewFilling	inductive	structure	5729	20	29			NOT RUN
+42	EnumerativeCombinatorics.SkewFilling.cells	def	def	5735	9	29			NOT RUN
+43	EnumerativeCombinatorics.SkewFilling.entry	def	def	5737	4	29			NOT RUN
+44	EnumerativeCombinatorics.numMaxChains	def	def	906	2	29	def_3_1_p280_num_max_chains		NOT RUN
+45	EnumerativeCombinatorics.posetRank	def	def	885	10	29	def_3_1_p281_rank		NOT RUN
+46	EnumerativeCombinatorics.rsk	def	def	4794	22	29			NOT RUN
+47	EnumerativeCombinatorics.SkewFilling.mk'	def	def	5743	1	28			NOT RUN
+48	EnumerativeCombinatorics.basisCoord	def	def	4366	0	28			NOT RUN
+49	EnumerativeCombinatorics.skewKostka	def	def	4501	4	28			NOT RUN
+50	EnumerativeCombinatorics.NCPowerSeries.instAddCommMonoid	def	instance	3484	9	27			NOT RUN
+51	EnumerativeCombinatorics.Par	def	abbrev	508	24	27	def_1_10_p90_par		NOT RUN
+52	EnumerativeCombinatorics.hallGram	def	def	4390	0	27			NOT RUN
+53	EnumerativeCombinatorics.hallInner	def	def	4401	18	27			NOT RUN
+54	EnumerativeCombinatorics.hallInnerDeg	def	def	4395	0	27			NOT RUN
+55	EnumerativeCombinatorics.esymmPartFun	def	def	4265	16	26			NOT RUN
+56	EnumerativeCombinatorics.NCPowerSeries.coeff	def	def	3475	11	25			NOT RUN
+57	EnumerativeCombinatorics.homogeneousSeries	def	def	4201	0	25			NOT RUN
+58	EnumerativeCombinatorics.skewSchurFun	def	def	4506	25	25			NOT RUN
+59	EnumerativeCombinatorics.NCPowerSeries.instOne	def	instance	3488	5	24			NOT RUN
+60	EnumerativeCombinatorics.glEntries	def	def	5879	2	24			NOT RUN
+61	EnumerativeCombinatorics.innerSlideAux	def	def	5800	0	24			NOT RUN
+62	EnumerativeCombinatorics.jdtSlide	def	def	5842	5	24			NOT RUN
+63	EnumerativeCombinatorics.outerSlideAux	def	def	5815	0	24			NOT RUN
+64	EnumerativeCombinatorics.rowSums	def	def	4300	3	24			NOT RUN
+65	EnumerativeCombinatorics.slideHole	def	def	5838	1	24			NOT RUN
+66	EnumerativeCombinatorics.slideRun	def	def	5830	0	24			NOT RUN
+67	EnumerativeCombinatorics.symmetricFunctionsDeg	def	def	4205	24	24			NOT RUN
+68	EnumerativeCombinatorics.colSums	def	def	4303	2	23			NOT RUN
+69	EnumerativeCombinatorics.monoEval	def	def	5908	0	23			NOT RUN
+70	EnumerativeCombinatorics.permNatMatrix	def	def	4810	16	23			NOT RUN
+71	EnumerativeCombinatorics.restrictVars	def	def	4418	10	22			NOT RUN
+72	EnumerativeCombinatorics.Arrangement	inductive	structure	1246	14	21	def_3_11_p321_arrangement		NOT RUN
+73	EnumerativeCombinatorics.Arrangement.ambient	def	def	1251	1	21			NOT RUN
+74	EnumerativeCombinatorics.Arrangement.hyperplanes	def	def	1253	11	21			NOT RUN
+75	EnumerativeCombinatorics.NCPowerSeries.instSemiring	def	instance	3543	9	21			NOT RUN
+76	EnumerativeCombinatorics.IsStandardTableau	def	def	4532	7	20		HOOK	AUDITED (HOOK): SSYT of type 1^n, entries 0..n-1; bridge C5
+77	EnumerativeCombinatorics.chainCount	def	def	915	6	20	def_3_1_p280_chain_count		NOT RUN
+78	EnumerativeCombinatorics.egf	def	def	28	16	20	def_1_1_p11_egf		NOT RUN
+79	EnumerativeCombinatorics.solMonoid	def	def	2185	19	20	def_4_5_p548_solutions		NOT RUN
+80	EnumerativeCombinatorics.LaurentMv	def	abbrev	5904	18	19			NOT RUN
+81	EnumerativeCombinatorics.NCPowerSeries.instModule	def	instance	3583	1	19			NOT RUN
+82	EnumerativeCombinatorics.StandardYoungTableau	def	abbrev	4537	7	19		HOOK	AUDITED (HOOK): subtype of Mathlib SSYT; bridge C5
+83	EnumerativeCombinatorics.charLaurent	def	def	5939	19	19			NOT RUN
+84	EnumerativeCombinatorics.diagGL	def	def	5884	0	19			NOT RUN
+85	EnumerativeCombinatorics.expMultiset	def	def	4252	0	19			NOT RUN
+86	EnumerativeCombinatorics.monomialSymm	def	def	4255	19	19			NOT RUN
+87	EnumerativeCombinatorics.torusWeightSpace	def	def	5932	0	19			NOT RUN
+88	EnumerativeCombinatorics.Hat	def	def	921	6	18	def_3_1_p280_hat		NOT RUN
+89	EnumerativeCombinatorics.Hat.instBoundedOrder	def	instance	932	6	18			NOT RUN
+90	EnumerativeCombinatorics.Hat.instPartialOrder	def	instance	929	6	18			NOT RUN
+91	EnumerativeCombinatorics.IsGraded	def	def	880	3	18	def_3_1_p281_graded_infinite		NOT RUN
+92	EnumerativeCombinatorics.NCPowerSeries.instAlgebra	def	instance	3590	5	18			NOT RUN
+93	EnumerativeCombinatorics.FinDigraph	inductive	structure	2615	11	17	def_4_7_p573_digraph		NOT RUN
+94	EnumerativeCombinatorics.FinDigraph.fin	def	def	2622	0	17			NOT RUN
+95	EnumerativeCombinatorics.FinDigraph.init	def	def	2620	1	17			NOT RUN
+96	EnumerativeCombinatorics.IsDifferential	inductive	structure	2026	17	17	def_3_21_1		NOT RUN
+97	EnumerativeCombinatorics.IsSkewShape	def	def	5784	1	17			NOT RUN
+98	EnumerativeCombinatorics.castQ	def	def	2214	2	17			NOT RUN
+99	EnumerativeCombinatorics.partialSumSet	def	def	4102	6	17			NOT RUN
+100	EnumerativeCombinatorics.setGF	def	def	2205	17	17	def_4_5_p548_gf		NOT RUN
+101	EnumerativeCombinatorics.ssytRows	def	def	4802	17	17			NOT RUN
+102	EnumerativeCombinatorics.IsBinomialPoset	inductive	structure	1786	16	16	def_3_18_2		NOT RUN
+103	EnumerativeCombinatorics.SetPartitionLattice	def	abbrev	2828	10	16	def_5_1_p3_partition_lattice		NOT RUN
+104	EnumerativeCombinatorics.diagramOfRowLens	def	def	5227	0	16			NOT RUN
+105	EnumerativeCombinatorics.funContent	def	def	4637	0	16			NOT RUN
+106	EnumerativeCombinatorics.xVars	def	def	4321	16	16			NOT RUN
+107	EnumerativeCombinatorics.yVars	def	def	4324	16	16			NOT RUN
+108	EnumerativeCombinatorics.Arrangement.IsCentralSubset	def	def	1270	1	15	def_3_11_p322_central_subset		NOT RUN
+109	EnumerativeCombinatorics.Arrangement.meet	def	def	1266	0	15			NOT RUN
+110	EnumerativeCombinatorics.IsMagicSquare	def	def	2496	0	15			NOT RUN
+111	EnumerativeCombinatorics.IsPresentation	def	def	1649	15	15	def_3_15_p346_rational		NOT RUN
+112	EnumerativeCombinatorics.IsSkewStandardTableau	def	def	5140	9	15			NOT RUN
+113	EnumerativeCombinatorics.SkewStandardYoungTableau	def	abbrev	5145	15	15			NOT RUN
+114	EnumerativeCombinatorics.partitionConjugate	def	def	436	15	15	def_1_8_p68_conjugate		NOT RUN
+115	EnumerativeCombinatorics.zetaPolynomial	def	def	1026	15	15	def_3_12_p333_zeta_polynomial		NOT RUN
+116	EnumerativeCombinatorics.CellAdj	def	def	4658	0	14			NOT RUN
+117	EnumerativeCombinatorics.HasNoTwoByTwo	def	def	4667	0	14			NOT RUN
+118	EnumerativeCombinatorics.IsBorderStripCells	def	def	4671	0	14			NOT RUN
+119	EnumerativeCombinatorics.IsConnectedCells	def	def	4662	0	14			NOT RUN
+120	EnumerativeCombinatorics.IsInnerBox	def	def	5789	5	14			NOT RUN
+121	EnumerativeCombinatorics.IsOuterBox	def	def	5794	5	14			NOT RUN
+122	EnumerativeCombinatorics.IsPolynomialRep	def	def	5890	14	14			NOT RUN
+123	EnumerativeCombinatorics.fundamentalQSym	def	def	4640	14	14			NOT RUN
+124	EnumerativeCombinatorics.principalSpecializationFin	def	def	4427	5	14			NOT RUN
+125	EnumerativeCombinatorics.solCone	def	def	2227	11	14	def_4_5_p551_cone		NOT RUN
+126	EnumerativeCombinatorics.IsAlgebraicSeries	def	def	3404	13	13	def_6_1_1a		NOT RUN
+127	EnumerativeCombinatorics.IsTriangulation	inductive	structure	2291	13	13	def_4_5_p550_triangulation		NOT RUN
+128	EnumerativeCombinatorics.KnuthMove	def	def	5694	1	13			NOT RUN
+129	EnumerativeCombinatorics.intVec	def	def	2530	0	13			NOT RUN
+130	EnumerativeCombinatorics.schurPoly	def	def	4595	11	13			NOT RUN
+131	EnumerativeCombinatorics.Arrangement.flats	def	def	1276	1	12			NOT RUN
+132	EnumerativeCombinatorics.IsCompletelyFundamental	def	def	2247	1	12	def_4_5_p555_cf		NOT RUN
+133	EnumerativeCombinatorics.IsZeroOneMatrix	def	def	4306	1	12			NOT RUN
+134	EnumerativeCombinatorics.NCPowerSeries.polynomials	def	def	3600	3	12	def_6_5_2a		NOT RUN
+135	EnumerativeCombinatorics.PlantedForest	inductive	structure	2942	4	12	def_5_3_p23_planted_forest		NOT RUN
+136	EnumerativeCombinatorics.SkewFilling.IsTableau	inductive	structure	5971	8	12			NOT RUN
+137	EnumerativeCombinatorics.cellsHeight	def	def	4679	1	12			NOT RUN
+138	EnumerativeCombinatorics.compOfSet	def	def	4624	7	12			NOT RUN
+139	EnumerativeCombinatorics.flagF	def	def	1042	3	12	def_3_13_p335_flag_f		NOT RUN
+140	EnumerativeCombinatorics.maj	def	def	67	7	12	def_1_4_p41_maj		NOT RUN
+141	EnumerativeCombinatorics.numSYT	def	def	4541	12	12		HOOK	AUDITED (HOOK): Nat.card of standard tableaux; bridge C6
+142	EnumerativeCombinatorics.omegaInvolution	def	def	4374	11	12			NOT RUN
+143	EnumerativeCombinatorics.rankSelected	def	def	1038	1	12	def_3_13_p335_rank_selected		NOT RUN
+144	EnumerativeCombinatorics.Arrangement.L	def	def	1281	2	11	def_3_11_p322_intersection_poset		NOT RUN
+145	EnumerativeCombinatorics.Arrangement.instPartialOrderL	def	instance	1284	2	11			NOT RUN
+146	EnumerativeCombinatorics.IntArrangement	inductive	structure	1408	7	11	def_3_11_p328_int_arrangement		NOT RUN
+147	EnumerativeCombinatorics.IntArrangement.α	def	def	1413	7	11			NOT RUN
+148	EnumerativeCombinatorics.IsBorderStripTableau	inductive	structure	4915	0	11			NOT RUN
+149	EnumerativeCombinatorics.IsRationalRep	def	def	6235	11	11			NOT RUN
+150	EnumerativeCombinatorics.NCPowerSeries.constantCoeff	def	def	3553	4	11	def_6_5_p195_monomial		NOT RUN
+151	EnumerativeCombinatorics.PlantedForest.instFintypeOfFinite	def	instance	2962	3	11			NOT RUN
+152	EnumerativeCombinatorics.PlantedForest.parent	def	instance	2946	1	11			NOT RUN
+153	EnumerativeCombinatorics.borderStripChar	def	def	4936	5	11			NOT RUN
+154	EnumerativeCombinatorics.bstHeight	def	def	4931	0	11			NOT RUN
+155	EnumerativeCombinatorics.cfSet	def	def	2254	6	11			NOT RUN
+156	EnumerativeCombinatorics.expandPow	def	def	6359	2	11			NOT RUN
+157	EnumerativeCombinatorics.flagH	def	def	1045	8	11	def_3_13_p335_flag_h		NOT RUN
+158	EnumerativeCombinatorics.jordanHolderSet	def	def	1050	6	11	def_3_13_p336_jordan_holder		NOT RUN
+159	EnumerativeCombinatorics.labelCells	def	def	4910	0	11			NOT RUN
+160	EnumerativeCombinatorics.latticePoints	def	def	2553	0	11			NOT RUN
+161	EnumerativeCombinatorics.natMatrixCount	def	def	4314	5	11			NOT RUN
+162	EnumerativeCombinatorics.plethysm	def	def	6377	11	11			NOT RUN
+163	EnumerativeCombinatorics.plethysmDeg	def	def	6372	1	11			NOT RUN
+164	EnumerativeCombinatorics.psumPartPlethysm	def	def	6367	0	11			NOT RUN
+165	EnumerativeCombinatorics.toLaurentMv	def	def	5912	11	11			NOT RUN
+166	EnumerativeCombinatorics.zeroOneMatrixCount	def	def	4309	6	11			NOT RUN
+167	EnumerativeCombinatorics.Arrangement.complement	def	def	1385	0	10			NOT RUN
+168	EnumerativeCombinatorics.Arrangement.dim	def	def	1263	6	10	def_3_11_p321_dim		NOT RUN
+169	EnumerativeCombinatorics.Arrangement.regions	def	def	1388	0	10	def_3_11_p325_region		NOT RUN
+170	EnumerativeCombinatorics.IntArrangement.functional	def	def	1422	1	10			NOT RUN
+171	EnumerativeCombinatorics.NCPowerSeries.IsRational	def	def	3625	10	10	def_6_5_2b		NOT RUN
+172	EnumerativeCombinatorics.NCPowerSeries.ratSubalgebra	def	def	3619	0	10	def_6_5_2b		NOT RUN
+173	EnumerativeCombinatorics.PlaneForest	def	abbrev	3026	2	10			NOT RUN
+174	EnumerativeCombinatorics.PlaneTree	inductive	inductive	3021	4	10	def_5_3_p30_plane_forest		NOT RUN
+175	EnumerativeCombinatorics.PlaneTree.below	def	inductive	3021	0	10			NOT RUN
+176	EnumerativeCombinatorics.PlaneTree.below_1	def	inductive	3021	0	10			NOT RUN
+177	EnumerativeCombinatorics.PlaneTree.casesOn	def	inductive	3021	0	10			NOT RUN
+178	EnumerativeCombinatorics.SkewFilling.ofSkewSSYT	def	def	5749	8	10			NOT RUN
+179	EnumerativeCombinatorics.SkewFilling.readingWord	def	def	5760	6	10			NOT RUN
+180	EnumerativeCombinatorics.coneDim	def	def	2279	6	10			NOT RUN
+181	EnumerativeCombinatorics.ehrhartCount	def	def	2556	6	10	def_4_6_p566_lattice_count		NOT RUN
+182	EnumerativeCombinatorics.intDivNat	def	def	3676	2	10			NOT RUN
+183	EnumerativeCombinatorics.polytopeDim	def	def	2543	9	10	def_4_6_p566_dim		NOT RUN
+184	EnumerativeCombinatorics.zee	def	def	4344	10	10			NOT RUN
+185	EnumerativeCombinatorics.FinDigraph.outdeg	def	def	3244	3	9	def_5_6_p54_degrees		NOT RUN
+186	EnumerativeCombinatorics.IntArrangement.a	def	def	1415	0	9			NOT RUN
+187	EnumerativeCombinatorics.IntArrangement.hyperplaneOver	def	def	1431	2	9			NOT RUN
+188	EnumerativeCombinatorics.IsCompatible	def	def	196	2	9	def_1_4_10		NOT RUN
+189	EnumerativeCombinatorics.IsJdtSlide	def	def	5848	1	9			NOT RUN
+190	EnumerativeCombinatorics.IsProperAlgebraicSystem	def	def	3991	3	9			NOT RUN
+191	EnumerativeCombinatorics.IsQuasigenerators	def	def	2452	9	9	def_4_5_p553_simplicial_monoid		NOT RUN
+192	EnumerativeCombinatorics.JdtEquiv	def	def	5852	9	9			NOT RUN
+193	EnumerativeCombinatorics.borderStrip	def	def	5235	9	9			NOT RUN
+194	EnumerativeCombinatorics.des	def	def	64	2	9	def_1_4_p39_eulerian		NOT RUN
+195	EnumerativeCombinatorics.evalOnes	def	def	4434	9	9			NOT RUN
+196	EnumerativeCombinatorics.hookLength	def	def	4565	9	9		HOOK	AUDITED (HOOK): 0-based Nat hook; bridges C1-C4
+197	EnumerativeCombinatorics.lrCoeff	def	def	4555	9	9			NOT RUN
+198	EnumerativeCombinatorics.simplicialMonoid	def	def	2447	0	9	def_4_5_p553_simplicial_monoid		NOT RUN
+199	EnumerativeCombinatorics.AreEigenvalues	def	def	5918	1	8			NOT RUN
+200	EnumerativeCombinatorics.Arrangement.bot	def	def	1301	0	8			NOT RUN
+201	EnumerativeCombinatorics.Arrangement.charPoly	def	def	1307	8	8	def_3_11_p322_char_poly		NOT RUN
+202	EnumerativeCombinatorics.Arrangement.flatDim	def	def	1304	0	8			NOT RUN
+203	EnumerativeCombinatorics.Arrangement.instDecidableEqL	def	instance	1292	0	8			NOT RUN
+204	EnumerativeCombinatorics.Arrangement.instFintypeL	def	instance	1290	0	8			NOT RUN
+205	EnumerativeCombinatorics.Arrangement.instLocallyFiniteOrderL	def	instance	1294	0	8			NOT RUN
+206	EnumerativeCombinatorics.FinDigraph.IsWalk	def	def	2628	1	8	def_4_7_p573_walk		NOT RUN
+207	EnumerativeCombinatorics.IsAlgSystemSolution	def	def	3997	2	8			NOT RUN
+208	EnumerativeCombinatorics.IsEulerian	def	def	1010	6	8	def_3_8_p310_eulerian		NOT RUN
+209	EnumerativeCombinatorics.IsExponentialStructure	inductive	structure	3100	8	8	def_5_5_1		NOT RUN
+210	EnumerativeCombinatorics.IsNonattacking	def	def	660	0	8	def_2_3_p231_rook_number		NOT RUN
+211	EnumerativeCombinatorics.IsPOmegaPartition	def	def	1565	2	8	def_3_15_1		NOT RUN
+212	EnumerativeCombinatorics.IsRationalSeries	def	def	2149	8	8	def_4_1_p535_rational_series		NOT RUN
+213	EnumerativeCombinatorics.KnuthEquiv	def	def	5701	8	8			NOT RUN
+214	EnumerativeCombinatorics.NCPowerSeries.instAddCommGroup	def	instance	3575	0	8			NOT RUN
+215	EnumerativeCombinatorics.NCPowerSeries.instRing	def	instance	3578	2	8			NOT RUN
+216	EnumerativeCombinatorics.NCPowerSeries.ofLetter	def	def	3566	0	8	def_6_5_p195_monomial		NOT RUN
+217	EnumerativeCombinatorics.NCPowerSeries.ofWord	def	def	3563	0	8	def_6_5_p195_monomial		NOT RUN
+218	EnumerativeCombinatorics.PlaneTree.brecOn	def	inductive	3021	0	8			NOT RUN
+219	EnumerativeCombinatorics.PlaneTree.numVertices	def	def	3031	1	8			NOT RUN
+220	EnumerativeCombinatorics.PlantedForest.roots	def	def	2966	1	8	def_5_3_p23_roots		NOT RUN
+221	EnumerativeCombinatorics.PuiseuxSeries	def	abbrev	3701	8	8			NOT RUN
+222	EnumerativeCombinatorics.SkewSemistandardYoungTableau.stdKey	def	def	6104	5	8			NOT RUN
+223	EnumerativeCombinatorics.bracketFactorial	def	def	4605	8	8			NOT RUN
+224	EnumerativeCombinatorics.instDecidableIsNonattacking	def	instance	664	0	8			NOT RUN
+225	EnumerativeCombinatorics.laurentToRoot	def	def	3690	0	8			NOT RUN
+226	EnumerativeCombinatorics.numInversions	def	def	70	7	8	def_1_3_p36_inversion		NOT RUN
+227	EnumerativeCombinatorics.oneLineWord	def	def	5724	8	8			NOT RUN
+228	EnumerativeCombinatorics.puiseuxSubfield	def	def	3695	8	8			NOT RUN
+229	EnumerativeCombinatorics.rookNumber	def	def	667	5	8	def_2_3_p231_rook_number		NOT RUN
+230	EnumerativeCombinatorics.substNC	def	def	3982	0	8			NOT RUN
+231	EnumerativeCombinatorics.Arrangement.lineality	def	def	1311	0	7			NOT RUN
+232	EnumerativeCombinatorics.DominanceLE	def	def	4227	7	7			NOT RUN
+233	EnumerativeCombinatorics.FinDigraph.IsBalanced	def	def	3252	7	7	def_5_6_p54_balanced		NOT RUN
+234	EnumerativeCombinatorics.FinDigraph.indeg	def	def	3248	0	7	def_5_6_p54_degrees		NOT RUN
+235	EnumerativeCombinatorics.HasUCF	def	def	2720	0	7			NOT RUN
+236	EnumerativeCombinatorics.IntArrangement.toArrangement	def	def	1450	2	7			NOT RUN
+237	EnumerativeCombinatorics.IsAlgebraicNC	def	def	4004	6	7			NOT RUN
+238	EnumerativeCombinatorics.IsDFinite	def	def	3949	7	7			NOT RUN
+239	EnumerativeCombinatorics.IsRealizedType	def	def	3123	0	7			NOT RUN
+240	EnumerativeCombinatorics.IsSTree	def	def	3767	0	7			NOT RUN
+241	EnumerativeCombinatorics.IsVeryPure	def	def	2728	7	7	def_4_7_p581_very_pure		NOT RUN
+242	EnumerativeCombinatorics.PlaneTree.typeCount	def	def	3044	0	7			NOT RUN
+243	EnumerativeCombinatorics.alternant	def	def	4585	7	7			NOT RUN
+244	EnumerativeCombinatorics.cauchyKernel	def	def	4327	7	7			NOT RUN
+245	EnumerativeCombinatorics.expType	def	def	3131	6	7	def_5_5_p45_type		NOT RUN
+246	EnumerativeCombinatorics.latticePts	def	def	2326	5	7	def_4_5_p551_lattice_pts		NOT RUN
+247	EnumerativeCombinatorics.monoVec	def	def	2210	2	7			NOT RUN
+248	EnumerativeCombinatorics.posSolSet	def	def	2199	6	7	def_4_5_p548_positive		NOT RUN
+249	EnumerativeCombinatorics.principalSpecialization	def	def	4422	7	7			NOT RUN
+250	EnumerativeCombinatorics.qFactorial	def	def	114	6	7	def_1_3_p37_q_integer		NOT RUN
+251	EnumerativeCombinatorics.qNat	def	def	111	0	7	def_1_3_p37_q_integer		NOT RUN
+252	EnumerativeCombinatorics.readingWord	def	def	5690	7	7			NOT RUN
+253	EnumerativeCombinatorics.rskShape	def	def	5296	7	7			NOT RUN
+254	EnumerativeCombinatorics.sTrees	def	def	3772	3	7			NOT RUN
+255	EnumerativeCombinatorics.sqFactorialSeries	def	def	3225	7	7			NOT RUN
+256	EnumerativeCombinatorics.upOp	def	def	2046	7	7	def_3_21_p381_up_down		NOT RUN
+257	EnumerativeCombinatorics.Arrangement.IsRelBounded	def	def	1395	0	6	def_3_11_p326_rel_bounded		NOT RUN
+258	EnumerativeCombinatorics.Arrangement.numRelBoundedRegions	def	def	1401	6	6	def_3_11_p326_num_rel_bounded		NOT RUN
+259	EnumerativeCombinatorics.FinDigraph.Connected	def	def	3258	6	6	def_5_6_p54_connected		NOT RUN
+260	EnumerativeCombinatorics.FinDigraph.IsEulerianTour	def	def	3270	1	6	def_5_6_p54_eulerian_tour		NOT RUN
+261	EnumerativeCombinatorics.FinDigraph.IsTour	def	def	3264	0	6	def_5_6_p54_tour		NOT RUN
+262	EnumerativeCombinatorics.IntArrangement.toArrangementOfCharZero	def	def	1472	6	6			NOT RUN
+263	EnumerativeCombinatorics.IsIntegralPolytope	def	def	2538	6	6	def_4_6_p569_integral_polytope		NOT RUN
+264	EnumerativeCombinatorics.IsKnuthTransformation	def	def	5955	6	6			NOT RUN
+265	EnumerativeCombinatorics.IsPartitionMultiplicativeWith	def	def	2911	3	6	def_5_1_p7_multiplicative_with		NOT RUN
+266	EnumerativeCombinatorics.IsPositiveMonoid	def	def	2202	6	6			NOT RUN
+267	EnumerativeCombinatorics.PartitionIncidence	def	abbrev	2904	5	6	def_5_1_p7_partition_incidence		NOT RUN
+268	EnumerativeCombinatorics.PlanePartition	inductive	structure	4687	6	6			NOT RUN
+269	EnumerativeCombinatorics.PlanePartition.size	def	def	4699	6	6			NOT RUN
+270	EnumerativeCombinatorics.PlanePartition.toFinsupp	def	def	4692	0	6			NOT RUN
+271	EnumerativeCombinatorics.chainDepth	def	def	1661	4	6	def_3_15_p348_delta		NOT RUN
+272	EnumerativeCombinatorics.charMap	def	def	5003	6	6			NOT RUN
+273	EnumerativeCombinatorics.deBruijnDigraph	def	def	3370	6	6	def_5_6_p63_de_bruijn_graph		NOT RUN
+274	EnumerativeCombinatorics.descentComp	def	def	4647	6	6			NOT RUN
+275	EnumerativeCombinatorics.downOp	def	def	2054	6	6	def_3_21_p381_down		NOT RUN
+276	EnumerativeCombinatorics.dualCauchyKernel	def	def	4332	6	6			NOT RUN
+277	EnumerativeCombinatorics.eulerianPoly	def	def	95	2	6	def_1_4_p39_eulerian		NOT RUN
+278	EnumerativeCombinatorics.expSeries	def	def	2095	6	6	def_3_21_p383_exp_series		NOT RUN
+279	EnumerativeCombinatorics.laurentToPuiseux	def	def	3704	3	6			NOT RUN
+280	EnumerativeCombinatorics.lineSumMatrices	def	def	3184	0	6	def_5_5_p51_line_sum_matrices		NOT RUN
+281	EnumerativeCombinatorics.magicCount	def	def	2501	6	6	def_4_6_p561_magic_square		NOT RUN
+282	EnumerativeCombinatorics.numPlantedForests	def	def	2986	3	6	def_5_3_p23_forest_counts		NOT RUN
+283	EnumerativeCombinatorics.ofChain	def	def	6037	2	6			NOT RUN
+284	EnumerativeCombinatorics.onesPartition	def	def	4235	3	6			NOT RUN
+285	EnumerativeCombinatorics.qBinom	def	def	399	5	6	def_1_7_p62_q_binomial		NOT RUN
+286	EnumerativeCombinatorics.ratVec	def	def	2527	2	6			NOT RUN
+287	EnumerativeCombinatorics.rowInsert	def	def	4774	5	6			NOT RUN
+288	EnumerativeCombinatorics.FinDigraph.lapMatrix	def	def	3294	3	5	def_5_6_p57_laplacian		NOT RUN
+289	EnumerativeCombinatorics.FinDigraph.numEdges	def	def	3290	0	5	def_5_6_p57_laplacian		NOT RUN
+290	EnumerativeCombinatorics.Flats	def	def	1095	3	5	def_3_3_p288_flats		NOT RUN
+291	EnumerativeCombinatorics.HasIncreasingSubseq	def	def	5249	0	5			NOT RUN
+292	EnumerativeCombinatorics.InvLT	def	def	5471	0	5			NOT RUN
+293	EnumerativeCombinatorics.IsAlternating	def	def	77	0	5	def_1_4_p39_alternating		NOT RUN
+294	EnumerativeCombinatorics.IsCompInverse	def	def	2842	5	5	def_5_2_p14_compositional_inverse		NOT RUN
+295	EnumerativeCombinatorics.IsExtremeRay	def	def	2283	5	5	def_4_5_p549_face		NOT RUN
+296	EnumerativeCombinatorics.IsInnerSlideSeq	def	def	6029	5	5			NOT RUN
+297	EnumerativeCombinatorics.IsWeightMultiset	def	def	5924	5	5			NOT RUN
+298	EnumerativeCombinatorics.MonicIrreducible	def	abbrev	505	4	5	def_1_10_p90_monic_irreducible		NOT RUN
+299	EnumerativeCombinatorics.MvRatFunc	def	abbrev	1646	5	5	def_3_15_p346_rational		NOT RUN
+300	EnumerativeCombinatorics.SkewFilling.innerShape	def	def	5772	0	5			NOT RUN
+301	EnumerativeCombinatorics.TriangHat	def	def	2299	5	5	def_4_5_p550_triang_hat		NOT RUN
+302	EnumerativeCombinatorics.TriangHat.instPartialOrder	def	instance	2308	5	5			NOT RUN
+303	EnumerativeCombinatorics.cfDenom	def	def	2476	5	5	def_4_5_p556_cf_denom		NOT RUN
+304	EnumerativeCombinatorics.delta	def	def	6045	2	5			NOT RUN
+305	EnumerativeCombinatorics.eulerNumber	def	def	84	5	5	def_1_4_p39_alternating		NOT RUN
+306	EnumerativeCombinatorics.evac	def	def	6051	5	5			NOT RUN
+307	EnumerativeCombinatorics.expSeq	def	def	4616	0	5			NOT RUN
+308	EnumerativeCombinatorics.expSpecialization	def	def	4439	5	5			NOT RUN
+309	EnumerativeCombinatorics.ferrersBoard	def	def	684	4	5	def_2_4_p235_ferrers_board		NOT RUN
+310	EnumerativeCombinatorics.imaj	def	def	247	5	5	def_1_4_p43_inverse_descent		NOT RUN
+311	EnumerativeCombinatorics.indClassFun	def	def	4982	1	5			NOT RUN
+312	EnumerativeCombinatorics.instDecidableHasIncreasingSubseq	def	instance	5254	0	5			NOT RUN
+313	EnumerativeCombinatorics.instDecidableIsAlternating	def	instance	81	0	5			NOT RUN
+314	EnumerativeCombinatorics.instDecidableIsCompatible	def	instance	202	0	5			NOT RUN
+315	EnumerativeCombinatorics.invVars	def	def	1654	5	5	def_3_15_p346_rational		NOT RUN
+316	EnumerativeCombinatorics.letterToFreeGroup	def	def	4053	0	5			NOT RUN
+317	EnumerativeCombinatorics.levelCount	def	def	2257	5	5	def_4_5_p559_level		NOT RUN
+318	EnumerativeCombinatorics.linearExtensions	def	def	975	3	5	def_3_5_p295_linear_extension		NOT RUN
+319	EnumerativeCombinatorics.lisLength	def	def	5258	5	5			NOT RUN
+320	EnumerativeCombinatorics.maxDecUnionLength	def	def	5279	5	5			NOT RUN
+321	EnumerativeCombinatorics.maxIncUnionLength	def	def	5271	5	5			NOT RUN
+322	EnumerativeCombinatorics.numCycles	def	def	104	3	5	def_1_3_p30_cycle_type		NOT RUN
+323	EnumerativeCombinatorics.numSatChains	def	def	2067	4	5	def_3_21_p382_num_sat_chains		NOT RUN
+324	EnumerativeCombinatorics.partitionSign	def	def	4348	5	5			NOT RUN
+325	EnumerativeCombinatorics.rankLevel	def	def	2036	4	5	def_3_21_p382_level		NOT RUN
+326	EnumerativeCombinatorics.rankSelectedInterval	def	def	1882	2	5	def_3_19_p371_rank_selected_interval		NOT RUN
+327	EnumerativeCombinatorics.rectify	def	def	5864	5	5			NOT RUN
+328	EnumerativeCombinatorics.rectifyStep	def	def	5857	0	5			NOT RUN
+329	EnumerativeCombinatorics.rotClosure	def	def	2733	2	5	def_4_7_p583_conjugate		NOT RUN
+330	EnumerativeCombinatorics.simplicialInterior	def	def	2461	5	5	def_4_5_p553_interior		NOT RUN
+331	EnumerativeCombinatorics.skewSytDescentSet	def	def	5161	3	5			NOT RUN
+332	EnumerativeCombinatorics.transposeMat	def	def	4806	5	5			NOT RUN
+333	EnumerativeCombinatorics.wordGF	def	def	2714	5	5	def_4_7_p581_weight_gf		NOT RUN
+334	EnumerativeCombinatorics.wordToFreeGroup	def	def	4058	2	5			NOT RUN
+335	EnumerativeCombinatorics.Arrangement.InGeneralPosition	def	def	1368	4	4	def_3_11_p327_general_position		NOT RUN
+336	EnumerativeCombinatorics.Arrangement.deletion	def	def	1334	4	4	def_3_11_p324_triple		NOT RUN
+337	EnumerativeCombinatorics.Arrangement.numRegions	def	def	1392	4	4	def_3_11_p326_num_regions		NOT RUN
+338	EnumerativeCombinatorics.Arrangement.rank	def	def	1316	4	4	def_3_11_p321_rank		NOT RUN
+339	EnumerativeCombinatorics.Arrangement.sub	def	def	1325	0	4	def_3_11_p324_subarrangement		NOT RUN
+340	EnumerativeCombinatorics.FinDigraph.IsOrientedTree	def	def	3276	0	4	def_5_6_p55_oriented_tree		NOT RUN
+341	EnumerativeCombinatorics.FinDigraph.adjMatrix	def	def	2644	4	4	def_4_7_p573_adjacency		NOT RUN
+342	EnumerativeCombinatorics.FinDigraph.numEulerianTours	def	def	3286	4	4	def_5_6_p56_epsilon		NOT RUN
+343	EnumerativeCombinatorics.FinDigraph.numOrientedTrees	def	def	3282	4	4	def_5_6_p56_tau		NOT RUN
+344	EnumerativeCombinatorics.Flats.closure	def	def	1119	3	4			NOT RUN
+345	EnumerativeCombinatorics.HasDistinctTwoLineEntries	def	def	5466	4	4			NOT RUN
+346	EnumerativeCombinatorics.Hat.instDecidableEq	def	instance	935	4	4			NOT RUN
+347	EnumerativeCombinatorics.Hat.instFintype	def	instance	938	0	4			NOT RUN
+348	EnumerativeCombinatorics.Hat.instLocallyFiniteOrderOfFintype	def	instance	941	4	4			NOT RUN
+349	EnumerativeCombinatorics.InvLT.instDecidable	def	instance	5474	0	4			NOT RUN
+350	EnumerativeCombinatorics.IsDeBruijnSeq	def	def	3363	1	4	def_5_6_p62_de_bruijn_seq		NOT RUN
+351	EnumerativeCombinatorics.IsIncreasing	def	def	288	0	4			NOT RUN
+352	EnumerativeCombinatorics.IsIncreasingBinaryTree	def	def	294	3	4	def_1_5_p51_increasing_tree		NOT RUN
+353	EnumerativeCombinatorics.IsIrreducibleComponent	def	def	3195	0	4	def_5_5_p51_irreducible		NOT RUN
+354	EnumerativeCombinatorics.IsLatticeChart	def	def	2589	2	4	def_4_6_p569_lattice_chart		NOT RUN
+355	EnumerativeCombinatorics.IsLineSumComponent	def	def	3188	0	4	def_5_5_p51_component		NOT RUN
+356	EnumerativeCombinatorics.IsPRecursive	def	def	3958	4	4			NOT RUN
+357	EnumerativeCombinatorics.IsPartitionMultiplicative	def	def	2918	3	4	def_5_1_p7_multiplicative		NOT RUN
+358	EnumerativeCombinatorics.IsRLabeling	def	def	1521	3	4	def_3_14_1		NOT RUN
+359	EnumerativeCombinatorics.IsRationalMvSeries	def	def	3422	4	4	def_6_3_p179_rational_mv_series		NOT RUN
+360	EnumerativeCombinatorics.IsRationalPolytope	def	def	2533	4	4	def_4_6_p566_rational_polytope		NOT RUN
+361	EnumerativeCombinatorics.IsReducedIncidence	def	def	1860	3	4	def_3_18_p367_reduced_incidence		NOT RUN
+362	EnumerativeCombinatorics.IsTauFamily	def	def	1997	4	4	def_3_20_p376_tau_relations		NOT RUN
+363	EnumerativeCombinatorics.NCPowerSeries.IsRecognizable	def	def	3628	4	4	def_6_5_3		NOT RUN
+364	EnumerativeCombinatorics.SatisfiesRecurrenceInt	def	def	2379	4	4	def_4_2_p540_recurrence_int		NOT RUN
+365	EnumerativeCombinatorics.SkewCells	def	abbrev	5104	4	4			NOT RUN
+366	EnumerativeCombinatorics.SkewFilling.IsStandard	def	def	5987	4	4			NOT RUN
+367	EnumerativeCombinatorics.SkewFilling.IsStraight	def	def	5767	4	4			NOT RUN
+368	EnumerativeCombinatorics.SkewFilling.ofSSYT	def	def	5755	2	4			NOT RUN
+369	EnumerativeCombinatorics.SkewSemistandardYoungTableau.standardization	def	def	6133	4	4			NOT RUN
+370	EnumerativeCombinatorics.TriangHat.instDecidableEq	def	instance	2314	4	4			NOT RUN
+371	EnumerativeCombinatorics.TriangHat.instFintype	def	instance	2312	0	4			NOT RUN
+372	EnumerativeCombinatorics.TriangHat.instLocallyFiniteOrder	def	instance	2317	4	4			NOT RUN
+373	EnumerativeCombinatorics.TriangHat.of	def	def	2319	4	4			NOT RUN
+374	EnumerativeCombinatorics.algebraicDegree	def	def	3410	4	4	def_6_1_1b		NOT RUN
+375	EnumerativeCombinatorics.centralizerCount	def	def	569	4	4	def_1_10_p93_centralizer_count		NOT RUN
+376	EnumerativeCombinatorics.chi	def	def	5030	4	4			NOT RUN
+377	EnumerativeCombinatorics.classFunctions	def	def	4963	4	4			NOT RUN
+378	EnumerativeCombinatorics.denomSeq	def	def	3116	2	4	def_5_5_p45_denominator		NOT RUN
+379	EnumerativeCombinatorics.diag	def	def	3428	4	4	def_6_3_1		NOT RUN
+380	EnumerativeCombinatorics.ehrhartSeries	def	def	2574	4	4	def_4_6_p567_ehrhart_series		NOT RUN
+381	EnumerativeCombinatorics.eulerian	def	def	101	4	4	def_1_4_p39_eulerian		NOT RUN
+382	EnumerativeCombinatorics.exceptionalCorrection	def	def	2391	4	4	def_4_2_p539_exceptional_set		NOT RUN
+383	EnumerativeCombinatorics.instAlgebraLaurentSeriesPuiseuxSeries	def	instance	3709	4	4			NOT RUN
+384	EnumerativeCombinatorics.instFintypeSkewStandardYoungTableau	def	instance	5158	4	4			NOT RUN
+385	EnumerativeCombinatorics.interiorEhrhartCount	def	def	2560	4	4	def_4_6_p566_interior_lattice_count		NOT RUN
+386	EnumerativeCombinatorics.invDescentSet	def	def	244	4	4	def_1_4_p43_inverse_descent		NOT RUN
+387	EnumerativeCombinatorics.invLayer	def	def	5521	1	4			NOT RUN
+388	EnumerativeCombinatorics.invMinimals	def	def	5512	0	4			NOT RUN
+389	EnumerativeCombinatorics.invRemaining	def	def	5516	0	4			NOT RUN
+390	EnumerativeCombinatorics.labelWord	def	def	1516	1	4	def_3_14_p338_hasse_edges		NOT RUN
+391	EnumerativeCombinatorics.latticeWords	def	def	5339	1	4			NOT RUN
+392	EnumerativeCombinatorics.numRootedTrees	def	def	2990	1	4	def_5_3_p23_rooted_tree_count		NOT RUN
+393	EnumerativeCombinatorics.numSTrees	def	def	3777	3	4			NOT RUN
+394	EnumerativeCombinatorics.numSurjOrderPreservingMaps	def	def	985	1	4	def_3_5_p295_surj_count		NOT RUN
+395	EnumerativeCombinatorics.pOmegaMajPoly	def	def	1609	4	4	def_3_15_p344_W		NOT RUN
+396	EnumerativeCombinatorics.paraSet	def	def	2466	4	4	def_4_5_p553_para		NOT RUN
+397	EnumerativeCombinatorics.paraSetBar	def	def	2470	4	4	def_4_5_p553_para		NOT RUN
+398	EnumerativeCombinatorics.restrictSL	def	def	6296	4	4			NOT RUN
+399	EnumerativeCombinatorics.revReadingWord	def	def	6073	1	4			NOT RUN
+400	EnumerativeCombinatorics.rowIndexSum	def	def	4573	4	4			NOT RUN
+401	EnumerativeCombinatorics.shi	def	def	1490	4	4	def_3_11_p330_shi		NOT RUN
+402	EnumerativeCombinatorics.slideSeq	def	def	6015	1	4			NOT RUN
+403	EnumerativeCombinatorics.specRat	def	def	2265	4	4			NOT RUN
+404	EnumerativeCombinatorics.symmOrder	def	def	283	0	4	def_1_5_p51_symmetric_order		NOT RUN
+405	EnumerativeCombinatorics.virtualCharacters	def	def	5025	4	4			NOT RUN
+406	EnumerativeCombinatorics.ABLetter	inductive	inductive	358	3	3			NOT RUN
+407	EnumerativeCombinatorics.Arrangement.restrict	def	def	1347	3	3	def_3_11_p324_restriction		NOT RUN
+408	EnumerativeCombinatorics.BalancedPartition	def	def	3162	0	3	def_5_5_p46_balanced_partition		NOT RUN
+409	EnumerativeCombinatorics.BallsEquiv	def	def	468	3	3	def_1_9_p79_equiv_balls		NOT RUN
+410	EnumerativeCombinatorics.BothEquiv	def	def	478	3	3	def_1_9_p79_equiv_both		NOT RUN
+411	EnumerativeCombinatorics.BoxesEquiv	def	def	473	3	3	def_1_9_p79_equiv_boxes		NOT RUN
+412	EnumerativeCombinatorics.CDLetter	inductive	inductive	364	3	3			NOT RUN
+413	EnumerativeCombinatorics.CDLetter.casesOn	def	inductive	364	0	3			NOT RUN
+414	EnumerativeCombinatorics.FinDigraph.walkWeight	def	def	2639	1	3	def_4_7_p573_walk_weight		NOT RUN
+415	EnumerativeCombinatorics.FinDigraph.walks	def	def	2635	0	3	def_4_7_p573_walk		NOT RUN
+416	EnumerativeCombinatorics.FinDimSubspace	def	def	1800	3	3	def_3_18_p366_subspace_poset		NOT RUN
+417	EnumerativeCombinatorics.FinDimSubspace.instPartialOrder	def	instance	1809	3	3			NOT RUN
+418	EnumerativeCombinatorics.FinGraph	inductive	structure	3316	2	3	def_5_6_p60_graph		NOT RUN
+419	EnumerativeCombinatorics.FinGraph.Connected	def	def	3333	3	3	def_5_6_p60_connected		NOT RUN
+420	EnumerativeCombinatorics.FinGraph.IsLoopless	def	def	3326	3	3	def_5_6_p60_loopless		NOT RUN
+421	EnumerativeCombinatorics.FinGraph.edgeSimpleGraph	def	def	3329	0	3	def_5_6_p60_edge_simple_graph		NOT RUN
+422	EnumerativeCombinatorics.FinGraph.ends	def	def	3320	0	3			NOT RUN
+423	EnumerativeCombinatorics.HasDecreasingSubseq	def	def	4115	0	3			NOT RUN
+424	EnumerativeCombinatorics.HasSymmJointDistrib	def	def	239	3	3	def_1_4_p43_symmetric_joint		NOT RUN
+425	EnumerativeCombinatorics.IntArrangement.HasGoodReduction	def	def	1476	3	3	def_3_11_p328_good_reduction		NOT RUN
+426	EnumerativeCombinatorics.IsBalanced	def	def	3157	0	3			NOT RUN
+427	EnumerativeCombinatorics.IsBorderStrip	def	def	4675	3	3			NOT RUN
+428	EnumerativeCombinatorics.IsGeometricLattice	inductive	class	954	1	3	def_3_3_p288_geometric		NOT RUN
+429	EnumerativeCombinatorics.IsHomogeneousRep	def	def	6248	3	3			NOT RUN
+430	EnumerativeCombinatorics.IsLRTableau	def	def	6079	3	3			NOT RUN
+431	EnumerativeCombinatorics.IsLatticePoset	def	def	1070	3	3	def_3_3_p285_lattice		NOT RUN
+432	EnumerativeCombinatorics.IsQuasipolynomial	def	def	2167	3	3	def_4_4_p546_quasipolynomial		NOT RUN
+433	EnumerativeCombinatorics.IsQuasisymmetric	def	def	4619	0	3			NOT RUN
+434	EnumerativeCombinatorics.IsReversePOmegaPartition	def	def	5087	1	3			NOT RUN
+435	EnumerativeCombinatorics.IsSchurScalarProduct	def	def	4878	3	3			NOT RUN
+436	EnumerativeCombinatorics.PlanePartition.numRows	def	def	5190	0	3			NOT RUN
+437	EnumerativeCombinatorics.PlanePartition.shape	def	def	4705	0	3			NOT RUN
+438	EnumerativeCombinatorics.PlantedForest.children	def	def	2970	0	3			NOT RUN
+439	EnumerativeCombinatorics.PlantedForest.numChildren	def	def	2974	2	3	def_5_3_p29_degree		NOT RUN
+440	EnumerativeCombinatorics.RPartition	def	abbrev	3169	3	3	def_5_5_p46_r_partition		NOT RUN
+441	EnumerativeCombinatorics.SchurKeyCells	def	abbrev	5109	0	3			NOT RUN
+442	EnumerativeCombinatorics.SkewFilling.ofRows	def	def	5992	3	3			NOT RUN
+443	EnumerativeCombinatorics.SkewFilling.restrictEntries	def	def	5777	3	3			NOT RUN
+444	EnumerativeCombinatorics.TriangHat.instOrderTop	def	instance	2310	3	3			NOT RUN
+445	EnumerativeCombinatorics.Wreath	def	abbrev	6395	3	3			NOT RUN
+446	EnumerativeCombinatorics.XiRing	def	abbrev	6327	3	3			NOT RUN
+447	EnumerativeCombinatorics.betaDes	def	def	91	3	3	def_1_4_p38_alpha_beta		NOT RUN
+448	EnumerativeCombinatorics.cdSubst	def	def	376	3	3	def_1_6_p59_cd_subst		NOT RUN
+449	EnumerativeCombinatorics.charMonomial	def	def	370	0	3	def_1_6_p59_char_monomial		NOT RUN
+450	EnumerativeCombinatorics.circGF	def	def	2738	3	3	def_4_7_p583_circ_gf		NOT RUN
+451	EnumerativeCombinatorics.compatGF	def	def	1579	3	3	def_3_15_p343_F_w		NOT RUN
+452	EnumerativeCombinatorics.complLabeling	def	def	1640	3	3	def_3_15_p346_compl_labeling		NOT RUN
+453	EnumerativeCombinatorics.complexEigenvalues	def	def	3310	3	3	not_5_6_p58_eigenvalues		NOT RUN
+454	EnumerativeCombinatorics.coneBoundary	def	def	2286	0	3	def_4_5_p550_boundary		NOT RUN
+455	EnumerativeCombinatorics.cycleSeries	def	def	2834	3	3	def_5_1_p6_cycle_series		NOT RUN
+456	EnumerativeCombinatorics.deltaWord	def	def	2002	2	3	def_3_20_p376_delta_gamma		NOT RUN
+457	EnumerativeCombinatorics.esymmSubOne	def	def	6320	1	3			NOT RUN
+458	EnumerativeCombinatorics.evacuateOn	def	def	1978	0	3	def_3_20_p374_evacuate_on		NOT RUN
+459	EnumerativeCombinatorics.evacuation	def	def	1984	3	3	def_3_20_p374_evacuation		NOT RUN
+460	EnumerativeCombinatorics.expPolySum	def	def	2386	3	3	def_4_1_p536_exp_poly_sum		NOT RUN
+461	EnumerativeCombinatorics.funSetGF	def	def	5063	1	3			NOT RUN
+462	EnumerativeCombinatorics.gammaWord	def	def	2005	3	3	def_3_20_p376_gamma		NOT RUN
+463	EnumerativeCombinatorics.hPolyhedron	def	def	2548	3	3	def_4_6_p566_h_polyhedron		NOT RUN
+464	EnumerativeCombinatorics.hadamardProd	def	def	2154	3	3	def_4_2_p542_hadamard		NOT RUN
+465	EnumerativeCombinatorics.hitNumber	def	def	675	1	3	def_2_3_p231_hit_number		NOT RUN
+466	EnumerativeCombinatorics.increasingTrees	def	def	309	3	3	def_1_5_p53_increasing_tree_unordered		NOT RUN
+467	EnumerativeCombinatorics.insertionPath	def	def	4777	3	3			NOT RUN
+468	EnumerativeCombinatorics.instDecidableHasDecreasingSubseq	def	instance	4120	0	3			NOT RUN
+469	EnumerativeCombinatorics.instFintypeSchurKeyCells	def	instance	5121	0	3			NOT RUN
+470	EnumerativeCombinatorics.instLocallyFiniteOrderFinpartition	def	instance	2816	3	3			NOT RUN
+471	EnumerativeCombinatorics.instPartialOrderBalancedPartition	def	instance	3165	3	3			NOT RUN
+472	EnumerativeCombinatorics.invLayerList	def	def	5530	3	3			NOT RUN
+473	EnumerativeCombinatorics.jdtGrowth	def	def	6020	3	3			NOT RUN
+474	EnumerativeCombinatorics.labelFn	def	def	1926	3	3	def_3_20_p374_label_function		NOT RUN
+475	EnumerativeCombinatorics.latticePtsOpen	def	def	2329	3	3			NOT RUN
+476	EnumerativeCombinatorics.ldsLength	def	def	5261	3	3			NOT RUN
+477	EnumerativeCombinatorics.lexRank	def	def	5652	1	3			NOT RUN
+478	EnumerativeCombinatorics.lukWeight	def	def	3012	1	3	def_5_3_p31_luk_weight		NOT RUN
+479	EnumerativeCombinatorics.lukasiewicz	def	def	3016	3	3	def_5_3_p31_lukasiewicz		NOT RUN
+480	EnumerativeCombinatorics.monomialQSym	def	def	4632	3	3			NOT RUN
+481	EnumerativeCombinatorics.numIrreducible	def	def	3216	3	3	def_5_5_p51_num_irreducible		NOT RUN
+482	EnumerativeCombinatorics.numLineSumNoEntryEq	def	def	3221	3	3	def_5_5_p52_no_entry_r		NOT RUN
+483	EnumerativeCombinatorics.numPartitionsParts	def	def	405	3	3	def_1_7_p65_num_partitions_parts		NOT RUN
+484	EnumerativeCombinatorics.omegaFin	def	def	4854	3	3			NOT RUN
+485	EnumerativeCombinatorics.orderPolynomial	def	def	1032	3	3	def_3_12_p334_order_polynomial		NOT RUN
+486	EnumerativeCombinatorics.orderRevMaps	def	def	1677	3	3	def_3_15_p350_order_rev_maps		NOT RUN
+487	EnumerativeCombinatorics.pOmegaGF	def	def	1570	3	3	def_3_15_p341_F		NOT RUN
+488	EnumerativeCombinatorics.pairSlice	def	def	3153	0	3	def_5_5_p46_slice		NOT RUN
+489	EnumerativeCombinatorics.promoteOn	def	def	1959	0	3	def_3_20_p374_promote_on		NOT RUN
+490	EnumerativeCombinatorics.promotionChain	def	def	1949	0	3	def_3_20_p374_promotion_chain		NOT RUN
+491	EnumerativeCombinatorics.qsymDeg	def	def	5052	3	3			NOT RUN
+492	EnumerativeCombinatorics.rankSelectedMu	def	def	1899	3	3	def_3_19_p371_mu_S		NOT RUN
+493	EnumerativeCombinatorics.relVolume	def	def	2597	3	3	def_4_6_p569_relative_volume		NOT RUN
+494	EnumerativeCombinatorics.rookPolynomial	def	def	671	2	3	def_2_3_p231_rook_polynomial		NOT RUN
+495	EnumerativeCombinatorics.rootedTreeEGF	def	def	3008	3	3	def_5_3_p23_rooted_egf		NOT RUN
+496	EnumerativeCombinatorics.scalarGL	def	def	6244	0	3			NOT RUN
+497	EnumerativeCombinatorics.schurCellEquiv	def	def	5114	0	3			NOT RUN
+498	EnumerativeCombinatorics.schurLabeling	def	def	5124	3	3			NOT RUN
+499	EnumerativeCombinatorics.seriesAction	def	def	2100	3	3	def_3_21_p383_series_action		NOT RUN
+500	EnumerativeCombinatorics.slEntries	def	def	6301	0	3			NOT RUN
+501	EnumerativeCombinatorics.slideNext	def	def	1942	0	3	def_3_20_p374_slide_next		NOT RUN
+502	EnumerativeCombinatorics.solDim	def	def	2239	3	3	def_4_5_p551_dim		NOT RUN
+503	EnumerativeCombinatorics.staircase	def	def	4591	3	3			NOT RUN
+504	EnumerativeCombinatorics.strictOrderRevMaps	def	def	1682	3	3	def_3_15_p350_order_rev_maps		NOT RUN
+505	EnumerativeCombinatorics.symMagicCount	def	def	2510	3	3	def_4_6_p564_symmetric_magic		NOT RUN
+506	EnumerativeCombinatorics.sytDescentSet	def	def	4549	3	3			NOT RUN
+507	EnumerativeCombinatorics.triangBoundary	def	def	2426	1	3	def_4_5_p550_boundary_faces		NOT RUN
+508	EnumerativeCombinatorics.vecDen	def	def	2570	2	3	def_4_6_p567_den		NOT RUN
+509	EnumerativeCombinatorics.wordsOver	def	def	4075	2	3			NOT RUN
+510	EnumerativeCombinatorics.youngSubgroup	def	def	4989	1	3			NOT RUN
+511	EnumerativeCombinatorics.BracketLetter	inductive	inductive	3794	2	2			NOT RUN
+512	EnumerativeCombinatorics.BracketLetter.casesOn	def	inductive	3794	0	2			NOT RUN
+513	EnumerativeCombinatorics.Crosses	def	def	3841	0	2			NOT RUN
+514	EnumerativeCombinatorics.DeltaChainCondition	def	def	1668	2	2	def_3_15_p349_delta_chain		NOT RUN
+515	EnumerativeCombinatorics.FinDigraph.reducedLap	def	def	3302	2	2	def_5_6_p58_reduced_lap		NOT RUN
+516	EnumerativeCombinatorics.FinGraph.IsSpanningTree	def	def	3349	0	2	def_5_6_p60_spanning_tree		NOT RUN
+517	EnumerativeCombinatorics.FinGraph.complexity	def	def	3354	2	2	def_5_6_p60_complexity		NOT RUN
+518	EnumerativeCombinatorics.FinGraph.degree	def	def	3336	0	2	def_5_6_p60_degree		NOT RUN
+519	EnumerativeCombinatorics.FinGraph.lapMatrix	def	def	3344	2	2	def_5_6_p60_graph_laplacian		NOT RUN
+520	EnumerativeCombinatorics.FinGraph.numEdges	def	def	3340	0	2	def_5_6_p60_multiplicity		NOT RUN
+521	EnumerativeCombinatorics.Flats.instPartialOrder	def	instance	1106	1	2			NOT RUN
+522	EnumerativeCombinatorics.HasEvalOne	def	def	3752	2	2			NOT RUN
+523	EnumerativeCombinatorics.IsAlgebraicLanguage	def	def	4042	2	2			NOT RUN
+524	EnumerativeCombinatorics.IsBZPattern	def	def	6207	2	2			NOT RUN
+525	EnumerativeCombinatorics.IsCharacterSL	def	def	6342	2	2			NOT RUN
+526	EnumerativeCombinatorics.IsGeometricPoset	def	def	959	2	2			NOT RUN
+527	EnumerativeCombinatorics.IsHorizontalStrip	def	def	4885	2	2			NOT RUN
+528	EnumerativeCombinatorics.IsLatticePath	def	def	45	1	2	def_1_2_p28_lattice_path		NOT RUN
+529	EnumerativeCombinatorics.IsLaurentSpecializable	def	def	4081	2	2			NOT RUN
+530	EnumerativeCombinatorics.IsNaturalLabeling	def	def	1513	2	2	def_3_13_p336_natural_labeling		NOT RUN
+531	EnumerativeCombinatorics.IsPolygonDiagonal	def	def	3831	0	2			NOT RUN
+532	EnumerativeCombinatorics.IsPolynomialRepSL	def	def	6306	2	2			NOT RUN
+533	EnumerativeCombinatorics.IsQuasipolynomialInt	def	def	2173	2	2			NOT RUN
+534	EnumerativeCombinatorics.IsReverseCompatible	def	def	5074	0	2			NOT RUN
+535	EnumerativeCombinatorics.IsSBracketing	inductive	inductive	3801	1	2			NOT RUN
+536	EnumerativeCombinatorics.IsSignReversingInvolution	inductive	structure	757	2	2	def_2_6_p243_sign_reversing		NOT RUN
+537	EnumerativeCombinatorics.IsSimplicial	def	def	1701	2	2	def_3_16_p353_simplicial		NOT RUN
+538	EnumerativeCombinatorics.IsUnimodal	def	def	721	0	2	def_2_5_p238_unimodal		NOT RUN
+539	EnumerativeCombinatorics.LambdaChainCondition	def	def	1673	2	2	def_3_15_p350_lambda_chain		NOT RUN
+540	EnumerativeCombinatorics.MeetMonoid	def	def	1190	2	2	def_3_9_p314_meet_monoid		NOT RUN
+541	EnumerativeCombinatorics.MoebiusAlgebra	def	abbrev	1215	2	2	def_3_9_1		NOT RUN
+542	EnumerativeCombinatorics.NCPowerSeries.support	def	def	4017	0	2			NOT RUN
+543	EnumerativeCombinatorics.PlanePartition.IsSymmetric	def	def	5198	1	2			NOT RUN
+544	EnumerativeCombinatorics.PlanePartition.trace	def	def	4702	2	2			NOT RUN
+545	EnumerativeCombinatorics.PlaneTree.brecOn_1	def	inductive	3021	0	2			NOT RUN
+546	EnumerativeCombinatorics.RevLexLE	def	def	4833	2	2			NOT RUN
+547	EnumerativeCombinatorics.SatisfiesRecurrence	def	def	2373	2	2	def_4_1_p535_linear_recurrence		NOT RUN
+548	EnumerativeCombinatorics.WeakRPP	inductive	structure	5545	0	2			NOT RUN
+549	EnumerativeCombinatorics.WeakRPP.entry	def	def	5552	0	2			NOT RUN
+550	EnumerativeCombinatorics.WeakRPP.size	def	def	5564	0	2			NOT RUN
+551	EnumerativeCombinatorics.abIndex	def	def	383	2	2	def_1_6_p60_ab_index		NOT RUN
+552	EnumerativeCombinatorics.augCycleIndicator	def	def	5601	1	2			NOT RUN
+553	EnumerativeCombinatorics.binomialPow	def	def	2808	2	2	def_1_1_10_binomial_power		NOT RUN
+554	EnumerativeCombinatorics.bzAt	def	def	6200	1	2			NOT RUN
+555	EnumerativeCombinatorics.cellContent	def	def	4570	2	2			NOT RUN
+556	EnumerativeCombinatorics.cfInner	def	def	4977	2	2			NOT RUN
+557	EnumerativeCombinatorics.charValue	def	def	4943	2	2			NOT RUN
+558	EnumerativeCombinatorics.circularNonconsecutive	def	def	699	2	2	def_2_3_p233_circular_nonconsecutive		NOT RUN
+559	EnumerativeCombinatorics.colInsert	def	def	5312	2	2			NOT RUN
+560	EnumerativeCombinatorics.compatDen	def	def	1593	2	2	def_3_15_p343_w_prime		NOT RUN
+561	EnumerativeCombinatorics.compatNum	def	def	1589	2	2	def_3_15_p343_w_prime		NOT RUN
+562	EnumerativeCombinatorics.compatibleSetBounded	def	def	209	2	2	def_1_4_p45_compatible_sets		NOT RUN
+563	EnumerativeCombinatorics.compositionGF	def	def	2762	2	2	def_4_7_p593_gf		NOT RUN
+564	EnumerativeCombinatorics.compositionSum	def	def	2755	0	2	def_4_7_p592_composition_sum		NOT RUN
+565	EnumerativeCombinatorics.cycleIndicatorOf	def	def	5606	2	2			NOT RUN
+566	EnumerativeCombinatorics.cycleMonomial	def	def	560	0	2	def_1_10_p92_cycle_monomial		NOT RUN
+567	EnumerativeCombinatorics.cycleTypeCount	def	def	139	1	2	def_1_3_p30_cycle_type		NOT RUN
+568	EnumerativeCombinatorics.cycleVar	def	def	555	1	2	def_1_10_p92_cycle_var		NOT RUN
+569	EnumerativeCombinatorics.denomEGF	def	def	3141	2	2	def_5_5_p47_denom_egf		NOT RUN
+570	EnumerativeCombinatorics.doublePartitions	def	def	734	0	2	def_2_5_p239_double_partition		NOT RUN
+571	EnumerativeCombinatorics.ehrhartMonoid	def	def	2565	2	2	def_4_6_p567_ehrhart_monoid		NOT RUN
+572	EnumerativeCombinatorics.eta	def	def	5020	2	2			NOT RUN
+573	EnumerativeCombinatorics.eulerianFlagH	def	def	1756	0	2			NOT RUN
+574	EnumerativeCombinatorics.expRank	def	def	3136	2	2	def_5_5_p45_abs		NOT RUN
+575	EnumerativeCombinatorics.finiteLowerSets	def	def	967	2	2	def_3_4_p291_Jf		NOT RUN
+576	EnumerativeCombinatorics.freeGroupIdentityLanguage	def	def	4063	2	2			NOT RUN
+577	EnumerativeCombinatorics.fundamentalWord	def	def	135	2	2	def_1_3_p30_standard_form		NOT RUN
+578	EnumerativeCombinatorics.gammaStarWord	def	def	2008	2	2	def_3_20_p376_gamma_star		NOT RUN
+579	EnumerativeCombinatorics.hitPolynomial	def	def	680	2	2	def_2_3_p231_hit_polynomial		NOT RUN
+580	EnumerativeCombinatorics.inductionProduct	def	def	5014	2	2			NOT RUN
+581	EnumerativeCombinatorics.instDecidableEqBracketLetter	def	inductive	3799	1	2			NOT RUN
+582	EnumerativeCombinatorics.instDecidableIsUnimodal	def	instance	726	0	2			NOT RUN
+583	EnumerativeCombinatorics.irreducibleComponents	def	def	3203	0	2			NOT RUN
+584	EnumerativeCombinatorics.laurentEval	def	def	6269	2	2			NOT RUN
+585	EnumerativeCombinatorics.laurentRescale	def	def	3731	2	2			NOT RUN
+586	EnumerativeCombinatorics.laurentSubst	def	def	3079	2	2	def_5_4_p42_laurent_subst		NOT RUN
+587	EnumerativeCombinatorics.levelGF	def	def	2261	2	2			NOT RUN
+588	EnumerativeCombinatorics.ltrMaxima	def	def	74	2	2	def_1_3_p30_ltr_maxima		NOT RUN
+589	EnumerativeCombinatorics.lukPaths	def	def	3814	2	2			NOT RUN
+590	EnumerativeCombinatorics.matrixCycleIndicator	def	def	565	1	2	def_1_10_p92_cycle_indicator		NOT RUN
+591	EnumerativeCombinatorics.menageBoard	def	def	695	2	2	def_2_3_p233_menage_board		NOT RUN
+592	EnumerativeCombinatorics.monoEvalHom	def	def	6262	0	2			NOT RUN
+593	EnumerativeCombinatorics.multichainCount	def	def	910	2	2	def_3_1_p282_multichain		NOT RUN
+594	EnumerativeCombinatorics.multiplicativeEGF	def	def	2926	2	2	def_5_1_p8_phi		NOT RUN
+595	EnumerativeCombinatorics.multiplicity	def	def	6287	2	2			NOT RUN
+596	EnumerativeCombinatorics.mvPolynomialToLaurent	def	def	3745	2	2			NOT RUN
+597	EnumerativeCombinatorics.numByIrreducibleType	def	def	3209	2	2	def_5_5_p51_irr_counts		NOT RUN
+598	EnumerativeCombinatorics.numClosedHasseWalks	def	def	2073	2	2	def_3_21_p384_kappa		NOT RUN
+599	EnumerativeCombinatorics.numConjClasses	def	def	540	2	2	def_1_10_p91_num_orbits		NOT RUN
+600	EnumerativeCombinatorics.numDeBruijnZero	def	def	3381	2	2	def_5_6_p65_de_bruijn_counts		NOT RUN
+601	EnumerativeCombinatorics.numInvLayers	def	def	5525	2	2			NOT RUN
+602	EnumerativeCombinatorics.numLinearExtensions	def	def	979	2	2	def_3_5_p295_e		NOT RUN
+603	EnumerativeCombinatorics.numOrderPreservingMaps	def	def	982	2	2	def_3_5_p295_order_preserving_count		NOT RUN
+604	EnumerativeCombinatorics.numPaths	def	def	3909	0	2			NOT RUN
+605	EnumerativeCombinatorics.numUnimodal	def	def	729	2	2	def_2_5_p238_num_unimodal		NOT RUN
+606	EnumerativeCombinatorics.numVPartitions	def	def	749	2	2	def_2_5_p239_num_v_partitions		NOT RUN
+607	EnumerativeCombinatorics.orbitType	def	def	521	0	2	def_1_10_p90_orbit_type		NOT RUN
+608	EnumerativeCombinatorics.orderComplex	def	def	999	2	2	def_3_8_p308_order_complex		NOT RUN
+609	EnumerativeCombinatorics.partitionSum	def	def	2870	2	2	def_5_1_p3_partition_sum		NOT RUN
+610	EnumerativeCombinatorics.permutationSum	def	def	2875	2	2	def_5_1_p6_permutation_sum		NOT RUN
+611	EnumerativeCombinatorics.polytopeVertices	def	def	2578	1	2			NOT RUN
+612	EnumerativeCombinatorics.posSeries	def	def	2749	1	2	def_4_7_p593_pos_series		NOT RUN
+613	EnumerativeCombinatorics.prefixMonomial	def	def	1583	0	2	def_3_15_p343_w_prime		NOT RUN
+614	EnumerativeCombinatorics.promotion	def	def	1974	2	2	def_3_20_p374_promotion		NOT RUN
+615	EnumerativeCombinatorics.ratFuncInvX	def	def	2361	2	2	def_4_2_p541_inv_subst		NOT RUN
+616	EnumerativeCombinatorics.reducedEulerChar	def	def	995	2	2	def_3_8_p308_reduced_euler_char		NOT RUN
+617	EnumerativeCombinatorics.reducedIncidenceAlgebra	def	def	1867	2	2	def_3_18_p367_reduced_algebra		NOT RUN
+618	EnumerativeCombinatorics.regionSides	def	def	3847	0	2			NOT RUN
+619	EnumerativeCombinatorics.reverseCompatSet	def	def	5081	2	2			NOT RUN
+620	EnumerativeCombinatorics.reversePOmegaGF	def	def	5094	2	2			NOT RUN
+621	EnumerativeCombinatorics.rowFilling	def	def	6095	2	2			NOT RUN
+622	EnumerativeCombinatorics.rowReadingTableau	def	def	5661	0	2			NOT RUN
+623	EnumerativeCombinatorics.rowStart	def	def	6089	2	2			NOT RUN
+624	EnumerativeCombinatorics.rskStar	def	def	4798	2	2			NOT RUN
+625	EnumerativeCombinatorics.rskStarList	def	def	4786	0	2			NOT RUN
+626	EnumerativeCombinatorics.rskStarLt	def	def	4721	0	2			NOT RUN
+627	EnumerativeCombinatorics.shiftedRows	def	def	4873	2	2			NOT RUN
+628	EnumerativeCombinatorics.ssytCols	def	def	5369	2	2			NOT RUN
+629	EnumerativeCombinatorics.standardForm	def	def	128	0	2	def_1_3_p30_standard_form		NOT RUN
+630	EnumerativeCombinatorics.stdRep	def	def	5898	2	2			NOT RUN
+631	EnumerativeCombinatorics.stepSeqs	def	def	3787	2	2			NOT RUN
+632	EnumerativeCombinatorics.stirlingFirstSigned	def	def	108	2	2	def_1_3_p32_stirling_first		NOT RUN
+633	EnumerativeCombinatorics.sytMaj	def	def	5168	2	2			NOT RUN
+634	EnumerativeCombinatorics.totalChainDepth	def	def	1664	2	2	def_3_15_p348_delta		NOT RUN
+635	EnumerativeCombinatorics.triangInterior	def	def	2432	2	2	def_4_5_p550_interior_faces		NOT RUN
+636	EnumerativeCombinatorics.twoLevelHasse	def	def	2113	2	2	def_3_21_p388_adjacency		NOT RUN
+637	EnumerativeCombinatorics.vPartitions	def	def	741	0	2	def_2_5_p238_v_partition		NOT RUN
+638	EnumerativeCombinatorics.weightExact	def	def	607	2	2	def_2_1_p224_f_exact		NOT RUN
+639	EnumerativeCombinatorics.wreathBlockEquiv	def	def	6418	0	2			NOT RUN
+640	EnumerativeCombinatorics.wreathChar	def	def	6460	2	2			NOT RUN
+641	EnumerativeCombinatorics.wreathProdHom	def	def	6410	0	2			NOT RUN
+642	EnumerativeCombinatorics.wreathProdPerm	def	def	6403	0	2			NOT RUN
+643	EnumerativeCombinatorics.wreathRep	def	def	6435	0	2			NOT RUN
+644	EnumerativeCombinatorics.wreathToPerm	def	def	6422	2	2			NOT RUN
+645	EnumerativeCombinatorics.youngEmbed	def	def	5008	0	2			NOT RUN
+646	EnumerativeCombinatorics.AreDualFamilies	def	def	4406	1	1			NOT RUN
+647	EnumerativeCombinatorics.AreInverseWords	def	def	6179	1	1			NOT RUN
+648	EnumerativeCombinatorics.Arrangement.IsCentral	def	def	1273	1	1	def_3_11_p322_central		NOT RUN
+649	EnumerativeCombinatorics.Arrangement.rankOf	def	def	1320	1	1	def_3_11_p323_rank_subset		NOT RUN
+650	EnumerativeCombinatorics.Avoids	def	def	260	1	1	def_1_5_p50_pattern_avoid		NOT RUN
+651	EnumerativeCombinatorics.CompleteFlag	def	def	493	1	1	def_1_10_p100_flag		NOT RUN
+652	EnumerativeCombinatorics.FinDigraph.IsEulerian	def	def	3273	1	1	def_5_6_p54_eulerian_digraph		NOT RUN
+653	EnumerativeCombinatorics.FinDigraph.IsIsolated	def	def	3255	1	1	def_5_6_p54_isolated		NOT RUN
+654	EnumerativeCombinatorics.FinDigraph.IsLoopless	def	def	3299	1	1	def_5_6_p58_loopless		NOT RUN
+655	EnumerativeCombinatorics.FinDigraph.closedWalkWeight	def	def	2653	1	1	def_4_7_p574_closed_walks		NOT RUN
+656	EnumerativeCombinatorics.FinDigraph.walkGF	def	def	2649	1	1	def_4_7_p574_walk_gf		NOT RUN
+657	EnumerativeCombinatorics.FinDimSubspace.instLocallyFiniteOrderOfFinite	def	instance	1820	1	1			NOT RUN
+658	EnumerativeCombinatorics.FinDimSubspace.instOrderBot	def	instance	1812	1	1			NOT RUN
+659	EnumerativeCombinatorics.FinGraph.ofSimpleGraph	def	def	3358	1	1	def_5_6_p60_of_simple_graph		NOT RUN
+660	EnumerativeCombinatorics.Flats.instLattice	def	instance	1138	1	1			NOT RUN
+661	EnumerativeCombinatorics.Flats.instOrderBot	def	instance	1155	1	1			NOT RUN
+662	EnumerativeCombinatorics.FlipClasses	def	def	343	1	1	def_1_6_p56_flip_equiv		NOT RUN
+663	EnumerativeCombinatorics.InversionPoset	def	def	5477	1	1			NOT RUN
+664	EnumerativeCombinatorics.InversionPoset.instPartialOrder	def	instance	5481	1	1			NOT RUN
+665	EnumerativeCombinatorics.IsComplete	def	def	304	1	1	def_1_5_p52_complete		NOT RUN
+666	EnumerativeCombinatorics.IsCompletelyReducible	def	def	6253	1	1			NOT RUN
+667	EnumerativeCombinatorics.IsCyclicFactor	def	def	2666	0	1	def_4_7_p578_factor		NOT RUN
+668	EnumerativeCombinatorics.IsDiagonalizable	def	def	578	1	1	def_1_10_p94_diagonalizable		NOT RUN
+669	EnumerativeCombinatorics.IsDistinctTableau	def	def	5303	1	1			NOT RUN
+670	EnumerativeCombinatorics.IsEventuallyLogDerivGF	def	def	2691	1	1	def_4_7_p580_eventually_log_deriv		NOT RUN
+671	EnumerativeCombinatorics.IsExpansion	def	def	2351	1	1	def_4_1_p535_expansion		NOT RUN
+672	EnumerativeCombinatorics.IsFactor	def	def	2661	0	1	def_4_7_p578_factor		NOT RUN
+673	EnumerativeCombinatorics.IsFracPowerSeries	def	def	3724	1	1			NOT RUN
+674	EnumerativeCombinatorics.IsHomogeneousLaurent	def	def	6280	1	1			NOT RUN
+675	EnumerativeCombinatorics.IsIntersecting	def	def	840	0	1	def_2_7_p246_intersecting		NOT RUN
+676	EnumerativeCombinatorics.IsJoinSemilatticePoset	def	def	1080	1	1	def_3_3_p286_join_semilattice		NOT RUN
+677	EnumerativeCombinatorics.IsMeetSemilatticePoset	def	def	1075	1	1	def_3_3_p286_semilattice		NOT RUN
+678	EnumerativeCombinatorics.IsPolygonEdge	def	def	3836	0	1			NOT RUN
+679	EnumerativeCombinatorics.IsQuasipolynomialDegLE	def	def	2406	1	1	def_4_4_p546_degree_le		NOT RUN
+680	EnumerativeCombinatorics.IsRPoset	def	def	1529	1	1	def_3_14_p338_r_poset		NOT RUN
+681	EnumerativeCombinatorics.IsRationalLanguage	def	def	4037	1	1			NOT RUN
+682	EnumerativeCombinatorics.IsRationalRepSL	def	def	6312	1	1			NOT RUN
+683	EnumerativeCombinatorics.IsRelativelyComplemented	def	def	950	1	1	def_3_3_p287_relatively_complemented		NOT RUN
+684	EnumerativeCombinatorics.IsRightDownPath	def	def	807	0	1	def_2_7_p246_lattice_path		NOT RUN
+685	EnumerativeCombinatorics.IsSDissection	def	def	3854	0	1			NOT RUN
+686	EnumerativeCombinatorics.IsSaturatedChain	def	def	870	1	1	def_3_1_p280_saturated		NOT RUN
+687	EnumerativeCombinatorics.IsSimplicialMonoid	def	def	2457	1	1	def_4_5_p553_simplicial_monoid		NOT RUN
+688	EnumerativeCombinatorics.IsSymmetricLaurent	def	def	6275	1	1			NOT RUN
+689	EnumerativeCombinatorics.IsWeaklyNW	def	def	6167	1	1			NOT RUN
+690	EnumerativeCombinatorics.IsWeaklySW	def	def	6172	1	1			NOT RUN
+691	EnumerativeCombinatorics.MeetMonoid.instCommMonoidOfOrderTop	def	instance	1203	1	1			NOT RUN
+692	EnumerativeCombinatorics.MeetMonoid.ofMeet	def	def	1200	0	1			NOT RUN
+693	EnumerativeCombinatorics.MeetMonoid.toMeet	def	def	1197	0	1			NOT RUN
+694	EnumerativeCombinatorics.MobiusAlternates	def	def	1005	1	1	def_3_8_p311_alternates		NOT RUN
+695	EnumerativeCombinatorics.NCPowerSeries.abelianize	def	def	3643	1	1	def_6_5_p197_abelianization		NOT RUN
+696	EnumerativeCombinatorics.NCPowerSeries.hadamard	def	def	4027	1	1			NOT RUN
+697	EnumerativeCombinatorics.NCPowerSeries.ofLanguage	def	def	4023	1	1			NOT RUN
+698	EnumerativeCombinatorics.NCPowerSeries.wordsWithContent	def	def	3638	0	1			NOT RUN
+699	EnumerativeCombinatorics.PlanePartition.diagram	def	def	5201	1	1			NOT RUN
+700	EnumerativeCombinatorics.PlanePartition.numCols	def	def	5194	0	1			NOT RUN
+701	EnumerativeCombinatorics.PlaneTree.forestTypeCount	def	def	3048	1	1	def_5_3_p30_plane_type		NOT RUN
+702	EnumerativeCombinatorics.PlaneTree.forestWord	def	def	3061	1	1	def_5_3_p34_word		NOT RUN
+703	EnumerativeCombinatorics.PlantedForest.typeCount	def	def	2980	1	1	def_5_3_p30_type		NOT RUN
+704	EnumerativeCombinatorics.RPartition.slicePartition	def	def	3173	1	1	def_5_5_p46_slice_partition		NOT RUN
+705	EnumerativeCombinatorics.SkewFilling.transpose	def	def	5999	1	1			NOT RUN
+706	EnumerativeCombinatorics.SkewReverseTableau	inductive	structure	4511	0	1			NOT RUN
+707	EnumerativeCombinatorics.SkewReverseTableau.content	def	def	4523	0	1			NOT RUN
+708	EnumerativeCombinatorics.SkewReverseTableau.entry	def	def	4518	0	1			NOT RUN
+709	EnumerativeCombinatorics.Specialization	def	abbrev	4847	1	1			NOT RUN
+710	EnumerativeCombinatorics.Veronese	def	def	1827	1	1	def_3_18_p367_veronese		NOT RUN
+711	EnumerativeCombinatorics.Veronese.instLocallyFiniteOrder	def	instance	1839	1	1			NOT RUN
+712	EnumerativeCombinatorics.Veronese.instOrderBot	def	instance	1846	1	1			NOT RUN
+713	EnumerativeCombinatorics.Veronese.instPartialOrder	def	instance	1835	1	1			NOT RUN
+714	EnumerativeCombinatorics.algebraicSeries	def	def	3668	1	1			NOT RUN
+715	EnumerativeCombinatorics.alphaDes	def	def	87	1	1	def_1_4_p38_alpha_beta		NOT RUN
+716	EnumerativeCombinatorics.alphaZero	def	def	2077	1	1	def_3_21_p386_alpha_delta		NOT RUN
+717	EnumerativeCombinatorics.antidiagonalOfPerm	def	def	6007	1	1			NOT RUN
+718	EnumerativeCombinatorics.ballotSeqs	def	def	3872	1	1			NOT RUN
+719	EnumerativeCombinatorics.blockComposition	def	def	6427	1	1			NOT RUN
+720	EnumerativeCombinatorics.boundarySeq	def	def	644	1	1	def_2_2_p230_boundary_seq		NOT RUN
+721	EnumerativeCombinatorics.box	def	def	5217	1	1			NOT RUN
+722	EnumerativeCombinatorics.bzL	def	def	6190	1	1			NOT RUN
+723	EnumerativeCombinatorics.bzM	def	def	6195	1	1			NOT RUN
+724	EnumerativeCombinatorics.chainSum	def	def	831	1	1	def_2_7_p246_h		NOT RUN
+725	EnumerativeCombinatorics.charSeries	def	def	3892	1	1			NOT RUN
+726	EnumerativeCombinatorics.coeffX	def	def	5381	1	1			NOT RUN
+727	EnumerativeCombinatorics.compatSet	def	def	1575	1	1	def_3_15_p342_S_w		NOT RUN
+728	EnumerativeCombinatorics.compatibleSet	def	def	206	1	1	def_1_4_p45_compatible_sets		NOT RUN
+729	EnumerativeCombinatorics.complPerm	def	def	1643	1	1	def_3_15_p346_compl_perm		NOT RUN
+730	EnumerativeCombinatorics.compositionTransferMatrix	def	def	2790	1	1	def_4_7_p594_composition_matrix		NOT RUN
+731	EnumerativeCombinatorics.conePaths	def	def	5348	1	1			NOT RUN
+732	EnumerativeCombinatorics.conjPartialSum	def	def	582	1	1	def_1_10_p95_conj_partial_sum		NOT RUN
+733	EnumerativeCombinatorics.conjugates	def	def	3737	1	1			NOT RUN
+734	EnumerativeCombinatorics.cycleIndicator	def	def	144	1	1	def_1_3_p31_cycle_indicator		NOT RUN
+735	EnumerativeCombinatorics.deBruijnWordOfTour	def	def	3376	1	1	def_5_6_p63_beta		NOT RUN
+736	EnumerativeCombinatorics.derivSpan	def	def	3943	1	1			NOT RUN
+737	EnumerativeCombinatorics.diagPaths	def	def	3821	1	1			NOT RUN
+738	EnumerativeCombinatorics.dualEvacuation	def	def	1989	1	1	def_3_20_p375_dual_evacuation		NOT RUN
+739	EnumerativeCombinatorics.dualLabel	def	def	1931	0	1	def_3_20_p375_dual_extension		NOT RUN
+740	EnumerativeCombinatorics.dyckPaths	def	def	3877	1	1			NOT RUN
+741	EnumerativeCombinatorics.ehrhartDenominator	def	def	2584	1	1	def_4_6_p567_ehrhart_denominator		NOT RUN
+742	EnumerativeCombinatorics.equalLineSumMonoid	def	def	2505	1	1	def_4_6_p561_equal_line_sum_monoid		NOT RUN
+743	EnumerativeCombinatorics.esymmInt	def	def	4291	1	1			NOT RUN
+744	EnumerativeCombinatorics.excedances	def	def	180	1	1	def_1_4_p40_excedance		NOT RUN
+745	EnumerativeCombinatorics.factorialSeries	def	def	1795	1	1	def_3_18_p368_factorial_series		NOT RUN
+746	EnumerativeCombinatorics.flagHAffineSpan	def	def	1766	1	1	def_3_17_p362_flag_affine_span		NOT RUN
+747	EnumerativeCombinatorics.flagHSpan	def	def	1762	1	1	def_3_17_p362_flag_span		NOT RUN
+748	EnumerativeCombinatorics.flipAt	def	def	337	0	1	def_1_6_p56_flip		NOT RUN
+749	EnumerativeCombinatorics.foataList	def	def	231	0	1	def_1_4_p42_foata		NOT RUN
+750	EnumerativeCombinatorics.foataStep	def	def	224	0	1	def_1_4_p42_foata		NOT RUN
+751	EnumerativeCombinatorics.foataWord	def	def	234	1	1	def_1_4_p42_foata		NOT RUN
+752	EnumerativeCombinatorics.growthDiagram	def	def	5424	0	1			NOT RUN
+753	EnumerativeCombinatorics.growthP	def	def	5446	1	1			NOT RUN
+754	EnumerativeCombinatorics.growthQ	def	def	5451	1	1			NOT RUN
+755	EnumerativeCombinatorics.hadamardFinsetProd	def	def	2766	0	1	def_4_7_p594_hadamard_finset		NOT RUN
+756	EnumerativeCombinatorics.hasX	def	def	5417	0	1			NOT RUN
+757	EnumerativeCombinatorics.hsymmInt	def	def	4288	1	1			NOT RUN
+758	EnumerativeCombinatorics.inducedBlockPartition	def	def	2889	1	1	def_5_1_p7_induced_block_partition		NOT RUN
+759	EnumerativeCombinatorics.ineqSolSet	def	def	2217	1	1	def_4_5_p548_ineq		NOT RUN
+760	EnumerativeCombinatorics.insertWord	def	def	5637	1	1			NOT RUN
+761	EnumerativeCombinatorics.instAlgebraRatFuncPuiseuxSeries	def	instance	3712	1	1			NOT RUN
+762	EnumerativeCombinatorics.instDecidableAvoids	def	instance	265	1	1			NOT RUN
+763	EnumerativeCombinatorics.instFintypeWreath	def	instance	6400	1	1			NOT RUN
+764	EnumerativeCombinatorics.instLocallyFiniteOrderYoungDiagram	def	instance	2126	1	1			NOT RUN
+765	EnumerativeCombinatorics.invFactInt	def	def	4892	1	1			NOT RUN
+766	EnumerativeCombinatorics.inversionTable	def	def	160	1	1	def_1_3_p36_inversion		NOT RUN
+767	EnumerativeCombinatorics.inversionTables	def	def	165	1	1	def_1_3_p36_inversion		NOT RUN
+768	EnumerativeCombinatorics.involutionPrincipleMap	def	def	772	1	1	def_2_6_p243_involution_principle		NOT RUN
+769	EnumerativeCombinatorics.laurentMono	def	def	2480	1	1	def_4_5_p558_laurent_mono		NOT RUN
+770	EnumerativeCombinatorics.lisEndingAt	def	def	5265	0	1			NOT RUN
+771	EnumerativeCombinatorics.localRule	def	def	5406	0	1			NOT RUN
+772	EnumerativeCombinatorics.lowerSetLabel	def	def	1545	1	1	def_3_14_p339_lower_set_label		NOT RUN
+773	EnumerativeCombinatorics.matrixCycleIndicatorHat	def	def	586	1	1	def_1_10_p98_zhat		NOT RUN
+774	EnumerativeCombinatorics.moebiusDelta	def	def	1228	1	1	def_3_9_p314_delta		NOT RUN
+775	EnumerativeCombinatorics.moebiusOf	def	def	1222	0	1			NOT RUN
+776	EnumerativeCombinatorics.multiplicativeFunctions	def	def	2922	1	1	def_5_1_p8_monoid		NOT RUN
+777	EnumerativeCombinatorics.nPathWeight	def	def	818	0	1	def_2_7_p246_npath_weight		NOT RUN
+778	EnumerativeCombinatorics.nPathsOfType	def	def	824	0	1	def_2_7_p246_A		NOT RUN
+779	EnumerativeCombinatorics.negSeries	def	def	2398	1	1	def_4_2_p541_neg_series		NOT RUN
+780	EnumerativeCombinatorics.newCell	def	def	4780	1	1			NOT RUN
+781	EnumerativeCombinatorics.nonintersectingNPaths	def	def	845	1	1	def_2_7_p247_B		NOT RUN
+782	EnumerativeCombinatorics.nonintersectingWeight	def	def	850	1	1	def_2_7_p247_B_weight		NOT RUN
+783	EnumerativeCombinatorics.numAllPlantedForests	def	def	3004	1	1	def_5_3_p24_planted_forest_count		NOT RUN
+784	EnumerativeCombinatorics.numAvoidingWords	def	def	2672	1	1	def_4_7_p578_avoid_counts		NOT RUN
+785	EnumerativeCombinatorics.numBandPerms	def	def	2681	1	1	def_4_7_p580_band_perms		NOT RUN
+786	EnumerativeCombinatorics.numBooleanBelow	def	def	1706	1	1	def_3_16_p353_num_boolean		NOT RUN
+787	EnumerativeCombinatorics.numCyclicAvoidingWords	def	def	2676	1	1	def_4_7_p578_avoid_counts		NOT RUN
+788	EnumerativeCombinatorics.numCyclicBandPerms	def	def	2685	1	1	def_4_7_p580_band_perms		NOT RUN
+789	EnumerativeCombinatorics.numDeBruijn	def	def	3385	1	1	def_5_6_p65_de_bruijn_total		NOT RUN
+790	EnumerativeCombinatorics.numFreeTrees	def	def	2999	1	1	def_5_3_p24_tree_counts		NOT RUN
+791	EnumerativeCombinatorics.numHasseWalksFromBot	def	def	2080	1	1	def_3_21_p386_delta		NOT RUN
+792	EnumerativeCombinatorics.numMonicIrreducibleNeX	def	def	591	1	1	def_1_10_p99_irreducible_count_nonz		NOT RUN
+793	EnumerativeCombinatorics.numMultichains	def	def	1023	1	1	def_3_12_p333_multichain_count		NOT RUN
+794	EnumerativeCombinatorics.numPartitions	def	def	4130	1	1			NOT RUN
+795	EnumerativeCombinatorics.numPartitionsBox	def	def	409	1	1	def_1_7_p65_num_partitions_box		NOT RUN
+796	EnumerativeCombinatorics.numPathsTotal	def	def	3914	0	1			NOT RUN
+797	EnumerativeCombinatorics.numPlantedForestsWithRoots	def	def	2994	1	1	def_5_3_p23_root_set_count		NOT RUN
+798	EnumerativeCombinatorics.numSTreesOfVertices	def	def	3781	1	1			NOT RUN
+799	EnumerativeCombinatorics.numSameRook	def	def	705	1	1	def_2_4_p236_num_same_rook		NOT RUN
+800	EnumerativeCombinatorics.numSkewSYT	def	def	4544	1	1			NOT RUN
+801	EnumerativeCombinatorics.numWithLeft	def	def	299	1	1	def_1_5_p52_num_left		NOT RUN
+802	EnumerativeCombinatorics.omega	def	def	387	1	1	def_1_6_p61_omega		NOT RUN
+803	EnumerativeCombinatorics.omegaY	def	def	5387	1	1			NOT RUN
+804	EnumerativeCombinatorics.orderedPartitionCount	def	def	5323	1	1			NOT RUN
+805	EnumerativeCombinatorics.orderedPartitionSum	def	def	2864	1	1	def_5_1_p2_ordered_partition_sum		NOT RUN
+806	EnumerativeCombinatorics.pOmegaCount	def	def	1601	0	1	def_3_15_p344_G		NOT RUN
+807	EnumerativeCombinatorics.pOmegaEulerianPoly	def	def	1632	1	1	def_3_15_p345_A		NOT RUN
+808	EnumerativeCombinatorics.pOmegaOrderCount	def	def	1613	0	1	def_3_15_p345_order_count		NOT RUN
+809	EnumerativeCombinatorics.pOmegaOrderPoly	def	def	1624	1	1	def_3_15_p345_order_poly		NOT RUN
+810	EnumerativeCombinatorics.pOmegaOrderSeries	def	def	1628	1	1	def_3_15_p345_H		NOT RUN
+811	EnumerativeCombinatorics.pOmegaSeries	def	def	1605	1	1	def_3_15_p344_G		NOT RUN
+812	EnumerativeCombinatorics.pOmegaSurjCount	def	def	1618	0	1	def_3_15_p345_surj		NOT RUN
+813	EnumerativeCombinatorics.pathGF	def	def	3919	1	1			NOT RUN
+814	EnumerativeCombinatorics.pathTotalGF	def	def	3924	1	1			NOT RUN
+815	EnumerativeCombinatorics.pathWeight	def	def	812	0	1	def_2_7_p246_weight		NOT RUN
+816	EnumerativeCombinatorics.patternInventory	def	def	5615	1	1			NOT RUN
+817	EnumerativeCombinatorics.periodicDescentInvPoly	def	def	1909	1	1	def_3_19_p372_f_nk		NOT RUN
+818	EnumerativeCombinatorics.permSharp	def	def	6057	1	1			NOT RUN
+819	EnumerativeCombinatorics.planePartitionsR	def	def	5211	1	1			NOT RUN
+820	EnumerativeCombinatorics.planePartitionsRC	def	def	5207	1	1			NOT RUN
+821	EnumerativeCombinatorics.polygonTriangulations	def	def	3883	1	1			NOT RUN
+822	EnumerativeCombinatorics.posetABIndex	def	def	1744	1	1	def_3_17_p359_ab_index		NOT RUN
+823	EnumerativeCombinatorics.powerSeriesToPuiseux	def	def	3718	1	1			NOT RUN
+824	EnumerativeCombinatorics.qExpSpecialization	def	def	4445	1	1			NOT RUN
+825	EnumerativeCombinatorics.qMultinomial	def	def	452	1	1	def_1_7_p62_q_multinomial		NOT RUN
+826	EnumerativeCombinatorics.rTerm	def	def	5288	1	1			NOT RUN
+827	EnumerativeCombinatorics.rankGenFun	def	def	895	1	1	def_3_1_p281_rank_gen_fun		NOT RUN
+828	EnumerativeCombinatorics.rankGenSeries	def	def	900	1	1	def_3_1_p282_rank_gen_series		NOT RUN
+829	EnumerativeCombinatorics.restrictRows	def	def	5710	1	1			NOT RUN
+830	EnumerativeCombinatorics.reverseKostka	def	def	4528	1	1			NOT RUN
+831	EnumerativeCombinatorics.rppGenFun	def	def	5575	1	1			NOT RUN
+832	EnumerativeCombinatorics.sBracketings	def	def	3809	1	1			NOT RUN
+833	EnumerativeCombinatorics.sDissections	def	def	3866	1	1			NOT RUN
+834	EnumerativeCombinatorics.schurNatSpan	def	def	6385	1	1			NOT RUN
+835	EnumerativeCombinatorics.secSeries	def	def	323	1	1	def_1_6_p54_sec_tan		NOT RUN
+836	EnumerativeCombinatorics.sieveEquivalenceMap	def	def	792	1	1	def_2_6_p244_sieve_equivalence		NOT RUN
+837	EnumerativeCombinatorics.sieveStep	def	def	786	0	1	def_2_6_p244_sieve_step		NOT RUN
+838	EnumerativeCombinatorics.slackMatrix	def	def	2221	1	1	def_4_5_p549_slack_matrix		NOT RUN
+839	EnumerativeCombinatorics.staircaseSeqs	def	def	268	1	1	def_1_5_p50_staircase_seqs		NOT RUN
+840	EnumerativeCombinatorics.staircaseShape	def	def	4948	1	1			NOT RUN
+841	EnumerativeCombinatorics.standardize	def	def	4820	1	1			NOT RUN
+842	EnumerativeCombinatorics.stdWord	def	def	4815	1	1			NOT RUN
+843	EnumerativeCombinatorics.subsetConvolution	def	def	2859	1	1	def_5_1_p1_subset_convolution		NOT RUN
+844	EnumerativeCombinatorics.supersetAltSum	def	def	634	1	1	def_2_1_p224_superset_alt_sum		NOT RUN
+845	EnumerativeCombinatorics.supersetSum	def	def	630	1	1	def_2_1_p223_superset_sum		NOT RUN
+846	EnumerativeCombinatorics.symEqualLineSumMonoid	def	def	2514	1	1	def_4_6_p565_sym_monoid		NOT RUN
+847	EnumerativeCombinatorics.symmPlanePartitionsR	def	def	5214	1	1			NOT RUN
+848	EnumerativeCombinatorics.sytDes	def	def	5172	1	1			NOT RUN
+849	EnumerativeCombinatorics.tabOfChain	def	def	5438	0	1			NOT RUN
+850	EnumerativeCombinatorics.tanSeries	def	def	326	1	1	def_1_6_p54_tan		NOT RUN
+851	EnumerativeCombinatorics.toricF	def	def	1732	1	1	def_3_16_p355_toric_h		NOT RUN
+852	EnumerativeCombinatorics.toricFG	def	def	1719	0	1			NOT RUN
+853	EnumerativeCombinatorics.totalChainCount	def	def	1176	1	1	def_3_6_p301_total_chain_count		NOT RUN
+854	EnumerativeCombinatorics.transferEntry	def	def	2774	0	1			NOT RUN
+855	EnumerativeCombinatorics.treeBivariateGF	def	def	3897	1	1			NOT RUN
+856	EnumerativeCombinatorics.upChainCount	def	def	2086	1	1	def_3_21_p386_alpha_up		NOT RUN
+857	EnumerativeCombinatorics.vecSupp	def	def	2244	1	1	def_4_5_p551_support		NOT RUN
+858	EnumerativeCombinatorics.weakExcedances	def	def	183	1	1	def_1_4_p40_excedance		NOT RUN
+859	EnumerativeCombinatorics.weakRPPGenFun	def	def	5569	1	1			NOT RUN
+860	EnumerativeCombinatorics.weightAtLeast	def	def	612	1	1	def_2_1_p224_f_at_least		NOT RUN
+861	EnumerativeCombinatorics.weightAtMost	def	def	616	1	1	def_2_1_p225_f_at_most		NOT RUN
+862	EnumerativeCombinatorics.wordsOf	def	def	32	1	1	def_1_2_p27_multiset_permutation		NOT RUN
+863	EnumerativeCombinatorics.xiSchur	def	def	6334	1	1			NOT RUN
+864	EnumerativeCombinatorics.zetaUnit	def	def	1505	1	1	def_3_12_p333_zeta_unit		NOT RUN
+865	EnumerativeCombinatorics.ABLetter.a.elim	def	inductive	360	0	0			NOT RUN
+866	EnumerativeCombinatorics.ABLetter.b.elim	def	inductive	361	0	0			NOT RUN
+867	EnumerativeCombinatorics.ABLetter.casesOn	def	inductive	358	0	0			NOT RUN
+868	EnumerativeCombinatorics.ABLetter.ctorElim	def	inductive	358	0	0			NOT RUN
+869	EnumerativeCombinatorics.ABLetter.noConfusion	def	inductive	358	0	0			NOT RUN
+870	EnumerativeCombinatorics.ABLetter.recOn	def	inductive	358	0	0			NOT RUN
+871	EnumerativeCombinatorics.Arrangement.casesOn	def	structure	1246	0	0			NOT RUN
+872	EnumerativeCombinatorics.Arrangement.mk.noConfusion	def	structure	1249	0	0			NOT RUN
+873	EnumerativeCombinatorics.Arrangement.noConfusion	def	structure	1246	0	0			NOT RUN
+874	EnumerativeCombinatorics.Arrangement.recOn	def	structure	1246	0	0			NOT RUN
+875	EnumerativeCombinatorics.BracketLetter.ctorElim	def	inductive	3794	0	0			NOT RUN
+876	EnumerativeCombinatorics.BracketLetter.lp.elim	def	inductive	3797	0	0			NOT RUN
+877	EnumerativeCombinatorics.BracketLetter.noConfusion	def	inductive	3794	0	0			NOT RUN
+878	EnumerativeCombinatorics.BracketLetter.recOn	def	inductive	3794	0	0			NOT RUN
+879	EnumerativeCombinatorics.BracketLetter.rp.elim	def	inductive	3798	0	0			NOT RUN
+880	EnumerativeCombinatorics.BracketLetter.x.elim	def	inductive	3796	0	0			NOT RUN
+881	EnumerativeCombinatorics.CDLetter.c.elim	def	def	366	0	0			NOT RUN
+882	EnumerativeCombinatorics.CDLetter.ctorElim	def	inductive	364	0	0			NOT RUN
+883	EnumerativeCombinatorics.CDLetter.d.elim	def	def	367	0	0			NOT RUN
+884	EnumerativeCombinatorics.CDLetter.noConfusion	def	inductive	364	0	0			NOT RUN
+885	EnumerativeCombinatorics.CDLetter.recOn	def	inductive	364	0	0			NOT RUN
+886	EnumerativeCombinatorics.FinDigraph.casesOn	def	structure	2615	0	0			NOT RUN
+887	EnumerativeCombinatorics.FinDigraph.mk.noConfusion	def	structure	2618	0	0			NOT RUN
+888	EnumerativeCombinatorics.FinDigraph.noConfusion	def	structure	2615	0	0			NOT RUN
+889	EnumerativeCombinatorics.FinDigraph.recOn	def	structure	2615	0	0			NOT RUN
+890	EnumerativeCombinatorics.FinGraph.casesOn	def	structure	3316	0	0			NOT RUN
+891	EnumerativeCombinatorics.FinGraph.mk.noConfusion	def	structure	3318	0	0			NOT RUN
+892	EnumerativeCombinatorics.FinGraph.noConfusion	def	structure	3316	0	0			NOT RUN
+893	EnumerativeCombinatorics.FinGraph.recOn	def	structure	3316	0	0			NOT RUN
+894	EnumerativeCombinatorics.Flats.instCoeOutFinset	def	instance	1104	0	0			NOT RUN
+895	EnumerativeCombinatorics.IntArrangement.casesOn	def	structure	1408	0	0			NOT RUN
+896	EnumerativeCombinatorics.IntArrangement.mk.noConfusion	def	structure	1411	0	0			NOT RUN
+897	EnumerativeCombinatorics.IntArrangement.noConfusion	def	structure	1408	0	0			NOT RUN
+898	EnumerativeCombinatorics.IntArrangement.recOn	def	structure	1408	0	0			NOT RUN
+899	EnumerativeCombinatorics.IsBinomialPoset.casesOn	def	structure	1786	0	0			NOT RUN
+900	EnumerativeCombinatorics.IsBinomialPoset.recOn	def	structure	1786	0	0			NOT RUN
+901	EnumerativeCombinatorics.IsBorderStripTableau.casesOn	def	structure	4915	0	0			NOT RUN
+902	EnumerativeCombinatorics.IsBorderStripTableau.recOn	def	structure	4915	0	0			NOT RUN
+903	EnumerativeCombinatorics.IsDifferential.casesOn	def	structure	2026	0	0			NOT RUN
+904	EnumerativeCombinatorics.IsDifferential.recOn	def	structure	2026	0	0			NOT RUN
+905	EnumerativeCombinatorics.IsExponentialStructure.casesOn	def	structure	3100	0	0			NOT RUN
+906	EnumerativeCombinatorics.IsExponentialStructure.recOn	def	structure	3100	0	0			NOT RUN
+907	EnumerativeCombinatorics.IsGeometricLattice.casesOn	def	class	954	0	0			NOT RUN
+908	EnumerativeCombinatorics.IsGeometricLattice.recOn	def	class	954	0	0			NOT RUN
+909	EnumerativeCombinatorics.IsSBracketing.casesOn	def	inductive	3801	0	0			NOT RUN
+910	EnumerativeCombinatorics.IsSBracketing.recOn	def	inductive	3801	0	0			NOT RUN
+911	EnumerativeCombinatorics.IsSignReversingInvolution.casesOn	def	structure	757	0	0			NOT RUN
+912	EnumerativeCombinatorics.IsSignReversingInvolution.recOn	def	structure	757	0	0			NOT RUN
+913	EnumerativeCombinatorics.IsTriangulation.casesOn	def	structure	2291	0	0			NOT RUN
+914	EnumerativeCombinatorics.IsTriangulation.recOn	def	structure	2291	0	0			NOT RUN
+915	EnumerativeCombinatorics.PlanePartition.casesOn	def	structure	4687	0	0			NOT RUN
+916	EnumerativeCombinatorics.PlanePartition.mk.noConfusion	def	structure	4690	0	0			NOT RUN
+917	EnumerativeCombinatorics.PlanePartition.noConfusion	def	structure	4687	0	0			NOT RUN
+918	EnumerativeCombinatorics.PlanePartition.recOn	def	structure	4687	0	0			NOT RUN
+919	EnumerativeCombinatorics.PlaneTree.forestNumVertices	def	def	3035	0	0	def_5_3_p30_plane_num_vertices		NOT RUN
+920	EnumerativeCombinatorics.PlaneTree.noConfusion	def	inductive	3021	0	0			NOT RUN
+921	EnumerativeCombinatorics.PlaneTree.node.noConfusion	def	abbrev	3024	0	0			NOT RUN
+922	EnumerativeCombinatorics.PlaneTree.recOn	def	inductive	3021	0	0			NOT RUN
+923	EnumerativeCombinatorics.PlaneTree.word	def	def	3057	0	0			NOT RUN
+924	EnumerativeCombinatorics.PlantedForest.casesOn	def	structure	2942	0	0			NOT RUN
+925	EnumerativeCombinatorics.PlantedForest.mk.noConfusion	def	structure	2944	0	0			NOT RUN
+926	EnumerativeCombinatorics.PlantedForest.noConfusion	def	structure	2942	0	0			NOT RUN
+927	EnumerativeCombinatorics.PlantedForest.recOn	def	structure	2942	0	0			NOT RUN
+928	EnumerativeCombinatorics.SkewFilling.IsTableau.casesOn	def	structure	5971	0	0			NOT RUN
+929	EnumerativeCombinatorics.SkewFilling.IsTableau.recOn	def	structure	5971	0	0			NOT RUN
+930	EnumerativeCombinatorics.SkewFilling.casesOn	def	structure	5729	0	0			NOT RUN
+931	EnumerativeCombinatorics.SkewFilling.mk.noConfusion	def	structure	5733	0	0			NOT RUN
+932	EnumerativeCombinatorics.SkewFilling.noConfusion	def	structure	5729	0	0			NOT RUN
+933	EnumerativeCombinatorics.SkewFilling.recOn	def	structure	5729	0	0			NOT RUN
+934	EnumerativeCombinatorics.SkewReverseTableau.casesOn	def	structure	4511	0	0			NOT RUN
+935	EnumerativeCombinatorics.SkewReverseTableau.mk.noConfusion	def	structure	4514	0	0			NOT RUN
+936	EnumerativeCombinatorics.SkewReverseTableau.noConfusion	def	structure	4511	0	0			NOT RUN
+937	EnumerativeCombinatorics.SkewReverseTableau.recOn	def	structure	4511	0	0			NOT RUN
+938	EnumerativeCombinatorics.SkewSemistandardYoungTableau.casesOn	def	structure	4471	0	0			NOT RUN
+939	EnumerativeCombinatorics.SkewSemistandardYoungTableau.mk.noConfusion	def	structure	4475	0	0			NOT RUN
+940	EnumerativeCombinatorics.SkewSemistandardYoungTableau.noConfusion	def	structure	4471	0	0			NOT RUN
+941	EnumerativeCombinatorics.SkewSemistandardYoungTableau.recOn	def	structure	4471	0	0			NOT RUN
+942	EnumerativeCombinatorics.WeakRPP.casesOn	def	structure	5545	0	0			NOT RUN
+943	EnumerativeCombinatorics.WeakRPP.mk.noConfusion	def	structure	5550	0	0			NOT RUN
+944	EnumerativeCombinatorics.WeakRPP.noConfusion	def	structure	5545	0	0			NOT RUN
+945	EnumerativeCombinatorics.WeakRPP.recOn	def	structure	5545	0	0			NOT RUN
+946	EnumerativeCombinatorics.instDecidableEqABLetter	def	inductive	362	0	0			NOT RUN
+947	EnumerativeCombinatorics.instDecidableEqCDLetter	def	def	368	0	0			NOT RUN

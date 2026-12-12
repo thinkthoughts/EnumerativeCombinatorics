@@ -1,0 +1,19 @@
+Building RLTEC001C.Fixtures.C0
+⚠ [8706/8706] Replayed RLTEC001C.Fixtures.C0
+warning: RLTEC001C/Fixtures/C0.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:86:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[EnumerativeCombinatorics.lagrange_inversion, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.C0
+Building RLTEC001C.Fixtures.T2.LAGP2
+⚠ [8706/8706] Built RLTEC001C.Fixtures.T2.LAGP2 (6.3s)
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/T2/LAGP2.lean:83:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[EnumerativeCombinatorics.lagrange_inversion, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.T2.LAGP2
+[landrun:warn] 2026/12/11 21:46:37 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:46:44 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:47:15 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 21:47:30 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+uncaught exception: Challenge and solution theorem statement do not match: 'EnumerativeCombinatorics.lagrange_inversion'

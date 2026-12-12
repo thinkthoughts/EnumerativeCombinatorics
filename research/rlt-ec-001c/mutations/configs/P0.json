@@ -1,0 +1,15 @@
+{
+ "challenge_module": "RLTEC001C.Fixtures.C0",
+ "solution_module": "RLTEC001C.Fixtures.S0",
+ "theorem_names": [
+  "EnumerativeCombinatorics.moebius_inversion_Iic_iff",
+  "EnumerativeCombinatorics.lagrange_inversion",
+  "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+ ],
+ "permitted_axioms": [
+  "propext",
+  "Quot.sound",
+  "Classical.choice"
+ ],
+ "enable_nanoda": false
+}

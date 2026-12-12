@@ -1,0 +1,20 @@
+Building RLTEC001C.Fixtures.C0
+⚠ [8706/8706] Replayed RLTEC001C.Fixtures.C0
+warning: RLTEC001C/Fixtures/C0.lean:51:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:65:8: declaration uses `sorry`
+warning: RLTEC001C/Fixtures/C0.lean:86:8: declaration uses `sorry`
+Build completed successfully (8706 jobs).
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, EnumerativeCombinatorics.moebius_inversion_Iic_iff, EnumerativeCombinatorics.lagrange_inversion, EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.C0
+Building RLTEC001C.Fixtures.S0
+Build completed successfully (8790 jobs).
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, EnumerativeCombinatorics.moebius_inversion_Iic_iff, EnumerativeCombinatorics.lagrange_inversion, EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from RLTEC001C.Fixtures.S0
+Running nanoda kernel on solution
+Nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
+[landrun:warn] 2026/12/11 22:05:17 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 22:05:26 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 22:06:11 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 22:06:25 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)
+[landrun:warn] 2026/12/11 22:07:25 kernel supports Landlock ABI v7, so these default restrictions are not enforced: pathname UNIX socket connections (ABI v9), UDP bind/connect/send (ABI v10)

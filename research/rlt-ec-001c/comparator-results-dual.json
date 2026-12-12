@@ -1,0 +1,214 @@
+{
+ "runs": 12,
+ "unexpected": 0,
+ "nanoda": true,
+ "peak_child_rss_mib": 5043,
+ "results": [
+  {
+   "run": "P0",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.C0",
+   "solution": "RLTEC001C.Fixtures.S0",
+   "targets": [
+    "EnumerativeCombinatorics.moebius_inversion_Iic_iff",
+    "EnumerativeCombinatorics.lagrange_inversion",
+    "EnumerativeCombinatorics.numSYT_eq_factorial_div_prod_hookLength"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 178.2
+  },
+  {
+   "run": "T3-MOB-02",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB02",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB02",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB02"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 89.8
+  },
+  {
+   "run": "T3-MOB-03",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB03",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 86.8
+  },
+  {
+   "run": "T3-MOB-04",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.MOB04",
+   "solution": "RLTEC001C.Fixtures.T3S.MOB04",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOB04"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 85.3
+  },
+  {
+   "run": "T3-MOB-P1",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.MOBP1",
+   "solution": "RLTEC001C.Fixtures.T3S.MOBP1",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.MOBP1"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 88.3
+  },
+  {
+   "run": "T3-LAG-03",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.LAG03",
+   "solution": "RLTEC001C.Fixtures.T3S.LAG03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAG03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 95.7
+  },
+  {
+   "run": "T3-LAG-04",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.LAG04",
+   "solution": "RLTEC001C.Fixtures.T3S.LAG04",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAG04"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 136.4
+  },
+  {
+   "run": "T3-LAG-P2",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.LAGP2",
+   "solution": "RLTEC001C.Fixtures.T3S.LAGP2",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.LAGP2"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 112.4
+  },
+  {
+   "run": "T3-HOOK-02",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOK02",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOK02",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOK02"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 145.1
+  },
+  {
+   "run": "T3-HOOK-03",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOK03",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOK03",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOK03"
+   ],
+   "expected": "ACCEPT (survivor)",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 91.1
+  },
+  {
+   "run": "T3-HOOK-P3",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOKP3",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOKP3",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOKP3"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 144.1
+  },
+  {
+   "run": "T3-HOOK-P4",
+   "kernels_accepting": [
+    "lean",
+    "nanoda"
+   ],
+   "challenge": "RLTEC001C.Fixtures.T3C.HOOKP4",
+   "solution": "RLTEC001C.Fixtures.T3S.HOOKP4",
+   "targets": [
+    "EnumerativeCombinatorics.RLTMut.HOOKP4"
+   ],
+   "expected": "ACCEPT",
+   "observed": "ACCEPT",
+   "matches_registration": true,
+   "exit_code": 0,
+   "elapsed_s": 142.1
+  }
+ ]
+}
