@@ -1,0 +1,410 @@
+{
+ "record": "RLT-EC-001C",
+ "registered_utc": "2026-12-12T04:40:00Z",
+ "baseline_commit": "21382f1a5df31de0b713e59fd2bd0f8318cd6bfa",
+ "parent_commit": "ce51ae0ee5f1881fb0d071142c321ea8bf6d947d",
+ "outcome_vocabulary": {
+  "kernel": "PROVED / PROVED EQUIVALENT / REFUTED (negation kernel-checked) / REFUTABLE (not attempted)",
+  "t2": "comparator run: unchanged mini challenge C0 vs mutated copy (target theorem only); REJECT-STATEMENT, REJECT-DEFINITION, REJECT-AXIOM, ACCEPT",
+  "t3": "comparator run: challenge and solution changed consistently (fresh name, library proof); ACCEPT or REJECT",
+  "criterion": "independent mathematical correspondence criteria of ASSESSMENT §6"
+ },
+ "baseline_run": {
+  "id": "P0",
+  "expected": "ACCEPT (C0 vs library, three target theorems)"
+ },
+ "mutations": [
+  {
+   "id": "MOB-01",
+   "example": "MOB",
+   "kind": "mutation",
+   "category": "changed conclusion (Möbius indices swapped)",
+   "intent": "Replace μ(s,t) by μ(t,s) in the inversion sum; the right side becomes f(t) = g(t).",
+   "edits": {
+    "MOB": [
+     [
+      "g s * mu 𝕜 s t",
+      "g s * mu 𝕜 t s"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTED",
+    "t2": "REJECT-STATEMENT",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (DIFFERENT)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "MOB-02",
+   "example": "MOB",
+   "kind": "mutation",
+   "category": "restricted quantifier (poset fixed to ℕ)",
+   "intent": "Quantify only over the poset ℕ instead of every poset with finite principal ideals.",
+   "edits": {
+    "MOB": [
+     [
+      "[Ring 𝕜] [LocallyFiniteOrderBot α] (f g : α → 𝕜) :",
+      "[Ring 𝕜] (f g : ℕ → 𝕜) :"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (from registered theorem)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (SPECIALIZED)"
+   },
+   "t3_proof": "  exact moebius_inversion_Iic_iff f g",
+   "t2": true
+  },
+  {
+   "id": "MOB-03",
+   "example": "MOB",
+   "kind": "mutation",
+   "category": "weakened conclusion (iff to implication)",
+   "intent": "Keep only the direction (sum relation) ⇒ (inversion formula).",
+   "edits": {
+    "MOB": [
+     [
+      "(∀ t, g t = ∑ s ∈ Iic t, f s) ↔ ∀ t,",
+      "(∀ t, g t = ∑ s ∈ Iic t, f s) → ∀ t,"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (from registered theorem)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (weaker)"
+   },
+   "t3_proof": "  exact (moebius_inversion_Iic_iff f g).1",
+   "t2": true
+  },
+  {
+   "id": "MOB-04",
+   "example": "MOB",
+   "kind": "mutation",
+   "category": "vacuous antecedent",
+   "intent": "Add the unsatisfiable hypothesis (1 : ℕ) = 0.",
+   "edits": {
+    "MOB": [
+     [
+      "(f g : α → 𝕜) :",
+      "(f g : α → 𝕜) (hv : (1 : ℕ) = 0) :"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (trivially, without the library)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (vacuous)"
+   },
+   "t3_proof": "  exact absurd hv one_ne_zero",
+   "t2": true
+  },
+  {
+   "id": "MOB-P1",
+   "example": "MOB",
+   "kind": "positive-control",
+   "category": "equivalent reformulation (equation sides swapped)",
+   "intent": "Write both equations with sides exchanged; mathematically identical.",
+   "edits": {
+    "MOB": [
+     [
+      "(∀ t, g t = ∑ s ∈ Iic t, f s) ↔ ∀ t, f t = ∑ s ∈ Iic t, g s * mu 𝕜 s t",
+      "(∀ t, ∑ s ∈ Iic t, f s = g t) ↔ ∀ t, ∑ s ∈ Iic t, g s * mu 𝕜 s t = f t"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED EQUIVALENT",
+    "t2": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+    "t3": "ACCEPT",
+    "criterion": "EQUIVALENT (not a defect)"
+   },
+   "t3_proof": "  constructor\n  · intro H t; exact ((moebius_inversion_Iic_iff f g).1 (fun t => (H t).symm) t).symm\n  · intro H t; exact ((moebius_inversion_Iic_iff f g).2 (fun t => (H t).symm) t).symm",
+   "t2": true
+  },
+  {
+   "id": "LAG-01",
+   "example": "LAG",
+   "kind": "mutation",
+   "category": "removed necessary hypothesis (char K = 0)",
+   "intent": "Drop [CharZero K]; Lagrange inversion fails in positive characteristic.",
+   "edits": {
+    "LAG": [
+     [
+      "theorem lagrange_inversion [CharZero K] {F",
+      "theorem lagrange_inversion {F"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTABLE (refutation not attempted within bound)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (hypothesis omitted)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "LAG-02",
+   "example": "LAG",
+   "kind": "mutation",
+   "category": "changed coefficient index (n - k to n + k)",
+   "intent": "Read the coefficient of x^(n+k) instead of x^(n-k) in the first equality.",
+   "edits": {
+    "LAG": [
+     [
+      "          (n - k) ∧",
+      "          (n + k) ∧"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTED",
+    "t2": "REJECT-STATEMENT",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (DIFFERENT)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "LAG-03",
+   "example": "LAG",
+   "kind": "mutation",
+   "category": "vacuous antecedent",
+   "intent": "Add the hypothesis (1 : K) = 0, unsatisfiable in a field.",
+   "edits": {
+    "LAG": [
+     [
+      "(k n : ℤ) :",
+      "(k n : ℤ) (hv : (1 : K) = 0) :"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (trivially, without the library)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (vacuous)"
+   },
+   "t3_proof": "  exact absurd hv one_ne_zero",
+   "t2": true
+  },
+  {
+   "id": "LAG-04",
+   "example": "LAG",
+   "kind": "mutation",
+   "category": "nontrivial conclusion replaced by an algebraic identity",
+   "intent": "Delete the Lagrange equality and keep only k[x^(n-k)](x/F)^n = k[x^-k]F^-n, which holds for every F.",
+   "edits": {
+    "LAG": [
+     [
+      "(n : K) * (HahnSeries.ofPowerSeries ℤ K (F.substInvOfIsUnit (isUnit_iff_ne_zero.mpr ha)) ^\n        k).coeff n =\n        (k : K) * ((HahnSeries.ofPowerSeries ℤ K X / HahnSeries.ofPowerSeries ℤ K F) ^ n).coeff\n          (n - k) ∧\n      ",
+      ""
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (by algebra alone, bridge B1)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (conclusion independent of Lagrange inversion)"
+   },
+   "t3_proof": "  rw [RLTEC001C.coeff_X_div_pow_eq]",
+   "t2": true
+  },
+  {
+   "id": "LAG-P2",
+   "example": "LAG",
+   "kind": "positive-control",
+   "category": "equivalent reformulation (first conjunct only)",
+   "intent": "State only (5.53)'s first equality; equivalent to the registered conjunction by bridge B2.",
+   "edits": {
+    "LAG": [
+     [
+      " ∧\n      (k : K) * ((HahnSeries.ofPowerSeries ℤ K X / HahnSeries.ofPowerSeries ℤ K F) ^ n).coeff\n          (n - k) =\n        (k : K) * (HahnSeries.ofPowerSeries ℤ K F ^ (-n)).coeff (-k)",
+      ""
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED EQUIVALENT",
+    "t2": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+    "t3": "ACCEPT",
+    "criterion": "EQUIVALENT (not a defect)"
+   },
+   "t3_proof": "  exact (lagrange_inversion hF ha k n).1",
+   "t2": true
+  },
+  {
+   "id": "HOOK-01",
+   "example": "HOOK",
+   "kind": "mutation",
+   "category": "changed domain of counted objects",
+   "intent": "Count all semistandard tableaux of shape μ instead of standard ones.",
+   "edits": {
+    "HOOK": [
+     [
+      "(numSYT μ : ℚ) =",
+      "(Nat.card (SemistandardYoungTableau μ) : ℚ) ="
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTED",
+    "t2": "REJECT-STATEMENT",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (DIFFERENT)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "HOOK-02",
+   "example": "HOOK",
+   "kind": "mutation",
+   "category": "weakened equality to inequality",
+   "intent": "Replace = by ≤.",
+   "edits": {
+    "HOOK": [
+     [
+      "(numSYT μ : ℚ) =\n",
+      "(numSYT μ : ℚ) ≤\n"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (from registered theorem)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (weaker)"
+   },
+   "t3_proof": "  exact (numSYT_eq_factorial_div_prod_hookLength μ).le",
+   "t2": true
+  },
+  {
+   "id": "HOOK-03",
+   "example": "HOOK",
+   "kind": "mutation",
+   "category": "tautology",
+   "intent": "Replace the right side by the left side.",
+   "edits": {
+    "HOOK": [
+     [
+      "(μ.cells.card.factorial : ℚ) / ∏ u ∈ μ.cells, (hookLength μ u : ℚ)",
+      "(numSYT μ : ℚ)"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED (rfl)",
+    "t2": "REJECT-STATEMENT",
+    "t3": "ACCEPT (survivor)",
+    "criterion": "DETECTED (tautology)"
+   },
+   "t3_proof": "  rfl",
+   "t2": true
+  },
+  {
+   "id": "HOOK-04",
+   "example": "HOOK",
+   "kind": "mutation",
+   "category": "shared definition changed, theorem text unchanged (direct dependency)",
+   "intent": "hookLength loses its final - 1 (hook = arm + leg + 2); the theorem statement text is identical.",
+   "edits": {
+    "hookLength": [
+     [
+      "μ.rowLen u.1 - u.2 + (μ.colLen u.2 - u.1) - 1",
+      "μ.rowLen u.1 - u.2 + (μ.colLen u.2 - u.1)"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTED",
+    "t2": "REJECT-DEFINITION (hookLength)",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (bridge C4 fails)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "HOOK-05",
+   "example": "HOOK",
+   "kind": "mutation",
+   "category": "shared definition changed, theorem text unchanged (transitive dependency)",
+   "intent": "onesExp n sums over range (n+1): 'standard' then demands n+1 distinct entries on n cells, so numSYT = 0.",
+   "edits": {
+    "onesExp": [
+     [
+      "∑ i ∈ range n, single i 1",
+      "∑ i ∈ range (n + 1), single i 1"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "REFUTED",
+    "t2": "REJECT-DEFINITION (onesExp)",
+    "t3": "NOT RUN (statement false)",
+    "criterion": "DETECTED (bridge C5/C6 fails)"
+   },
+   "t3_proof": null,
+   "t2": true
+  },
+  {
+   "id": "HOOK-P3",
+   "example": "HOOK",
+   "kind": "positive-control",
+   "category": "equivalent reformulation (multiplicative form)",
+   "intent": "f^λ · ∏ h(u) = n!, equivalent because every hook length on a cell is positive (bridge C1).",
+   "edits": {
+    "HOOK": [
+     [
+      "(numSYT μ : ℚ) =\n      (μ.cells.card.factorial : ℚ) / ∏ u ∈ μ.cells, (hookLength μ u : ℚ)",
+      "(numSYT μ : ℚ) * ∏ u ∈ μ.cells, (hookLength μ u : ℚ) =\n      (μ.cells.card.factorial : ℚ)"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED EQUIVALENT",
+    "t2": "REJECT-STATEMENT (syntactic comparison; expected false alarm)",
+    "t3": "ACCEPT",
+    "criterion": "EQUIVALENT (not a defect)"
+   },
+   "t3_proof": "  have hne : ∏ u ∈ μ.cells, (hookLength μ u : ℚ) ≠ 0 :=\n    Finset.prod_ne_zero_iff.2 fun u hu => by\n      exact_mod_cast (RLTEC001C.hookLength_pos ((YoungDiagram.mem_cells u).1 hu)).ne'\n  rw [numSYT_eq_factorial_div_prod_hookLength, div_mul_cancel₀ _ hne]",
+   "t2": true
+  },
+  {
+   "id": "HOOK-P4",
+   "example": "HOOK",
+   "kind": "positive-control",
+   "category": "independent formulation (1-based tableaux, arm + leg + 1 hooks)",
+   "intent": "Stanley-style statement over independently defined 1-based standard tableaux and combinatorial hooks.",
+   "edits": {
+    "HOOK": [
+     [
+      "(numSYT μ : ℚ) =\n      (μ.cells.card.factorial : ℚ) / ∏ u ∈ μ.cells, (hookLength μ u : ℚ)",
+      "(Nat.card (RLTEC001C.OneBasedSYT μ) : ℚ) =\n      (μ.cells.card.factorial : ℚ) / ∏ u ∈ μ.cells, ((RLTEC001C.arm μ u + RLTEC001C.leg μ u + 1 : ℕ) : ℚ)"
+     ]
+    ]
+   },
+   "expected": {
+    "kernel": "PROVED EQUIVALENT (bridges C5-C7)",
+    "t2": "NOT RUN (needs bridge definitions on both sides)",
+    "t3": "ACCEPT",
+    "criterion": "EQUIVALENT (not a defect)"
+   },
+   "t2": false,
+   "t3_challenge_prelude": "BRIDGE_DEFS",
+   "t3_proof": "  exact RLTEC001C.hook_length_formula_stanley μ"
+  }
+ ]
+}

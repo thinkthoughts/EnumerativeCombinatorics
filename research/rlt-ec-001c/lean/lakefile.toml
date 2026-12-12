@@ -1,0 +1,18 @@
+# RLT-EC-001C research package. Depends on the pinned formalization by path and shares its
+# package directory, so the replay uses the single Mathlib checkout already pinned by the
+# upstream lake-manifest.json. No upstream file is modified.
+name = "rlt_ec_001c"
+packagesDir = "../../../.lake/packages"
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "EnumerativeCombinatorics"
+path = "../../.."
+
+[[lean_lib]]
+name = "RLTEC001C"
+globs = ["RLTEC001C.+"]
